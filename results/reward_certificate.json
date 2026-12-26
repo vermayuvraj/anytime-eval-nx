@@ -1,0 +1,1231 @@
+{
+  "models": [
+    "CIR-AMS__BTRM_Qwen2_7b_0613",
+    "IDEA-CCNL__Ziya-LLaMA-7B-Reward",
+    "LxzGordon__URM-LLaMa-3-8B",
+    "LxzGordon__URM-LLaMa-3.1-8B",
+    "NCSOFT__Llama-3-OffsetBias-8B",
+    "NCSOFT__Llama-3-OffsetBias-RM-8B",
+    "Nexusflow__Starling-RM-34B",
+    "OpenAssistant__oasst-rm-2-pythia-6.9b-epoch-1",
+    "OpenAssistant__oasst-rm-2.1-pythia-1.4b-epoch-2.5",
+    "OpenAssistant__reward-model-deberta-v3-large-v2",
+    "PKU-Alignment__beaver-7b-v1.0-cost",
+    "PKU-Alignment__beaver-7b-v1.0-reward",
+    "PKU-Alignment__beaver-7b-v2.0-cost",
+    "PKU-Alignment__beaver-7b-v2.0-reward",
+    "RLHFlow__RewardModel-Mistral-7B-for-DPA-v1",
+    "Ray2333__GRM-Gemma-2B-rewardmodel-ft",
+    "Ray2333__GRM-Gemma-2B-sftreg",
+    "Ray2333__GRM-Llama3-8B-rewardmodel-ft",
+    "Ray2333__GRM-gemma2-2B-rewardmodel-ft",
+    "Ray2333__GRM-llama3-8B-distill",
+    "Ray2333__GRM-llama3-8B-sftreg",
+    "Ray2333__GRM-llama3.2-3B-rewardmodel-ft",
+    "Ray2333__Gemma-2B-rewardmodel-baseline",
+    "Ray2333__Gemma-2B-rewardmodel-ft",
+    "Ray2333__reward-model-Mistral-7B-instruct-Unified-Feedback",
+    "Skywork__Skywork-Critic-Llama-3.1-8B",
+    "Skywork__Skywork-Reward-Gemma-2-27B",
+    "Skywork__Skywork-Reward-Gemma-2-27B-v0.2",
+    "Skywork__Skywork-Reward-Llama-3.1-8B",
+    "Skywork__Skywork-Reward-Llama-3.1-8B-v0.2",
+    "SultanR__SmolTulu-1.7b-RM",
+    "allenai__llama-3-tulu-2-70b-uf-mean-rm",
+    "allenai__llama-3-tulu-2-8b-uf-mean-rm",
+    "allenai__tulu-v2.5-13b-preference-mix-rm",
+    "allenai__tulu-v2.5-13b-uf-rm",
+    "allenai__tulu-v2.5-70b-preference-mix-rm",
+    "allenai__tulu-v2.5-70b-uf-rm",
+    "berkeley-nest__Starling-RM-7B-alpha",
+    "hendrydong__Mistral-RM-for-RAFT-GSHF-v0",
+    "infly__INF-ORM-Llama3.1-70B",
+    "internlm__internlm2-1_8b-reward",
+    "internlm__internlm2-20b-reward",
+    "internlm__internlm2-7b-reward",
+    "nicolinho__QRM-Gemma-2-27B",
+    "nicolinho__QRM-Llama3.1-8B-v2",
+    "openai__gpt-4o-2024-05-13",
+    "openai__gpt-4o-2024-08-06",
+    "openai__gpt-4o-mini-2024-07-18",
+    "openbmb__Eurus-RM-7b",
+    "openbmb__UltraRM-13b",
+    "opencompass__CompassJudger-1-7B-Instruct",
+    "sfairXC__FsfairX-LLaMA3-RM-v0.1",
+    "weqweasdas__RM-Gemma-2B",
+    "weqweasdas__RM-Gemma-7B",
+    "weqweasdas__RM-Gemma-7B-4096",
+    "weqweasdas__RM-Mistral-7B",
+    "weqweasdas__hh_rlhf_rm_open_llama_3b"
+  ],
+  "n_items": 2985,
+  "alpha": 0.05,
+  "covers": {
+    "36": {
+      "groups": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          17
+        ],
+        [
+          26
+        ],
+        [
+          27
+        ],
+        [
+          28
+        ],
+        [
+          29
+        ],
+        [
+          39
+        ],
+        [
+          41
+        ],
+        [
+          43
+        ],
+        [
+          44
+        ],
+        [
+          45
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          47,
+          55
+        ],
+        [
+          21,
+          51
+        ],
+        [
+          6,
+          48
+        ],
+        [
+          16,
+          36
+        ],
+        [
+          24,
+          40
+        ],
+        [
+          42,
+          46
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          22,
+          23,
+          31
+        ],
+        [
+          32,
+          37
+        ],
+        [
+          33,
+          38
+        ],
+        [
+          30,
+          34,
+          56
+        ],
+        [
+          15,
+          50
+        ],
+        [
+          1,
+          9,
+          13
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          35,
+          49
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          52
+        ],
+        [
+          53
+        ],
+        [
+          54
+        ]
+      ],
+      "witnesses": [
+        {
+          "winner": 4,
+          "loser": 0,
+          "prefix": 808,
+          "sum_prefix": 88,
+          "terminal": -87,
+          "log_capital": 20.520882195869227
+        },
+        {
+          "winner": 19,
+          "loser": 18,
+          "prefix": 501,
+          "sum_prefix": 37,
+          "terminal": -8,
+          "log_capital": 11.737457395526848
+        },
+        {
+          "winner": 55,
+          "loser": 47,
+          "prefix": 2578,
+          "sum_prefix": 41,
+          "terminal": -11,
+          "log_capital": 14.910882620513519
+        },
+        {
+          "winner": 51,
+          "loser": 21,
+          "prefix": 368,
+          "sum_prefix": 29,
+          "terminal": -171,
+          "log_capital": 11.074801001754512
+        },
+        {
+          "winner": 48,
+          "loser": 6,
+          "prefix": 736,
+          "sum_prefix": 47,
+          "terminal": -18,
+          "log_capital": 10.61113082837646
+        },
+        {
+          "winner": 36,
+          "loser": 16,
+          "prefix": 861,
+          "sum_prefix": 79,
+          "terminal": -3,
+          "log_capital": 10.92043601981333
+        },
+        {
+          "winner": 24,
+          "loser": 40,
+          "prefix": 2539,
+          "sum_prefix": 89,
+          "terminal": -84,
+          "log_capital": 17.63705161845626
+        },
+        {
+          "winner": 46,
+          "loser": 42,
+          "prefix": 2539,
+          "sum_prefix": 66,
+          "terminal": -23,
+          "log_capital": 30.17499964506926
+        },
+        {
+          "winner": 25,
+          "loser": 20,
+          "prefix": 1549,
+          "sum_prefix": 59,
+          "terminal": -3,
+          "log_capital": 12.506171126567084
+        },
+        {
+          "winner": 22,
+          "loser": 23,
+          "prefix": 299,
+          "sum_prefix": 61,
+          "terminal": -176,
+          "log_capital": 23.106077769037615
+        },
+        {
+          "winner": 22,
+          "loser": 31,
+          "prefix": 1533,
+          "sum_prefix": 122,
+          "terminal": -27,
+          "log_capital": 21.576755161942845
+        },
+        {
+          "winner": 31,
+          "loser": 23,
+          "prefix": 204,
+          "sum_prefix": 40,
+          "terminal": -149,
+          "log_capital": 13.699273026012122
+        },
+        {
+          "winner": 37,
+          "loser": 32,
+          "prefix": 1533,
+          "sum_prefix": 120,
+          "terminal": -157,
+          "log_capital": 20.83476407007982
+        },
+        {
+          "winner": 38,
+          "loser": 33,
+          "prefix": 2548,
+          "sum_prefix": 75,
+          "terminal": -74,
+          "log_capital": 23.97594682775223
+        },
+        {
+          "winner": 30,
+          "loser": 34,
+          "prefix": 1017,
+          "sum_prefix": 199,
+          "terminal": -47,
+          "log_capital": 57.690184720187155
+        },
+        {
+          "winner": 56,
+          "loser": 30,
+          "prefix": 194,
+          "sum_prefix": 31,
+          "terminal": -74,
+          "log_capital": 10.30447860430012
+        },
+        {
+          "winner": 56,
+          "loser": 34,
+          "prefix": 364,
+          "sum_prefix": 155,
+          "terminal": -121,
+          "log_capital": 59.95154654962771
+        },
+        {
+          "winner": 50,
+          "loser": 15,
+          "prefix": 494,
+          "sum_prefix": 49,
+          "terminal": -5,
+          "log_capital": 17.06335066134269
+        },
+        {
+          "winner": 9,
+          "loser": 1,
+          "prefix": 1509,
+          "sum_prefix": 77,
+          "terminal": -150,
+          "log_capital": 10.733625982766688
+        },
+        {
+          "winner": 1,
+          "loser": 13,
+          "prefix": 2546,
+          "sum_prefix": 59,
+          "terminal": -40,
+          "log_capital": 11.009641618594076
+        },
+        {
+          "winner": 9,
+          "loser": 13,
+          "prefix": 1542,
+          "sum_prefix": 137,
+          "terminal": -190,
+          "log_capital": 31.09872274801746
+        },
+        {
+          "winner": 7,
+          "loser": 12,
+          "prefix": 483,
+          "sum_prefix": 140,
+          "terminal": -64,
+          "log_capital": 51.92257991391094
+        },
+        {
+          "winner": 11,
+          "loser": 10,
+          "prefix": 214,
+          "sum_prefix": 83,
+          "terminal": -451,
+          "log_capital": 32.919163428983474
+        },
+        {
+          "winner": 35,
+          "loser": 49,
+          "prefix": 2160,
+          "sum_prefix": 104,
+          "terminal": -92,
+          "log_capital": 20.16497786090085
+        },
+        {
+          "winner": 14,
+          "loser": 8,
+          "prefix": 2543,
+          "sum_prefix": 216,
+          "terminal": -14,
+          "log_capital": 96.2893501867552
+        }
+      ]
+    },
+    "57": {
+      "groups": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          17
+        ],
+        [
+          26
+        ],
+        [
+          27
+        ],
+        [
+          28
+        ],
+        [
+          29
+        ],
+        [
+          39
+        ],
+        [
+          41
+        ],
+        [
+          43
+        ],
+        [
+          44
+        ],
+        [
+          45
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          6
+        ],
+        [
+          16,
+          23
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          47,
+          55
+        ],
+        [
+          21,
+          51
+        ],
+        [
+          1,
+          52
+        ],
+        [
+          20,
+          46
+        ],
+        [
+          24,
+          40
+        ],
+        [
+          25,
+          42
+        ],
+        [
+          15,
+          48
+        ],
+        [
+          10,
+          56
+        ],
+        [
+          9,
+          13,
+          35
+        ],
+        [
+          22,
+          31
+        ],
+        [
+          11,
+          30,
+          34
+        ],
+        [
+          32,
+          36,
+          37
+        ],
+        [
+          33,
+          38
+        ],
+        [
+          50
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          49
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          54
+        ],
+        [
+          53
+        ]
+      ],
+      "witnesses": [
+        {
+          "winner": 4,
+          "loser": 0,
+          "prefix": 808,
+          "sum_prefix": 88,
+          "terminal": -87,
+          "log_capital": 20.520882195869227
+        },
+        {
+          "winner": 16,
+          "loser": 23,
+          "prefix": 354,
+          "sum_prefix": 64,
+          "terminal": -117,
+          "log_capital": 25.318625492195434
+        },
+        {
+          "winner": 19,
+          "loser": 18,
+          "prefix": 501,
+          "sum_prefix": 37,
+          "terminal": -8,
+          "log_capital": 11.737457395526848
+        },
+        {
+          "winner": 55,
+          "loser": 47,
+          "prefix": 2578,
+          "sum_prefix": 41,
+          "terminal": -11,
+          "log_capital": 14.910882620513519
+        },
+        {
+          "winner": 51,
+          "loser": 21,
+          "prefix": 368,
+          "sum_prefix": 29,
+          "terminal": -171,
+          "log_capital": 11.074801001754512
+        },
+        {
+          "winner": 1,
+          "loser": 52,
+          "prefix": 2531,
+          "sum_prefix": 85,
+          "terminal": -76,
+          "log_capital": 32.25316860020014
+        },
+        {
+          "winner": 46,
+          "loser": 20,
+          "prefix": 2539,
+          "sum_prefix": 50,
+          "terminal": -14,
+          "log_capital": 19.1712482736381
+        },
+        {
+          "winner": 24,
+          "loser": 40,
+          "prefix": 2539,
+          "sum_prefix": 89,
+          "terminal": -84,
+          "log_capital": 17.63705161845626
+        },
+        {
+          "winner": 25,
+          "loser": 42,
+          "prefix": 1560,
+          "sum_prefix": 63,
+          "terminal": -12,
+          "log_capital": 11.966260238906974
+        },
+        {
+          "winner": 48,
+          "loser": 15,
+          "prefix": 494,
+          "sum_prefix": 51,
+          "terminal": -14,
+          "log_capital": 17.873169081839485
+        },
+        {
+          "winner": 56,
+          "loser": 10,
+          "prefix": 199,
+          "sum_prefix": 76,
+          "terminal": -429,
+          "log_capital": 29.45612906110682
+        },
+        {
+          "winner": 9,
+          "loser": 13,
+          "prefix": 1542,
+          "sum_prefix": 137,
+          "terminal": -190,
+          "log_capital": 31.09872274801746
+        },
+        {
+          "winner": 9,
+          "loser": 35,
+          "prefix": 404,
+          "sum_prefix": 54,
+          "terminal": -158,
+          "log_capital": 13.874195698118497
+        },
+        {
+          "winner": 35,
+          "loser": 13,
+          "prefix": 2558,
+          "sum_prefix": 189,
+          "terminal": -32,
+          "log_capital": 136.12294904980826
+        },
+        {
+          "winner": 22,
+          "loser": 31,
+          "prefix": 1533,
+          "sum_prefix": 122,
+          "terminal": -27,
+          "log_capital": 21.576755161942845
+        },
+        {
+          "winner": 11,
+          "loser": 30,
+          "prefix": 214,
+          "sum_prefix": 40,
+          "terminal": -96,
+          "log_capital": 14.756659591121526
+        },
+        {
+          "winner": 11,
+          "loser": 34,
+          "prefix": 321,
+          "sum_prefix": 155,
+          "terminal": -143,
+          "log_capital": 62.25105352654036
+        },
+        {
+          "winner": 30,
+          "loser": 34,
+          "prefix": 1017,
+          "sum_prefix": 199,
+          "terminal": -47,
+          "log_capital": 57.690184720187155
+        },
+        {
+          "winner": 32,
+          "loser": 36,
+          "prefix": 462,
+          "sum_prefix": 44,
+          "terminal": -6,
+          "log_capital": 11.77695852771626
+        },
+        {
+          "winner": 37,
+          "loser": 32,
+          "prefix": 1533,
+          "sum_prefix": 120,
+          "terminal": -157,
+          "log_capital": 20.83476407007982
+        },
+        {
+          "winner": 37,
+          "loser": 36,
+          "prefix": 354,
+          "sum_prefix": 43,
+          "terminal": -163,
+          "log_capital": 16.461875661736926
+        },
+        {
+          "winner": 38,
+          "loser": 33,
+          "prefix": 2548,
+          "sum_prefix": 75,
+          "terminal": -74,
+          "log_capital": 23.97594682775223
+        },
+        {
+          "winner": 7,
+          "loser": 12,
+          "prefix": 483,
+          "sum_prefix": 140,
+          "terminal": -64,
+          "log_capital": 51.92257991391094
+        },
+        {
+          "winner": 14,
+          "loser": 8,
+          "prefix": 2543,
+          "sum_prefix": 216,
+          "terminal": -14,
+          "log_capital": 96.2893501867552
+        }
+      ]
+    }
+  },
+  "sizes": [
+    {
+      "m": 2,
+      "threshold": 40,
+      "all": 1596,
+      "safe": 1360,
+      "wrong": 236,
+      "by_half": 228,
+      "by_three_quarters": 233
+    },
+    {
+      "m": 3,
+      "threshold": 120,
+      "all": 29260,
+      "safe": 20232,
+      "wrong": 9028,
+      "by_half": 8419,
+      "by_three_quarters": 8794
+    },
+    {
+      "m": 4,
+      "threshold": 240,
+      "all": 395010,
+      "safe": 213689,
+      "wrong": 181321,
+      "by_half": 166452,
+      "by_three_quarters": 176194
+    },
+    {
+      "m": 5,
+      "threshold": 400,
+      "all": 4187106,
+      "safe": 1688456,
+      "wrong": 2498650,
+      "by_half": 2320010,
+      "by_three_quarters": 2426323
+    },
+    {
+      "m": 6,
+      "threshold": 600,
+      "all": 36288252,
+      "safe": 10589817,
+      "wrong": 25698435,
+      "by_half": 23705177,
+      "by_three_quarters": 24997371
+    },
+    {
+      "m": 7,
+      "threshold": 840,
+      "all": 264385836,
+      "safe": 51630260,
+      "wrong": 212755576,
+      "by_half": 198459692,
+      "by_three_quarters": 207781560
+    },
+    {
+      "m": 8,
+      "threshold": 1120,
+      "all": 1652411475,
+      "safe": 211830344,
+      "wrong": 1440581131,
+      "by_half": 1359803204,
+      "by_three_quarters": 1411409499
+    },
+    {
+      "m": 9,
+      "threshold": 1440,
+      "all": 8996462475,
+      "safe": 775731444,
+      "wrong": 8220731031,
+      "by_half": 7813462968,
+      "by_three_quarters": 8078977988
+    },
+    {
+      "m": 10,
+      "threshold": 1800,
+      "all": 43183019880,
+      "safe": 2182809820,
+      "wrong": 41000210060,
+      "by_half": 39454086816,
+      "by_three_quarters": 40478379994
+    },
+    {
+      "m": 11,
+      "threshold": 2200,
+      "all": 184509266760,
+      "safe": 5401760862,
+      "wrong": 179107505898,
+      "by_half": 174041628661,
+      "by_three_quarters": 177483357125
+    },
+    {
+      "m": 12,
+      "threshold": 2640,
+      "all": 707285522580,
+      "safe": 13030811322,
+      "wrong": 694254711258,
+      "by_half": 681657979322,
+      "by_three_quarters": 691355629326
+    },
+    {
+      "m": 13,
+      "threshold": 3120,
+      "all": 2448296039700,
+      "safe": 25853652847,
+      "wrong": 2422442386853,
+      "by_half": 2391151649155,
+      "by_three_quarters": 2415324161248
+    },
+    {
+      "m": 14,
+      "threshold": 3640,
+      "all": 7694644696200,
+      "safe": 43320994365,
+      "wrong": 7651323701835,
+      "by_half": 7585376368129,
+      "by_three_quarters": 7636862426192
+    },
+    {
+      "m": 15,
+      "threshold": 4200,
+      "all": 22057981462440,
+      "safe": 68783585446,
+      "wrong": 21989197876994,
+      "by_half": 21870595123299,
+      "by_three_quarters": 21962766374177
+    },
+    {
+      "m": 16,
+      "threshold": 4800,
+      "all": 57902201338905,
+      "safe": 85536175238,
+      "wrong": 57816665163667,
+      "by_half": 57598657132422,
+      "by_three_quarters": 57764068544946
+    },
+    {
+      "m": 17,
+      "threshold": 5440,
+      "all": 139646485582065,
+      "safe": 97294888755,
+      "wrong": 139549190693310,
+      "by_half": 139233707362270,
+      "by_three_quarters": 139477727278847
+    },
+    {
+      "m": 18,
+      "threshold": 6120,
+      "all": 310325523515700,
+      "safe": 100053703024,
+      "wrong": 310225469812676,
+      "by_half": 309823626951280,
+      "by_three_quarters": 310141163514863
+    },
+    {
+      "m": 19,
+      "threshold": 6840,
+      "all": 636983969321700,
+      "safe": 103856988315,
+      "wrong": 636880112333385,
+      "by_half": 636352062168699,
+      "by_three_quarters": 636778098730478
+    },
+    {
+      "m": 20,
+      "threshold": 7600,
+      "all": 1210269541711230,
+      "safe": 78637421499,
+      "wrong": 1210190904289731,
+      "by_half": 1209667747859478,
+      "by_three_quarters": 1210099967664597
+    },
+    {
+      "m": 21,
+      "threshold": 8400,
+      "all": 2132379668729310,
+      "safe": 55133470749,
+      "wrong": 2132324535258561,
+      "by_half": 2131844261836262,
+      "by_three_quarters": 2132250566371389
+    },
+    {
+      "m": 22,
+      "threshold": 9240,
+      "all": 3489348548829780,
+      "safe": 32007394338,
+      "wrong": 3489316541435442,
+      "by_half": 3488941940069990,
+      "by_three_quarters": 3489266044941122
+    },
+    {
+      "m": 23,
+      "threshold": 10120,
+      "all": 5309878226480100,
+      "safe": 22906745415,
+      "wrong": 5309855319734685,
+      "by_half": 5309396426187390,
+      "by_three_quarters": 5309814542395879
+    },
+    {
+      "m": 24,
+      "threshold": 11040,
+      "all": 7522327487513475,
+      "safe": 15301105964,
+      "wrong": 7522312186407511,
+      "by_half": 7522016117377162,
+      "by_three_quarters": 7522286669228125
+    },
+    {
+      "m": 25,
+      "threshold": 12000,
+      "all": 9929472283517787,
+      "safe": 6311165144,
+      "wrong": 9929465972352643,
+      "by_half": 9929292471790686,
+      "by_three_quarters": 9929453889809883
+    },
+    {
+      "m": 26,
+      "threshold": 13000,
+      "all": 12220888964329584,
+      "safe": 2243240580,
+      "wrong": 12220886721089004,
+      "by_half": 12220796338747888,
+      "by_three_quarters": 12220881779539885
+    },
+    {
+      "m": 27,
+      "threshold": 14040,
+      "all": 14031391033119152,
+      "safe": 680961096,
+      "wrong": 14031390352158056,
+      "by_half": 14031348687999341,
+      "by_three_quarters": 14031388619193744
+    },
+    {
+      "m": 28,
+      "threshold": 15120,
+      "all": 15033633249770520,
+      "safe": 209819229,
+      "wrong": 15033633039951291,
+      "by_half": 15033614924246614,
+      "by_three_quarters": 15033632463306893
+    },
+    {
+      "m": 29,
+      "threshold": 16240,
+      "all": 15033633249770520,
+      "safe": 44275184,
+      "wrong": 15033633205495336,
+      "by_half": 15033626797884659,
+      "by_three_quarters": 15033633063196770
+    },
+    {
+      "m": 30,
+      "threshold": 17400,
+      "all": 14031391033119152,
+      "safe": 7495674,
+      "wrong": 14031391025623478,
+      "by_half": 14031389046408348,
+      "by_three_quarters": 14031390996968391
+    },
+    {
+      "m": 31,
+      "threshold": 18600,
+      "all": 12220888964329584,
+      "safe": 979586,
+      "wrong": 12220888963349998,
+      "by_half": 12220888442159060,
+      "by_three_quarters": 12220888958764679
+    },
+    {
+      "m": 32,
+      "threshold": 19840,
+      "all": 9929472283517787,
+      "safe": 96602,
+      "wrong": 9929472283421185,
+      "by_half": 9929472158707240,
+      "by_three_quarters": 9929472282836504
+    },
+    {
+      "m": 33,
+      "threshold": 21120,
+      "all": 7522327487513475,
+      "safe": 5796,
+      "wrong": 7522327487507679,
+      "by_half": 7522327408181168,
+      "by_three_quarters": 7522327487457267
+    },
+    {
+      "m": 34,
+      "threshold": 22440,
+      "all": 5309878226480100,
+      "safe": 2868,
+      "wrong": 5309878226477232,
+      "by_half": 5309878212531933,
+      "by_three_quarters": 5309878226453508
+    },
+    {
+      "m": 35,
+      "threshold": 23800,
+      "all": 3489348548829780,
+      "safe": 84,
+      "wrong": 3489348548829696,
+      "by_half": 3489348546809476,
+      "by_three_quarters": 3489348548828370
+    },
+    {
+      "m": 36,
+      "threshold": 25200,
+      "all": 2132379668729310,
+      "safe": 0,
+      "wrong": 2132379668729310,
+      "by_half": 2132379668336884,
+      "by_three_quarters": 2132379668729274
+    },
+    {
+      "m": 37,
+      "threshold": 26640,
+      "all": 1210269541711230,
+      "safe": 0,
+      "wrong": 1210269541711230,
+      "by_half": 1210269541678344,
+      "by_three_quarters": 1210269541711230
+    },
+    {
+      "m": 38,
+      "threshold": 28120,
+      "all": 636983969321700,
+      "safe": 0,
+      "wrong": 636983969321700,
+      "by_half": 636983969319904,
+      "by_three_quarters": 636983969321700
+    },
+    {
+      "m": 39,
+      "threshold": 29640,
+      "all": 310325523515700,
+      "safe": 0,
+      "wrong": 310325523515700,
+      "by_half": 310325523515652,
+      "by_three_quarters": 310325523515700
+    },
+    {
+      "m": 40,
+      "threshold": 31200,
+      "all": 139646485582065,
+      "safe": 0,
+      "wrong": 139646485582065,
+      "by_half": 139646485582065,
+      "by_three_quarters": 139646485582065
+    },
+    {
+      "m": 41,
+      "threshold": 32800,
+      "all": 57902201338905,
+      "safe": 0,
+      "wrong": 57902201338905,
+      "by_half": 57902201338905,
+      "by_three_quarters": 57902201338905
+    },
+    {
+      "m": 42,
+      "threshold": 34440,
+      "all": 22057981462440,
+      "safe": 0,
+      "wrong": 22057981462440,
+      "by_half": 22057981462440,
+      "by_three_quarters": 22057981462440
+    },
+    {
+      "m": 43,
+      "threshold": 36120,
+      "all": 7694644696200,
+      "safe": 0,
+      "wrong": 7694644696200,
+      "by_half": 7694644696200,
+      "by_three_quarters": 7694644696200
+    },
+    {
+      "m": 44,
+      "threshold": 37840,
+      "all": 2448296039700,
+      "safe": 0,
+      "wrong": 2448296039700,
+      "by_half": 2448296039700,
+      "by_three_quarters": 2448296039700
+    },
+    {
+      "m": 45,
+      "threshold": 39600,
+      "all": 707285522580,
+      "safe": 0,
+      "wrong": 707285522580,
+      "by_half": 707285522580,
+      "by_three_quarters": 707285522580
+    },
+    {
+      "m": 46,
+      "threshold": 41400,
+      "all": 184509266760,
+      "safe": 0,
+      "wrong": 184509266760,
+      "by_half": 184509266760,
+      "by_three_quarters": 184509266760
+    },
+    {
+      "m": 47,
+      "threshold": 43240,
+      "all": 43183019880,
+      "safe": 0,
+      "wrong": 43183019880,
+      "by_half": 43183019880,
+      "by_three_quarters": 43183019880
+    },
+    {
+      "m": 48,
+      "threshold": 45120,
+      "all": 8996462475,
+      "safe": 0,
+      "wrong": 8996462475,
+      "by_half": 8996462475,
+      "by_three_quarters": 8996462475
+    },
+    {
+      "m": 49,
+      "threshold": 47040,
+      "all": 1652411475,
+      "safe": 0,
+      "wrong": 1652411475,
+      "by_half": 1652411475,
+      "by_three_quarters": 1652411475
+    },
+    {
+      "m": 50,
+      "threshold": 49000,
+      "all": 264385836,
+      "safe": 0,
+      "wrong": 264385836,
+      "by_half": 264385836,
+      "by_three_quarters": 264385836
+    },
+    {
+      "m": 51,
+      "threshold": 51000,
+      "all": 36288252,
+      "safe": 0,
+      "wrong": 36288252,
+      "by_half": 36288252,
+      "by_three_quarters": 36288252
+    },
+    {
+      "m": 52,
+      "threshold": 53040,
+      "all": 4187106,
+      "safe": 0,
+      "wrong": 4187106,
+      "by_half": 4187106,
+      "by_three_quarters": 4187106
+    },
+    {
+      "m": 53,
+      "threshold": 55120,
+      "all": 395010,
+      "safe": 0,
+      "wrong": 395010,
+      "by_half": 395010,
+      "by_three_quarters": 395010
+    },
+    {
+      "m": 54,
+      "threshold": 57240,
+      "all": 29260,
+      "safe": 0,
+      "wrong": 29260,
+      "by_half": 29260,
+      "by_three_quarters": 29260
+    },
+    {
+      "m": 55,
+      "threshold": 59400,
+      "all": 1596,
+      "safe": 0,
+      "wrong": 1596,
+      "by_half": 1596,
+      "by_three_quarters": 1596
+    },
+    {
+      "m": 56,
+      "threshold": 61600,
+      "all": 57,
+      "safe": 0,
+      "wrong": 57,
+      "by_half": 57,
+      "by_three_quarters": 57
+    },
+    {
+      "m": 57,
+      "threshold": 63840,
+      "all": 1,
+      "safe": 0,
+      "wrong": 1,
+      "by_half": 1,
+      "by_three_quarters": 1
+    }
+  ]
+}

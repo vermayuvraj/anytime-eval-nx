@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the software if you use this implementation or its reproducibility tools."
+type: software
+title: "anytime-eval-nx"
+version: "0.1.0"
+date-released: "2026-12-26"
+authors:
+  - family-names: Verma
+    given-names: Yuvraj
+    orcid: "https://orcid.org/0009-0004-2138-3159"
+repository-code: "https://github.com/vermayuvraj/anytime-eval-nx"
+license: MIT
+keywords:
+  - sequential inference
+  - anytime-valid inference
+  - benchmarks
+  - model evaluation
+  - confidence sequences

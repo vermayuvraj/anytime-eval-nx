@@ -1,0 +1,604 @@
+{
+  "2606.20820v3": {
+    "title": [
+      "CELEUS: Certifiable and Efficient LLM Evaluation via E-Processes"
+    ],
+    "author": [
+      "Zhou, Zhijian",
+      "Ye, Zesheng",
+      "Chen, Zhaorun",
+      "Li, Bo",
+      "Liu, Feng"
+    ],
+    "date": [
+      "2026/06/18"
+    ],
+    "arxiv_id": [
+      "2606.20820"
+    ],
+    "pages": 74,
+    "sha256": "97c8283725ecb9b272b6ea5fa1c8eda16c52a6f5ed8a858577750152426d81ba",
+    "url": "https://arxiv.org/abs/2606.20820v3",
+    "pdf": "https://arxiv.org/pdf/2606.20820v3"
+  },
+  "2609.32211v1": {
+    "title": [
+      "Rank Confidence Sequences:Anytime-valid Leaderboards"
+    ],
+    "author": [
+      "Khosravi, Hamed",
+      "Huo, Xiaoming"
+    ],
+    "date": [
+      "2026/09/26"
+    ],
+    "arxiv_id": [
+      "2609.32211"
+    ],
+    "pages": 39,
+    "sha256": "4286cedff1d79d147e3172808ddb5448e92e1a8a76f2ee77cc5d34c1a9d59ae1",
+    "url": "https://arxiv.org/abs/2609.32211v1",
+    "pdf": "https://arxiv.org/pdf/2609.32211v1"
+  },
+  "2609.32248v2": {
+    "title": [
+      "Anytime-Valid LLM Leaderboards via Benchmark-weighted and Block-Factorized $e$-Processes"
+    ],
+    "author": [
+      "Gao, Hongfu",
+      "Zhang, Songxin",
+      "Xie, Zejian",
+      "Jing, Bingyi",
+      "Zhou, Wang",
+      "Liu, Yiming"
+    ],
+    "date": [
+      "2026/09/26"
+    ],
+    "arxiv_id": [
+      "2609.32248"
+    ],
+    "pages": 50,
+    "sha256": "f325d0b44823f870095786e5fd44e45fbf73876e7dbb7a1ffc9ca64185a1fe8b",
+    "url": "https://arxiv.org/abs/2609.32248v2",
+    "pdf": "https://arxiv.org/pdf/2609.32248v2"
+  },
+  "2612.17256v1": {
+    "title": [
+      "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth"
+    ],
+    "author": [
+      "Bielakova, Tatiana"
+    ],
+    "date": [
+      "2026/12/10"
+    ],
+    "arxiv_id": [
+      "2612.17256"
+    ],
+    "pages": 11,
+    "sha256": "5f71ffd2e8c2a2035afc642f8f8e2e658ef40d834c9e1912ee23bc4b4dfe3df0",
+    "url": "https://arxiv.org/abs/2612.17256v1",
+    "pdf": "https://arxiv.org/pdf/2612.17256v1"
+  },
+  "2611.41181v2": {
+    "title": [
+      "Pay Once, Certify Every Round: Anytime-Valid Verdicts for Self-Improving Programs"
+    ],
+    "author": [
+      "Wang, Ziming",
+      "Zhu, Jingmin",
+      "He, Yuheng",
+      "Yin, Qingyu",
+      "Li, Xiuyu"
+    ],
+    "date": [
+      "2026/11/30"
+    ],
+    "arxiv_id": [
+      "2611.41181"
+    ],
+    "pages": 33,
+    "sha256": "aeb96bf22bd890ba299ca521e093147d41df7c84454b33ac329f8577351090fe",
+    "url": "https://arxiv.org/abs/2611.41181v2",
+    "pdf": "https://arxiv.org/pdf/2611.41181v2"
+  },
+  "2606.15474v1": {
+    "title": [
+      "Who Drifted: the System or the Judge? Anytime-Valid Attribution in LLM Evaluation Pipelines"
+    ],
+    "author": [
+      "Li, Yitao"
+    ],
+    "date": [
+      "2026/06/13"
+    ],
+    "arxiv_id": [
+      "2606.15474"
+    ],
+    "pages": 24,
+    "sha256": "4b72c3fff3139b3f9720e2d9f745229414f82c190b443dda88521bd95f9b442a",
+    "url": "https://arxiv.org/abs/2606.15474v1",
+    "pdf": "https://arxiv.org/pdf/2606.15474v1"
+  },
+  "2611.30742v1": {
+    "title": [
+      "Transport-Safe Evaluation of LLM Agents: Trajectory-Dependent Judge Error and Anytime-Valid Auditing"
+    ],
+    "author": [
+      "Ameur, Yulliwas",
+      "Bouzefrane, Samia",
+      "Banerjee, Soumya"
+    ],
+    "date": [
+      "2026/11/23"
+    ],
+    "arxiv_id": [
+      "2611.30742"
+    ],
+    "pages": 10,
+    "sha256": "6798d8f34473451811adce548d42dac5a3f0509649f8c561d0d6b7cc7ee29ab2",
+    "url": "https://arxiv.org/abs/2611.30742v1",
+    "pdf": "https://arxiv.org/pdf/2611.30742v1"
+  },
+  "2010.09686v7": {
+    "title": [
+      "Estimating means of bounded random variables by betting"
+    ],
+    "author": [
+      "Waudby-Smith, Ian",
+      "Ramdas, Aaditya"
+    ],
+    "date": [
+      "2020/10/19"
+    ],
+    "arxiv_id": [
+      "2010.09686"
+    ],
+    "pages": 70,
+    "sha256": "d783b1200025fbdf89b0edf718c19712c1e7acfec263a4b07a68609b4d7ac4ef",
+    "url": "https://arxiv.org/abs/2010.09686v7",
+    "pdf": "https://arxiv.org/pdf/2010.09686v7"
+  },
+  "2006.04347v4": {
+    "title": [
+      "Confidence sequences for sampling without replacement"
+    ],
+    "author": [
+      "Waudby-Smith, Ian",
+      "Ramdas, Aaditya"
+    ],
+    "date": [
+      "2020/06/08"
+    ],
+    "arxiv_id": [
+      "2006.04347"
+    ],
+    "pages": 22,
+    "sha256": "8b21c70721e7676b6c03787a36645cea12395b2fd828c3a012b3975207beaf20",
+    "url": "https://arxiv.org/abs/2006.04347v4",
+    "pdf": "https://arxiv.org/pdf/2006.04347v4"
+  },
+  "2110.00115v6": {
+    "title": [
+      "Comparing Sequential Forecasters"
+    ],
+    "author": [
+      "Choe, Yo Joong",
+      "Ramdas, Aaditya"
+    ],
+    "date": [
+      "2021/09/30"
+    ],
+    "arxiv_id": [
+      "2110.00115"
+    ],
+    "pages": 61,
+    "sha256": "fd87e23a30c6657fd8dd272f671d0bd8a3aa469f5aafbec85a00bb9501764286",
+    "url": "https://arxiv.org/abs/2110.00115v6",
+    "pdf": "https://arxiv.org/pdf/2110.00115v6"
+  },
+  "2305.06884v1": {
+    "title": [
+      "Risk-limiting Financial Audits via Weighted Sampling without Replacement"
+    ],
+    "author": [
+      "Shekhar, Shubhanshu",
+      "Xu, Ziyu",
+      "Lipton, Zachary C.",
+      "Liang, Pierre J.",
+      "Ramdas, Aaditya"
+    ],
+    "date": [
+      "2023/05/08"
+    ],
+    "arxiv_id": [
+      "2305.06884"
+    ],
+    "pages": 23,
+    "sha256": "125ab42ae142679e829f62d188846b63c5a6a66170279ad021e35fc9a76cc140",
+    "url": "https://arxiv.org/abs/2305.06884v1",
+    "pdf": "https://arxiv.org/pdf/2305.06884v1"
+  },
+  "2205.03285v1": {
+    "title": [
+      "Cluster-Robust Inference: A Guide to Empirical Practice"
+    ],
+    "author": [
+      "MacKinnon, James G.",
+      "Nielsen, Morten Ørregaard",
+      "Webb, Matthew D."
+    ],
+    "date": [
+      "2022/05/06"
+    ],
+    "arxiv_id": [
+      "2205.03285"
+    ],
+    "pages": 57,
+    "sha256": "8f151977901cdb4c09b424a4c21eea1e7b54e8be7afaec5deb36d7bfe52dbaa6",
+    "url": "https://arxiv.org/abs/2205.03285v1",
+    "pdf": "https://arxiv.org/pdf/2205.03285v1"
+  },
+  "2501.09015v4": {
+    "title": [
+      "Family-wise Error Rate Control with E-values"
+    ],
+    "author": [
+      "Hartog, Will",
+      "Lei, Lihua"
+    ],
+    "date": [
+      "2025/01/15"
+    ],
+    "arxiv_id": [
+      "2501.09015"
+    ],
+    "pages": 51,
+    "sha256": "59d76ffb2a4239fdf3eade1140ebd1c1994ea8fb5d30a8ac47b473fa6ea9b079",
+    "url": "https://arxiv.org/abs/2501.09015v4",
+    "pdf": "https://arxiv.org/pdf/2501.09015v4"
+  },
+  "2502.08539v3": {
+    "title": [
+      "Anytime-valid FDR control with the stopped e-BH procedure"
+    ],
+    "author": [
+      "Wang, Hongjian",
+      "Dandapanthula, Sanjit",
+      "Ramdas, Aaditya"
+    ],
+    "date": [
+      "2025/02/12"
+    ],
+    "arxiv_id": [
+      "2502.08539"
+    ],
+    "pages": 16,
+    "sha256": "96daf46333165d1f66b1be0a2e6844ae247fb72a2d5d5d1186a81401d5c24e71",
+    "url": "https://arxiv.org/abs/2502.08539v3",
+    "pdf": "https://arxiv.org/pdf/2502.08539v3"
+  },
+  "2009.02824v5": {
+    "title": [
+      "False discovery rate control with e-values"
+    ],
+    "author": [
+      "Wang, Ruodu",
+      "Ramdas, Aaditya"
+    ],
+    "date": [
+      "2020/09/06"
+    ],
+    "arxiv_id": [
+      "2009.02824"
+    ],
+    "pages": 32,
+    "sha256": "ffe79e5f5eb04fd2f17a4e821352d28f5013c95e03ab08c093916d0fc615b453",
+    "url": "https://arxiv.org/abs/2009.02824v5",
+    "pdf": "https://arxiv.org/pdf/2009.02824v5"
+  },
+  "2409.06680v5": {
+    "title": [
+      "Sequential stratified inference for the mean"
+    ],
+    "author": [
+      "Spertus, Jacob V.",
+      "Sridhar, Mayuri",
+      "Stark, Philip B."
+    ],
+    "date": [
+      "2024/09/10"
+    ],
+    "arxiv_id": [
+      "2409.06680"
+    ],
+    "pages": 24,
+    "sha256": "2a11f9597012411768690cba29405ed0eb61d514b4c6b77bd1e8a0ef080dd916",
+    "url": "https://arxiv.org/abs/2409.06680v5",
+    "pdf": "https://arxiv.org/pdf/2409.06680v5"
+  },
+  "2609.37873v2": {
+    "title": [
+      "Target-Aware Sequential Inference: Pooled versus Stratified Anytime-Valid Designs"
+    ],
+    "author": [
+      "Hait, Subir"
+    ],
+    "date": [
+      "2026/09/29"
+    ],
+    "arxiv_id": [
+      "2609.37873"
+    ],
+    "pages": 58,
+    "sha256": "668c2a0d649bb095b411b9763528b0ca0945082870a6b331694ff4a6b0790011",
+    "url": "https://arxiv.org/abs/2609.37873v2",
+    "pdf": "https://arxiv.org/pdf/2609.37873v2"
+  },
+  "2604.01418v2": {
+    "title": [
+      "Cost-Efficient Estimation of General Abilities Across Benchmarks"
+    ],
+    "author": [
+      "Krumdick, Michael",
+      "Wiemerslage, Adam",
+      "Ebner, Seth",
+      "Lovering, Charles",
+      "Tanner, Chris"
+    ],
+    "date": [
+      "2026/04/01"
+    ],
+    "arxiv_id": [
+      "2604.01418"
+    ],
+    "pages": 32,
+    "sha256": "3ff17ec264c3b47ba2bc9a92fd242676c86f91e5e015d976959c036aa6df567c",
+    "url": "https://arxiv.org/abs/2604.01418v2",
+    "pdf": "https://arxiv.org/pdf/2604.01418v2"
+  },
+  "0908.2456v2": {
+    "title": [
+      "Descent polynomials for permutations with bounded drop size"
+    ],
+    "author": [
+      "Chung, Fan",
+      "Claesson, Anders",
+      "Dukes, Mark",
+      "Graham, Ron"
+    ],
+    "date": [
+      "2009/08/17"
+    ],
+    "arxiv_id": [
+      "0908.2456"
+    ],
+    "pages": 15,
+    "sha256": "2a19b197e4db354b8ecf31a35218dc7172a1ccf9aa45005da1d549909efdff6c",
+    "url": "https://arxiv.org/abs/0908.2456v2",
+    "pdf": "https://arxiv.org/pdf/0908.2456v2"
+  },
+  "2403.13787v2": {
+    "title": [
+      "RewardBench: Evaluating Reward Models for Language Modeling"
+    ],
+    "author": [
+      "Lambert, Nathan",
+      "Pyatkin, Valentina",
+      "Morrison, Jacob",
+      "Miranda, LJ",
+      "Lin, Bill Yuchen",
+      "Chandu, Khyathi",
+      "Dziri, Nouha",
+      "Kumar, Sachin",
+      "Zick, Tom",
+      "Choi, Yejin",
+      "Smith, Noah A.",
+      "Hajishirzi, Hannaneh"
+    ],
+    "date": [
+      "2024/03/20"
+    ],
+    "arxiv_id": [
+      "2403.13787"
+    ],
+    "pages": 44,
+    "sha256": "1fd2c5532ac0b5511bdebea15d270853a36c9a48dfb6d8bed4bf8cd8665a7728",
+    "url": "https://arxiv.org/abs/2403.13787v2",
+    "pdf": "https://arxiv.org/pdf/2403.13787v2"
+  },
+  "2310.06770v3": {
+    "title": [
+      "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?"
+    ],
+    "author": [
+      "Jimenez, Carlos E.",
+      "Yang, John",
+      "Wettig, Alexander",
+      "Yao, Shunyu",
+      "Pei, Kexin",
+      "Press, Ofir",
+      "Narasimhan, Karthik"
+    ],
+    "date": [
+      "2023/10/10"
+    ],
+    "arxiv_id": [
+      "2310.06770"
+    ],
+    "pages": 52,
+    "sha256": "f7e8e1df64129742b8199a21a042734519a823a1dafd6f48f8f3ddcfb48ee296",
+    "url": "https://arxiv.org/abs/2310.06770v3",
+    "pdf": "https://arxiv.org/pdf/2310.06770v3"
+  },
+  "2009.03300v3": {
+    "title": [
+      "Measuring Massive Multitask Language Understanding"
+    ],
+    "author": [
+      "Hendrycks, Dan",
+      "Burns, Collin",
+      "Basart, Steven",
+      "Zou, Andy",
+      "Mazeika, Mantas",
+      "Song, Dawn",
+      "Steinhardt, Jacob"
+    ],
+    "date": [
+      "2020/09/07"
+    ],
+    "arxiv_id": [
+      "2009.03300"
+    ],
+    "pages": 27,
+    "sha256": "d3a7b0f8589f5365ebfd34a3876a9a8b3fde83e0adb9ed19ccf8f0034bb48fc1",
+    "url": "https://arxiv.org/abs/2009.03300v3",
+    "pdf": "https://arxiv.org/pdf/2009.03300v3"
+  },
+  "2406.15877v5": {
+    "title": [
+      "BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions"
+    ],
+    "author": [
+      "Zhuo, Terry Yue",
+      "Vu, Minh Chien",
+      "Chim, Jenny",
+      "Hu, Han",
+      "Yu, Wenhao",
+      "Widyasari, Ratnadira",
+      "Yusuf, Imam Nur Bani",
+      "Zhan, Haolan",
+      "He, Junda",
+      "Paul, Indraneil",
+      "Brunner, Simon",
+      "Gong, Chen",
+      "Hoang, Thong",
+      "Zebaze, Armel Randy",
+      "Hong, Xiaoheng",
+      "Li, Wen-Ding",
+      "Kaddour, Jean",
+      "Xu, Ming",
+      "Zhang, Zhihan",
+      "Yadav, Prateek",
+      "Jain, Naman",
+      "Gu, Alex",
+      "Cheng, Zhoujun",
+      "Liu, Jiawei",
+      "Liu, Qian",
+      "Wang, Zijian",
+      "Hui, Binyuan",
+      "Muennighoff, Niklas",
+      "Lo, David",
+      "Fried, Daniel",
+      "Du, Xiaoning",
+      "de Vries, Harm",
+      "Von Werra, Leandro"
+    ],
+    "date": [
+      "2024/06/22"
+    ],
+    "arxiv_id": [
+      "2406.15877"
+    ],
+    "pages": 55,
+    "sha256": "deebbf8865ec3a4ff27f30dbb9e17f22d9805543689719a29fdf5e3cea9219a4",
+    "url": "https://arxiv.org/abs/2406.15877v5",
+    "pdf": "https://arxiv.org/pdf/2406.15877v5"
+  },
+  "2611.37108v1": {
+    "title": [
+      "Anytime-Valid Model Evaluation with Selective Queries: Top-K Identification and Target Qualification"
+    ],
+    "author": [
+      "Kuang, Qi",
+      "Xia, Yin"
+    ],
+    "date": [
+      "2026/11/27"
+    ],
+    "arxiv_id": [
+      "2611.37108"
+    ],
+    "pages": 35,
+    "sha256": "d6777a354934dfe2d16a1a70021a2727b63d8a8457c1f37b135a249af96fe1d3",
+    "url": "https://arxiv.org/abs/2611.37108v1",
+    "pdf": "https://arxiv.org/pdf/2611.37108v1"
+  },
+  "2610.10597v1": {
+    "title": [
+      "Certified Corruption Budgets: Anytime-Valid Leaderboard Claims under Adaptive Rigging"
+    ],
+    "author": [
+      "Khosravi, Hamed",
+      "Huo, Xiaoming"
+    ],
+    "date": [
+      "2026/10/06"
+    ],
+    "arxiv_id": [
+      "2610.10597"
+    ],
+    "pages": 36,
+    "sha256": "94a6ae1373af700e3b58a9fd4a929e3ad6e10e6f6c66921a56ee0975ce8c1ed3",
+    "url": "https://arxiv.org/abs/2610.10597v1",
+    "pdf": "https://arxiv.org/pdf/2610.10597v1"
+  },
+  "2611.39541v1": {
+    "title": [
+      "GateAudit: Exact-Rational Risk-Limiting Audits with Causal Envelopes and Adaptive Re-Anchoring for Executable Agent Evaluation"
+    ],
+    "author": [
+      "Panda, Silu"
+    ],
+    "date": [
+      "2026/11/29"
+    ],
+    "arxiv_id": [
+      "2611.39541"
+    ],
+    "pages": 15,
+    "sha256": "691d92e7f244497738b6b1447bde2d6e044aa6a9e452bc4171d9bf502849f9cb",
+    "url": "https://arxiv.org/abs/2611.39541v1",
+    "pdf": "https://arxiv.org/pdf/2611.39541v1"
+  },
+  "2610.25613v1": {
+    "title": [
+      "Anytime-Valid Inference in Linear Models with Clustered Outcomes: Exact Multivariate Tests and Cluster-Robust Confidence Sequences"
+    ],
+    "author": [
+      "Lindon, Michael"
+    ],
+    "date": [
+      "2026/10/19"
+    ],
+    "arxiv_id": [
+      "2610.25613"
+    ],
+    "pages": 74,
+    "sha256": "d78620b18ceed6925840ef92fe2bcb3f83de2175166a946add035b5900a83b82",
+    "url": "https://arxiv.org/abs/2610.25613v1",
+    "pdf": "https://arxiv.org/pdf/2610.25613v1"
+  },
+  "2610.33262v2": {
+    "title": [
+      "Not All Mislabels Are Equal: Efficient Task-Aware Auditing with Confidence Sequences"
+    ],
+    "author": [
+      "Lin, Fangyuan",
+      "Krever, Noah",
+      "Černý, Jakub",
+      "Xu, Lily"
+    ],
+    "date": [
+      "2026/10/23"
+    ],
+    "arxiv_id": [
+      "2610.33262"
+    ],
+    "pages": 41,
+    "sha256": "b23d760deb18478dd7a38de6cfc946cf3b5c7923e6328bbcf678c9e7822e0419",
+    "url": "https://arxiv.org/abs/2610.33262v2",
+    "pdf": "https://arxiv.org/pdf/2610.33262v2"
+  }
+}

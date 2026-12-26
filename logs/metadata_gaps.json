@@ -1,0 +1,44 @@
+[
+  {
+    "path": "metadata/verified/20250805_openhands-Qwen3-Coder-30B-A3B-Instruct.yaml",
+    "url": "https://raw.githubusercontent.com/swe-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20250805_openhands-Qwen3-Coder-30B-A3B-Instruct/metadata.yaml",
+    "rev": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+    "reason": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/swe-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20250805_openhands-Qwen3-Coder-30B-A3B-Instruct/metadata.yaml"
+  },
+  {
+    "path": "metadata/verified/20250805_openhands-Qwen3-Coder-480B-A35B-Instruct.yaml",
+    "url": "https://raw.githubusercontent.com/swe-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20250805_openhands-Qwen3-Coder-480B-A35B-Instruct/metadata.yaml",
+    "rev": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+    "reason": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/swe-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20250805_openhands-Qwen3-Coder-480B-A35B-Instruct/metadata.yaml"
+  },
+  {
+    "path": "metadata/verified/20250806_SWE-Exp_DeepSeek-V3.yaml",
+    "url": "https://raw.githubusercontent.com/swe-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20250806_SWE-Exp_DeepSeek-V3/metadata.yaml",
+    "rev": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+    "reason": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/swe-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20250806_SWE-Exp_DeepSeek-V3/metadata.yaml"
+  },
+  {
+    "path": "metadata/verified/20250728_zai_glm4-5.yaml",
+    "url": "https://raw.githubusercontent.com/swe-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20250728_zai_glm4-5/metadata.yaml",
+    "rev": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+    "reason": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/swe-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20250728_zai_glm4-5/metadata.yaml"
+  },
+  {
+    "path": "metadata/verified/20250929_Prometheus_v1.2_gpt5.yaml",
+    "url": "https://raw.githubusercontent.com/swe-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20250929_Prometheus_v1.2_gpt5/metadata.yaml",
+    "rev": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+    "reason": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/swe-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20250929_Prometheus_v1.2_gpt5/metadata.yaml"
+  },
+  {
+    "path": "metadata/verified/20250930_zai_glm4-6.yaml",
+    "url": "https://raw.githubusercontent.com/swe-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20250930_zai_glm4-6/metadata.yaml",
+    "rev": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+    "reason": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/swe-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20250930_zai_glm4-6/metadata.yaml"
+  },
+  {
+    "path": "metadata/verified/20251015_Prometheus_v1.2.1_gpt5.yaml",
+    "url": "https://raw.githubusercontent.com/swe-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20251015_Prometheus_v1.2.1_gpt5/metadata.yaml",
+    "rev": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+    "reason": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/swe-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20251015_Prometheus_v1.2.1_gpt5/metadata.yaml"
+  }
+]

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.npz binary
+*.parquet binary
+data/raw/manifest.jsonl -text
+data/raw/metadata.jsonl -text
+data/raw/external.jsonl -text

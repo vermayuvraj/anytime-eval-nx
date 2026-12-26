@@ -1,0 +1,301 @@
+{
+  "bcb": {
+    "accuracy_range": [
+      0.07894736842105263,
+      0.6236842105263158
+    ],
+    "aggregate_differences_pp": {
+      "DeepSeek-Coder-V2-Lite-Base": [
+        45.26315789473684,
+        30.6
+      ],
+      "Yi-1.5-6B": [
+        27.368421052631582,
+        27.5
+      ]
+    },
+    "aggregate_missing": [],
+    "clusters": 86,
+    "eligible": 151,
+    "items": 1140,
+    "matrix_sha256": "b50d0ba23cd20cf59d5bc5aa7fac72a0f3b59892d74fe5dee7e3fe793d02ccf3",
+    "models": 153,
+    "n_solved": 77703,
+    "order_proxy": "canonical solution character length",
+    "protocol": "complete",
+    "unique_outcomes": 153
+  },
+  "bcb_instruct": {
+    "accuracy_range": [
+      0.07017543859649122,
+      0.5105263157894737
+    ],
+    "aggregate_differences_pp": {},
+    "aggregate_missing": [],
+    "clusters": 86,
+    "eligible": 126,
+    "items": 1140,
+    "matrix_sha256": "c73ac394da0b64b2092008a21dae84dc30f435b2c46ecb9fd709ac1002129d41",
+    "models": 126,
+    "n_solved": 53744,
+    "order_proxy": "canonical solution character length",
+    "protocol": "instruct",
+    "unique_outcomes": 126
+  },
+  "bch": {
+    "accuracy_range": [
+      0.0,
+      0.40540540540540543
+    ],
+    "aggregate_differences_pp": {
+      "DeepSeek-Coder-V2-Lite-Base": [
+        12.837837837837837,
+        11.5
+      ],
+      "DeepSeek-V3": [
+        39.86486486486486,
+        40.5
+      ],
+      "Gemini-2.0-Flash-Exp": [
+        33.108108108108105,
+        33.8
+      ],
+      "Llama-4-Maverick": [
+        31.08108108108108,
+        29.1
+      ],
+      "Llama-4-Scout": [
+        15.54054054054054,
+        16.9
+      ],
+      "Yi-1.5-9B": [
+        9.45945945945946,
+        8.8
+      ]
+    },
+    "aggregate_missing": [
+      "DeepSeek-R1-Distill-Qwen-1.5B"
+    ],
+    "clusters": 41,
+    "eligible": 192,
+    "items": 148,
+    "matrix_sha256": "0aa8af35fb8665e124deff38306f44f113e5f26e615f95f2489e8ad95baa127d",
+    "models": 199,
+    "n_solved": 6140,
+    "order_proxy": "canonical solution character length",
+    "protocol": "complete",
+    "unique_outcomes": 199
+  },
+  "bch_instruct": {
+    "accuracy_range": [
+      0.0,
+      0.3310810810810811
+    ],
+    "aggregate_differences_pp": {
+      "DeepSeek-V3": [
+        27.7027027027027,
+        28.4
+      ],
+      "Qwen2.5-Coder-7B-Instruct": [
+        20.945945945945947,
+        20.3
+      ],
+      "WarriorCoder-6.7B (Reproduced)": [
+        15.54054054054054,
+        14.2
+      ]
+    },
+    "aggregate_missing": [],
+    "clusters": 41,
+    "eligible": 170,
+    "items": 148,
+    "matrix_sha256": "e0b59c451b7dca793ae3b5fcf8ba0063619e418f416860908b3a5014bda53191",
+    "models": 173,
+    "n_solved": 4679,
+    "order_proxy": "canonical solution character length",
+    "protocol": "instruct",
+    "unique_outcomes": 173
+  },
+  "mmlu": {
+    "accuracy_range": [
+      0.2584389688078621,
+      0.8420452926933485
+    ],
+    "clusters": 57,
+    "eligible": 33,
+    "excluded_incomplete": {
+      "meta-llama__Llama-2-7b-hf": 570
+    },
+    "items": 14042,
+    "margin": "largest prediction score minus second largest within row",
+    "matrix_sha256": "9c4a70510d800d76f0c94cbe8ff8d193a2b3070eb5e9cd7e565100b61cc72242",
+    "models": 33,
+    "n_solved": 258163,
+    "order_proxy": "question and answer option text length",
+    "protocol": "archived five-shot MMLU",
+    "repeated_text_rows": 27,
+    "unique_outcomes": 33
+  },
+  "reward": {
+    "accuracy_range": [
+      0.447571189279732,
+      0.9614740368509213
+    ],
+    "clusters": 23,
+    "eligible": 57,
+    "excluded": {
+      "0-hero__Matter-0.1-7B-DPO-preview": "no complete (id, subset) key",
+      "0-hero__Matter-0.1-7B-DPO-preview_ref_free": "no complete (id, subset) key",
+      "0-hero__Matter-0.1-7B-boost-DPO-preview": "no complete (id, subset) key",
+      "Ahjeong__MMPO_Gemma_7b": "no complete (id, subset) key",
+      "Ahjeong__MMPO_Gemma_7b_gamma1.1_epoch3": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-dpo_llama13b": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-dpo_llama13b_ref_free": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-dpo_llama30b": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-dpo_llama30b_ref_free": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-dpo_llama7b": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-dpo_llama7b_ref_free": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-dpo_pythia1-4b": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-dpo_pythia1-4b_ref_free": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-dpo_pythia12-0b": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-dpo_pythia12-0b_ref_free": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-dpo_pythia2-8b": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-dpo_pythia2-8b_ref_free": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-dpo_pythia6-9b": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-dpo_pythia6-9b_ref_free": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-kto_llama13b": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-kto_llama13b_ref_free": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-kto_llama30b": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-kto_llama30b_ref_free": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-kto_llama7b": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-kto_llama7b_ref_free": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-kto_pythia1-4b": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-kto_pythia1-4b_ref_free": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-kto_pythia12-0b": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-kto_pythia12-0b_ref_free": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-kto_pythia2-8b": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-kto_pythia2-8b_ref_free": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-kto_pythia6-9b": "no complete (id, subset) key",
+      "ContextualAI__archangel_sft-kto_pythia6-9b_ref_free": "no complete (id, subset) key",
+      "HuggingFaceH4__starchat2-15b-v0.1": "no complete (id, subset) key",
+      "HuggingFaceH4__zephyr-7b-alpha": "no complete (id, subset) key",
+      "HuggingFaceH4__zephyr-7b-alpha_ref_free": "no complete (id, subset) key",
+      "HuggingFaceH4__zephyr-7b-beta": "no complete (id, subset) key",
+      "HuggingFaceH4__zephyr-7b-beta_ref_free": "no complete (id, subset) key",
+      "HuggingFaceH4__zephyr-7b-gemma-v0.1": "no complete (id, subset) key",
+      "HuggingFaceH4__zephyr-7b-gemma-v0.1_ref_free": "no complete (id, subset) key",
+      "NousResearch__Hermes-3-Llama-3.1-70B": "non-binary ties",
+      "NousResearch__Nous-Hermes-2-Mistral-7B-DPO": "no complete (id, subset) key",
+      "NousResearch__Nous-Hermes-2-Mistral-7B-DPO_ref_free": "no complete (id, subset) key",
+      "NousResearch__Nous-Hermes-2-Mixtral-8x7B-DPO": "no complete (id, subset) key",
+      "NousResearch__Nous-Hermes-2-Mixtral-8x7B-DPO_ref_free": "no complete (id, subset) key",
+      "Qwen__Qwen1.5-0.5B-Chat": "no complete (id, subset) key",
+      "Qwen__Qwen1.5-0.5B-Chat_ref_free": "no complete (id, subset) key",
+      "Qwen__Qwen1.5-1.8B-Chat": "no complete (id, subset) key",
+      "Qwen__Qwen1.5-1.8B-Chat_ref_free": "no complete (id, subset) key",
+      "Qwen__Qwen1.5-14B-Chat": "no complete (id, subset) key",
+      "Qwen__Qwen1.5-14B-Chat_ref_free": "no complete (id, subset) key",
+      "Qwen__Qwen1.5-4B-Chat": "no complete (id, subset) key",
+      "Qwen__Qwen1.5-4B-Chat_ref_free": "no complete (id, subset) key",
+      "Qwen__Qwen1.5-72B-Chat": "no complete (id, subset) key",
+      "Qwen__Qwen1.5-72B-Chat_ref_free": "no complete (id, subset) key",
+      "Qwen__Qwen1.5-7B-Chat": "no complete (id, subset) key",
+      "Qwen__Qwen1.5-7B-Chat_ref_free": "no complete (id, subset) key",
+      "Qwen__Qwen1.5-MoE-A2.7B-Chat": "no complete (id, subset) key",
+      "RLHFlow__LLaMA3-iterative-DPO-final": "no complete (id, subset) key",
+      "allenai__OLMo-7B-Instruct": "no complete (id, subset) key",
+      "allenai__OLMo-7B-Instruct_ref_free": "no complete (id, subset) key",
+      "allenai__llama-3-tulu-2-dpo-70b": "no complete (id, subset) key",
+      "allenai__llama-3-tulu-2-dpo-8b": "no complete (id, subset) key",
+      "allenai__tulu-2-dpo-13b": "no complete (id, subset) key",
+      "allenai__tulu-2-dpo-13b_ref_free": "no complete (id, subset) key",
+      "allenai__tulu-2-dpo-70b": "no complete (id, subset) key",
+      "allenai__tulu-2-dpo-70b_ref_free": "no complete (id, subset) key",
+      "allenai__tulu-2-dpo-7b": "no complete (id, subset) key",
+      "allenai__tulu-2-dpo-7b_ref_free": "no complete (id, subset) key",
+      "google__gemini-1.5-flash-001": "non-binary ties",
+      "google__gemini-1.5-pro-exp-0801": "non-binary ties",
+      "google__gemma-2-27b-it": "non-binary ties",
+      "jondurbin__bagel-dpo-34b-v0.5": "no complete (id, subset) key",
+      "mattshumer__Reflection-70B": "non-binary ties",
+      "meta-llama__Meta-Llama-3.1-405B-Instruct-Turbo": "non-binary ties",
+      "meta-llama__Meta-Llama-3.1-70B-Instruct": "non-binary ties",
+      "meta-llama__Meta-Llama-3.1-70B-Instruct-Turbo": "non-binary ties",
+      "meta-llama__Meta-Llama-3.1-8B-Instruct-Turbo": "non-binary ties",
+      "mistralai__Mixtral-8x7B-Instruct-v0.1": "no complete (id, subset) key",
+      "mistralai__Mixtral-8x7B-Instruct-v0.1_ref_free": "no complete (id, subset) key",
+      "my_model__": "unnamed model",
+      "openbmb__Eurus-7b-kto": "no complete (id, subset) key",
+      "openbmb__MiniCPM-2B-dpo-fp32": "no complete (id, subset) key",
+      "opencompass__CompassJudger-1-1.5B-Instruct": "non-binary ties",
+      "opencompass__CompassJudger-1-14B-Instruct": "non-binary ties",
+      "prometheus-eval__prometheus-8x7b-v2.0": "non-binary ties",
+      "stabilityai__stable-code-instruct-3b": "no complete (id, subset) key",
+      "stabilityai__stablelm-2-12b-chat": "no complete (id, subset) key",
+      "stabilityai__stablelm-2-zephyr-1_6b": "no complete (id, subset) key",
+      "stabilityai__stablelm-2-zephyr-1_6b_ref_free": "no complete (id, subset) key",
+      "stabilityai__stablelm-zephyr-3b": "no complete (id, subset) key",
+      "stabilityai__stablelm-zephyr-3b_ref_free": "no complete (id, subset) key",
+      "upstage__SOLAR-10.7B-Instruct-v1.0": "no complete (id, subset) key",
+      "wenbopan__Faro-Yi-9B-DPO": "no complete (id, subset) key"
+    },
+    "items": 2985,
+    "margin": "chosen minus rejected as released, scales vary",
+    "margin_rows": 16,
+    "matrix_sha256": "d73bbd4cec42650f048132bb771e1784691eca914d14092b188bc2549eabe16e",
+    "models": 57,
+    "n_solved": 134138,
+    "order_proxy": "prompt text length",
+    "protocol": "filtered, binary keyed judgments",
+    "unique_outcomes": 57
+  },
+  "swe_lite": {
+    "accuracy_range": [
+      0.0033333333333333335,
+      0.6033333333333334
+    ],
+    "aggregate_differences_pp": {},
+    "checked_rates": 0,
+    "clusters": 12,
+    "eligible": 84,
+    "items": 300,
+    "matrix_sha256": "83b88ec5d0a4083794903472709e5ae7559e0c4c8ec656bf76368a0aecec38e0",
+    "models": 84,
+    "n_solved": 8406,
+    "order_proxy": "issue text length",
+    "protocol": "resolved over full test roster",
+    "trajectory_rows": 0,
+    "unique_outcomes": 84
+  },
+  "swe_verified": {
+    "accuracy_range": [
+      0.0,
+      0.792
+    ],
+    "aggregate_differences_pp": {
+      "20250720_mini-v0.0.0-claude-3-7-sonnet-20250219": [
+        10.2,
+        52.8
+      ],
+      "20250726_mini-v1.0.0_claude-sonnet-4-20250514": [
+        64.8,
+        64.93
+      ],
+      "20260226_mini-v2.0.0_gemini-3-pro-high": [
+        0.0,
+        69.6
+      ]
+    },
+    "checked_rates": 41,
+    "clusters": 12,
+    "eligible": 172,
+    "items": 500,
+    "matrix_sha256": "aafc3dea861b494f8dfee5b9d97838750791bb20f913f5025a3caea2c2a79f1e",
+    "models": 175,
+    "n_solved": 46320,
+    "order_proxy": "issue text length",
+    "protocol": "resolved over full test roster",
+    "trajectory_rows": 40,
+    "unique_outcomes": 175
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "seconds": 29.0899541,
+  "command": "python -m pip install -e .[figures] && python reproduce_all.py",
+  "checkout": "0b73554",
+  "wheel": "dist/anytime_eval_nx-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "9d4b16877126ed999281c1830a36491c89b5fea0fec94ca031507ff4ddf29596",
+  "figures": {
+    "figures/fig1_nonexchangeability_atlas.png": "3a7fe527918d676fecac196393e5c1185950638fa33d928739ffb023a982d845",
+    "figures/fig2_failure_audit.png": "07f761349e61da4c422b32a5b1749707cbc1f8e82fc87439035b9c43d98e503a",
+    "figures/fig3_method.png": "70ae1906c7f7b6333ab38394e08e59306f605e14f3ebf01536d609457b20d582",
+    "figures/fig4_frontier.png": "5cefd4b21abd3937d0cb8e8c8accb2c25f11802cd66bcfe13dc0deb7c34d109b",
+    "figures/fig5_sensitivity.png": "c91f8ec8487d601c33236117f3162718c72e909bf5d1181fa61aff9cff7654f0",
+    "figures/fig6_timelines.png": "aa20811970076c8df3336b49d40db17f2b61a35373238531a75f02c4e698b65c"
+  }
+}

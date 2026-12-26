@@ -1,0 +1,10 @@
+{
+  "ungated_query": "https://huggingface.co/api/datasets?author=open-llm-leaderboard&gated=false&limit=1000",
+  "ungated_ids": [
+    "open-llm-leaderboard/requests",
+    "open-llm-leaderboard/results",
+    "open-llm-leaderboard/contents",
+    "open-llm-leaderboard/official-providers"
+  ],
+  "decision": "Use open-llm-leaderboard-old, historical five-shot MMLU details. Skip gated current release."
+}

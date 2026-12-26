@@ -1,0 +1,53 @@
+{
+  "wild": {
+    "models": 65,
+    "eligible": 65,
+    "items": 6454,
+    "unique_outcomes": 65,
+    "clusters": 26,
+    "matrix_sha256": "8cc93743213be4712bfda04020765ec0dac987e85125c1e82222226f77920121",
+    "n_solved": 248985,
+    "accuracy_range": [
+      0.32290052680508213,
+      0.8032228075612023
+    ],
+    "distinct_keys": 109566,
+    "duplicate_keys": 1226,
+    "incomplete_keys": 2,
+    "clean_keys": 108338,
+    "without_mmlu": 94459,
+    "no_length": 248,
+    "task_size": {
+      "arc_challenge": 256,
+      "arc_easy": 256,
+      "bbeh": 256,
+      "bbh": 256,
+      "bigcodebench": 256,
+      "boolq": 256,
+      "chembench": 256,
+      "commonsense_qa": 256,
+      "drop": 256,
+      "finance_fundamentals": 256,
+      "gsm8k": 256,
+      "gsm_symbolic": 256,
+      "hellaswag": 256,
+      "ifeval": 256,
+      "math": 256,
+      "medqa": 256,
+      "mmlu_pro": 256,
+      "paws": 256,
+      "piqa": 256,
+      "pre_flight": 256,
+      "race_h": 256,
+      "squad": 256,
+      "truthfulqa": 256,
+      "winogrande": 256,
+      "musr": 250,
+      "aime": 60
+    },
+    "zeros": {
+      "input_tokens": 0,
+      "output_tokens": 13
+    }
+  }
+}

@@ -1,0 +1,452 @@
+[
+  {
+    "source": "https://huggingface.co/datasets/allenai/reward-bench",
+    "revision": "168d848cdbbea9764fae4a544dc9ca1e6cca4931",
+    "api": "https://huggingface.co/api/datasets/allenai/reward-bench/revision/168d848cdbbea9764fae4a544dc9ca1e6cca4931",
+    "found": true,
+    "license": "odc-by",
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/allenai/reward-bench-results",
+    "revision": "96302cc604e4f257dc526272c803c4eff27e3469",
+    "api": "https://huggingface.co/api/datasets/allenai/reward-bench-results/revision/96302cc604e4f257dc526272c803c4eff27e3469",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/bigcode/bigcodebench",
+    "revision": "b74c0d0bf70d2c0bc459be537895cca163007f1a",
+    "api": "https://huggingface.co/api/datasets/bigcode/bigcodebench/revision/b74c0d0bf70d2c0bc459be537895cca163007f1a",
+    "found": true,
+    "license": "apache-2.0",
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/bigcode/bigcodebench-domain",
+    "revision": "6176f481d57f387b4c331c136b2b48b153744665",
+    "api": "https://huggingface.co/api/datasets/bigcode/bigcodebench-domain/revision/6176f481d57f387b4c331c136b2b48b153744665",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/bigcode/bigcodebench-hard",
+    "revision": "298d2cc7b96612e15e47313c3603ee124cee0c1f",
+    "api": "https://huggingface.co/api/datasets/bigcode/bigcodebench-hard/revision/298d2cc7b96612e15e47313c3603ee124cee0c1f",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/bigcode/bigcodebench-hard-domain",
+    "revision": "28d9d3f1ca631eb85b1778bcba8b9888ea6ac093",
+    "api": "https://huggingface.co/api/datasets/bigcode/bigcodebench-hard-domain/revision/28d9d3f1ca631eb85b1778bcba8b9888ea6ac093",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/bigcode/bigcodebench-hard-perf",
+    "revision": "c5305299b888e236d18793a66cda50ed6fa4af98",
+    "api": "https://huggingface.co/api/datasets/bigcode/bigcodebench-hard-perf/revision/c5305299b888e236d18793a66cda50ed6fa4af98",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/bigcode/bigcodebench-hard-results",
+    "revision": "522a45334d838a87b421ac96db27b2ef7fc165bb",
+    "api": "https://huggingface.co/api/datasets/bigcode/bigcodebench-hard-results/revision/522a45334d838a87b421ac96db27b2ef7fc165bb",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/bigcode/bigcodebench-hard-solve-rate",
+    "revision": "c491657f5cccc719b4aee6ba19cac389cd0497af",
+    "api": "https://huggingface.co/api/datasets/bigcode/bigcodebench-hard-solve-rate/revision/c491657f5cccc719b4aee6ba19cac389cd0497af",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/bigcode/bigcodebench-perf",
+    "revision": "249b3054d25ae61746e8fbe014782ebe4526f844",
+    "api": "https://huggingface.co/api/datasets/bigcode/bigcodebench-perf/revision/249b3054d25ae61746e8fbe014782ebe4526f844",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/bigcode/bigcodebench-results",
+    "revision": "08ceb6b15ecd9c0f7c82932e4e248208ffeeb9b4",
+    "api": "https://huggingface.co/api/datasets/bigcode/bigcodebench-results/revision/08ceb6b15ecd9c0f7c82932e4e248208ffeeb9b4",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/bigcode/bigcodebench-solve-rate",
+    "revision": "18a48547eade70496554e69b01dac52ad26bb297",
+    "api": "https://huggingface.co/api/datasets/bigcode/bigcodebench-solve-rate/revision/18a48547eade70496554e69b01dac52ad26bb297",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/bigcode/se_bcb_results",
+    "revision": "0389285ff9978af7ca7037fed249267d7fab6889",
+    "api": "https://huggingface.co/api/datasets/bigcode/se_bcb_results/revision/0389285ff9978af7ca7037fed249267d7fab6889",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/kensho/WILD",
+    "revision": "fe90808058cbfe6748ce6d17f1af8e3bc087a681",
+    "api": "https://huggingface.co/api/datasets/kensho/WILD/revision/fe90808058cbfe6748ce6d17f1af8e3bc087a681",
+    "found": true,
+    "license": "apache-2.0",
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_01-ai__Yi-34B",
+    "revision": "7ed6744a3c59fb5e2fd3cd84c65b824c3249caad",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_01-ai__Yi-34B/revision/7ed6744a3c59fb5e2fd3cd84c65b824c3249caad",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_01-ai__Yi-6B",
+    "revision": "d7774e4e16ec1c907ad05ae5a44897c30bfeba71",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_01-ai__Yi-6B/revision/d7774e4e16ec1c907ad05ae5a44897c30bfeba71",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_EleutherAI__gpt-j-6b",
+    "revision": "d7a94c6a73652919b68f419984d49681aec3ce82",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_EleutherAI__gpt-j-6b/revision/d7a94c6a73652919b68f419984d49681aec3ce82",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_EleutherAI__pythia-1.4b",
+    "revision": "1c4627e7938e693e985d9d05d2cb8d83446b4f75",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_EleutherAI__pythia-1.4b/revision/1c4627e7938e693e985d9d05d2cb8d83446b4f75",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_EleutherAI__pythia-12b-deduped",
+    "revision": "59be791c9d6a7d48ae862f20a057fee31990dbb3",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_EleutherAI__pythia-12b-deduped/revision/59be791c9d6a7d48ae862f20a057fee31990dbb3",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_EleutherAI__pythia-410m",
+    "revision": "87393953c16f00c31836166e518cb276574a0068",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_EleutherAI__pythia-410m/revision/87393953c16f00c31836166e518cb276574a0068",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_HuggingFaceH4__zephyr-7b-beta",
+    "revision": "85a185a10ae997dd5735801d640128dcec35659c",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_HuggingFaceH4__zephyr-7b-beta/revision/85a185a10ae997dd5735801d640128dcec35659c",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_Qwen__Qwen1.5-1.8B",
+    "revision": "7de9acc248201d00e5a8a7164b940e9b4cd29d37",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_Qwen__Qwen1.5-1.8B/revision/7de9acc248201d00e5a8a7164b940e9b4cd29d37",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_Qwen__Qwen1.5-72B",
+    "revision": "956be9d0f8a9dd9f6a0b87f619a6796533d8e6ef",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_Qwen__Qwen1.5-72B/revision/956be9d0f8a9dd9f6a0b87f619a6796533d8e6ef",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_Qwen__Qwen1.5-7B",
+    "revision": "9145a4e6fa848d313020cb90818aebe53c8af54e",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_Qwen__Qwen1.5-7B/revision/9145a4e6fa848d313020cb90818aebe53c8af54e",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_Qwen__Qwen2-72B",
+    "revision": "c9f8efb5167e1f82055d221c99059e351737fd03",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_Qwen__Qwen2-72B/revision/c9f8efb5167e1f82055d221c99059e351737fd03",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_deepseek-ai__deepseek-llm-67b-base",
+    "revision": "6fb6047f47a07660aa7d79628d60afefd9411aa1",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_deepseek-ai__deepseek-llm-67b-base/revision/6fb6047f47a07660aa7d79628d60afefd9411aa1",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_facebook__opt-125m",
+    "revision": "263c5257d078fb176eb4891a41d0d60d934faffe",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_facebook__opt-125m/revision/263c5257d078fb176eb4891a41d0d60d934faffe",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_google__gemma-2b",
+    "revision": "169ea8a9c3528d61acdb2c164d0d51b76aca712e",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_google__gemma-2b/revision/169ea8a9c3528d61acdb2c164d0d51b76aca712e",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_google__gemma-7b",
+    "revision": "7564338502c91c9291ecb04ea4718d75d3cd1043",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_google__gemma-7b/revision/7564338502c91c9291ecb04ea4718d75d3cd1043",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_gpt2",
+    "revision": "ca87dc699a0ee4a368d63dd8a9532cc3bd903f00",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_gpt2/revision/ca87dc699a0ee4a368d63dd8a9532cc3bd903f00",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_meta-llama__Llama-2-13b-hf",
+    "revision": "0335fc4acc9a8eda4d616f93d53dee577bff076f",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_meta-llama__Llama-2-13b-hf/revision/0335fc4acc9a8eda4d616f93d53dee577bff076f",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_meta-llama__Llama-2-70b-hf",
+    "revision": "101de062efac85539ad6d289c96ec763d61e4787",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_meta-llama__Llama-2-70b-hf/revision/101de062efac85539ad6d289c96ec763d61e4787",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_meta-llama__Llama-2-7b-hf",
+    "revision": "297e285fda3d6fb174210a88a941e99e98056f34",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_meta-llama__Llama-2-7b-hf/revision/297e285fda3d6fb174210a88a941e99e98056f34",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_meta-llama__Meta-Llama-3-70B",
+    "revision": "dba880b45aa76ffb9570e1f831498f26930bf854",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_meta-llama__Meta-Llama-3-70B/revision/dba880b45aa76ffb9570e1f831498f26930bf854",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_meta-llama__Meta-Llama-3-70B-Instruct",
+    "revision": "a7395589624a28a51a36495ef480e54b6ddcfd78",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_meta-llama__Meta-Llama-3-70B-Instruct/revision/a7395589624a28a51a36495ef480e54b6ddcfd78",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_meta-llama__Meta-Llama-3-8B",
+    "revision": "db0a9a321c769ebd745b28f3509a6f14ee9a3eb5",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_meta-llama__Meta-Llama-3-8B/revision/db0a9a321c769ebd745b28f3509a6f14ee9a3eb5",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_meta-llama__Meta-Llama-3-8B-Instruct",
+    "revision": "0bb67ddda727931a9e7428fdab9f3654a737b1a8",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_meta-llama__Meta-Llama-3-8B-Instruct/revision/0bb67ddda727931a9e7428fdab9f3654a737b1a8",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_microsoft__Phi-3-mini-4k-instruct",
+    "revision": "1ab1a9435c2db6363526943e372bfac24a36ce34",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_microsoft__Phi-3-mini-4k-instruct/revision/1ab1a9435c2db6363526943e372bfac24a36ce34",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_microsoft__phi-2",
+    "revision": "ffbee054726981feed0f91879cd7e023a868cb58",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_microsoft__phi-2/revision/ffbee054726981feed0f91879cd7e023a868cb58",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_mistralai__Mistral-7B-Instruct-v0.2",
+    "revision": "854bfd2152288daa47fdc595514b6184ab557f40",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_mistralai__Mistral-7B-Instruct-v0.2/revision/854bfd2152288daa47fdc595514b6184ab557f40",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_mistralai__Mistral-7B-v0.1",
+    "revision": "7b4f5b61de1f8f11f143aa59f90349d79b8d16e5",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_mistralai__Mistral-7B-v0.1/revision/7b4f5b61de1f8f11f143aa59f90349d79b8d16e5",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_mistralai__Mixtral-8x22B-Instruct-v0.1",
+    "revision": "ab671cfd62b3433b35f102769e60942a06604cfa",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_mistralai__Mixtral-8x22B-Instruct-v0.1/revision/ab671cfd62b3433b35f102769e60942a06604cfa",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_mistralai__Mixtral-8x7B-Instruct-v0.1",
+    "revision": "49b384594b7593692c9288e871cc9705e3d0f6ea",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_mistralai__Mixtral-8x7B-Instruct-v0.1/revision/49b384594b7593692c9288e871cc9705e3d0f6ea",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_mistralai__Mixtral-8x7B-v0.1",
+    "revision": "16af2ad182b956e94b1beefbfef1c3bf6084dce2",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_mistralai__Mixtral-8x7B-v0.1/revision/16af2ad182b956e94b1beefbfef1c3bf6084dce2",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_mosaicml__mpt-30b",
+    "revision": "d4062a9887375ca728f29a5c744f928424ac8f5f",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_mosaicml__mpt-30b/revision/d4062a9887375ca728f29a5c744f928424ac8f5f",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_mosaicml__mpt-7b",
+    "revision": "6298d5368d34454950e54dea552c7708f7403c89",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_mosaicml__mpt-7b/revision/6298d5368d34454950e54dea552c7708f7403c89",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_tiiuae__falcon-40b",
+    "revision": "e29a912c9923427bb31f3ff96f96009b596a5939",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_tiiuae__falcon-40b/revision/e29a912c9923427bb31f3ff96f96009b596a5939",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_tiiuae__falcon-7b",
+    "revision": "1bc1a643e57ba5b96fc8cce4e9ade85e04f82d5e",
+    "api": "https://huggingface.co/api/datasets/open-llm-leaderboard-old/details_tiiuae__falcon-7b/revision/1bc1a643e57ba5b96fc8cce4e9ade85e04f82d5e",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite",
+    "revision": "6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+    "api": "https://huggingface.co/api/datasets/princeton-nlp/SWE-bench_Lite/revision/6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  },
+  {
+    "source": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified",
+    "revision": "c104f840cc67f8b6eec6f759ebc8b2693d585d4a",
+    "api": "https://huggingface.co/api/datasets/princeton-nlp/SWE-bench_Verified/revision/c104f840cc67f8b6eec6f759ebc8b2693d585d4a",
+    "found": true,
+    "license": null,
+    "license_name": null,
+    "license_link": null
+  }
+]

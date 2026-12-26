@@ -1,0 +1,408 @@
+{
+  "physical": 20,
+  "logical": 28,
+  "topology": [
+    {
+      "group0_logical": [
+        0,
+        1
+      ],
+      "efficiency_class": 1,
+      "smt": true
+    },
+    {
+      "group0_logical": [
+        2,
+        3
+      ],
+      "efficiency_class": 1,
+      "smt": true
+    },
+    {
+      "group0_logical": [
+        4,
+        5
+      ],
+      "efficiency_class": 1,
+      "smt": true
+    },
+    {
+      "group0_logical": [
+        6,
+        7
+      ],
+      "efficiency_class": 1,
+      "smt": true
+    },
+    {
+      "group0_logical": [
+        8,
+        9
+      ],
+      "efficiency_class": 1,
+      "smt": true
+    },
+    {
+      "group0_logical": [
+        10,
+        11
+      ],
+      "efficiency_class": 1,
+      "smt": true
+    },
+    {
+      "group0_logical": [
+        12,
+        13
+      ],
+      "efficiency_class": 1,
+      "smt": true
+    },
+    {
+      "group0_logical": [
+        14,
+        15
+      ],
+      "efficiency_class": 1,
+      "smt": true
+    },
+    {
+      "group0_logical": [
+        16
+      ],
+      "efficiency_class": 0,
+      "smt": false
+    },
+    {
+      "group0_logical": [
+        17
+      ],
+      "efficiency_class": 0,
+      "smt": false
+    },
+    {
+      "group0_logical": [
+        18
+      ],
+      "efficiency_class": 0,
+      "smt": false
+    },
+    {
+      "group0_logical": [
+        19
+      ],
+      "efficiency_class": 0,
+      "smt": false
+    },
+    {
+      "group0_logical": [
+        20
+      ],
+      "efficiency_class": 0,
+      "smt": false
+    },
+    {
+      "group0_logical": [
+        21
+      ],
+      "efficiency_class": 0,
+      "smt": false
+    },
+    {
+      "group0_logical": [
+        22
+      ],
+      "efficiency_class": 0,
+      "smt": false
+    },
+    {
+      "group0_logical": [
+        23
+      ],
+      "efficiency_class": 0,
+      "smt": false
+    },
+    {
+      "group0_logical": [
+        24
+      ],
+      "efficiency_class": 0,
+      "smt": false
+    },
+    {
+      "group0_logical": [
+        25
+      ],
+      "efficiency_class": 0,
+      "smt": false
+    },
+    {
+      "group0_logical": [
+        26
+      ],
+      "efficiency_class": 0,
+      "smt": false
+    },
+    {
+      "group0_logical": [
+        27
+      ],
+      "efficiency_class": 0,
+      "smt": false
+    }
+  ],
+  "ram_gb": 34.031251456,
+  "free_gb": 24.238690304,
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "numba": "0.68.1",
+  "blas": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "version": "0.3.34.237.2",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "workers": 24,
+  "throughput_winner": 24,
+  "rates": {
+    "16": 1005308363.270732,
+    "20": 1155101215.7558138,
+    "24": 1291806352.228326,
+    "26": 1238512538.172105,
+    "28": 1139635988.8665447
+  },
+  "traces": [
+    {
+      "label": "hardware-16-0",
+      "utc": "2026-12-25T19:39:10.234420+00:00",
+      "runtime_sec": 0.654,
+      "peak_ram_gb": 0.1382,
+      "cpu_machine_pct": 57.32,
+      "process_cores": 15.47,
+      "samples": 2,
+      "success": true,
+      "workers": 16,
+      "rep": 0,
+      "rate": 918358959.886329,
+      "sum": 1358505.169113482,
+      "crossings": 4119
+    },
+    {
+      "label": "hardware-20-0",
+      "utc": "2026-12-25T19:39:10.731976+00:00",
+      "runtime_sec": 0.4878,
+      "peak_ram_gb": 0.1395,
+      "cpu_machine_pct": 71.67,
+      "process_cores": 19.91,
+      "samples": 1,
+      "success": true,
+      "workers": 20,
+      "rep": 0,
+      "rate": 1232683113.530448,
+      "sum": 1358505.169113482,
+      "crossings": 4119
+    },
+    {
+      "label": "hardware-24-0",
+      "utc": "2026-12-25T19:39:11.204522+00:00",
+      "runtime_sec": 0.4652,
+      "peak_ram_gb": 0.1395,
+      "cpu_machine_pct": 85.55,
+      "process_cores": 25.5,
+      "samples": 1,
+      "success": true,
+      "workers": 24,
+      "rep": 0,
+      "rate": 1292263755.369978,
+      "sum": 1358505.169113482,
+      "crossings": 4119
+    },
+    {
+      "label": "hardware-26-0",
+      "utc": "2026-12-25T19:39:11.699236+00:00",
+      "runtime_sec": 0.4854,
+      "peak_ram_gb": 0.1396,
+      "cpu_machine_pct": 92.67,
+      "process_cores": 25.96,
+      "samples": 1,
+      "success": true,
+      "workers": 26,
+      "rep": 0,
+      "rate": 1238512538.172105,
+      "sum": 1358505.169113482,
+      "crossings": 4119
+    },
+    {
+      "label": "hardware-28-0",
+      "utc": "2026-12-25T19:39:12.236205+00:00",
+      "runtime_sec": 0.5275,
+      "peak_ram_gb": 0.1406,
+      "cpu_machine_pct": 100.0,
+      "process_cores": 27.78,
+      "samples": 1,
+      "success": true,
+      "workers": 28,
+      "rep": 0,
+      "rate": 1139635988.8665447,
+      "sum": 1358505.169113482,
+      "crossings": 4119
+    },
+    {
+      "label": "hardware-28-1",
+      "utc": "2026-12-25T19:39:12.793661+00:00",
+      "runtime_sec": 0.5499,
+      "peak_ram_gb": 0.1406,
+      "cpu_machine_pct": 99.85,
+      "process_cores": 27.61,
+      "samples": 1,
+      "success": true,
+      "workers": 28,
+      "rep": 1,
+      "rate": 1093781560.1439006,
+      "sum": 1358505.169113482,
+      "crossings": 4119
+    },
+    {
+      "label": "hardware-26-1",
+      "utc": "2026-12-25T19:39:13.262105+00:00",
+      "runtime_sec": 0.4597,
+      "peak_ram_gb": 0.1406,
+      "cpu_machine_pct": 92.86,
+      "process_cores": 26.06,
+      "samples": 1,
+      "success": true,
+      "workers": 26,
+      "rep": 1,
+      "rate": 1308087249.405101,
+      "sum": 1358505.169113482,
+      "crossings": 4119
+    },
+    {
+      "label": "hardware-24-1",
+      "utc": "2026-12-25T19:39:13.771575+00:00",
+      "runtime_sec": 0.5038,
+      "peak_ram_gb": 0.1406,
+      "cpu_machine_pct": 85.71,
+      "process_cores": 23.97,
+      "samples": 1,
+      "success": true,
+      "workers": 24,
+      "rep": 1,
+      "rate": 1192989990.8019085,
+      "sum": 1358505.169113482,
+      "crossings": 4119
+    },
+    {
+      "label": "hardware-20-1",
+      "utc": "2026-12-25T19:39:14.312471+00:00",
+      "runtime_sec": 0.5315,
+      "peak_ram_gb": 0.1405,
+      "cpu_machine_pct": 69.57,
+      "process_cores": 18.83,
+      "samples": 2,
+      "success": true,
+      "workers": 20,
+      "rep": 1,
+      "rate": 1130446562.1729047,
+      "sum": 1358505.169113482,
+      "crossings": 4119
+    },
+    {
+      "label": "hardware-16-1",
+      "utc": "2026-12-25T19:39:14.910958+00:00",
+      "runtime_sec": 0.5904,
+      "peak_ram_gb": 0.1405,
+      "cpu_machine_pct": 57.01,
+      "process_cores": 15.86,
+      "samples": 2,
+      "success": true,
+      "workers": 16,
+      "rep": 1,
+      "rate": 1017217767.0159627,
+      "sum": 1358505.169113482,
+      "crossings": 4119
+    },
+    {
+      "label": "hardware-24-2",
+      "utc": "2026-12-25T19:39:15.385127+00:00",
+      "runtime_sec": 0.4654,
+      "peak_ram_gb": 0.1395,
+      "cpu_machine_pct": 84.67,
+      "process_cores": 22.69,
+      "samples": 1,
+      "success": true,
+      "workers": 24,
+      "rep": 2,
+      "rate": 1291806352.228326,
+      "sum": 1358505.169113482,
+      "crossings": 4119
+    },
+    {
+      "label": "hardware-26-2",
+      "utc": "2026-12-25T19:39:15.877721+00:00",
+      "runtime_sec": 0.4868,
+      "peak_ram_gb": 0.1405,
+      "cpu_machine_pct": 97.77,
+      "process_cores": 24.41,
+      "samples": 1,
+      "success": true,
+      "workers": 26,
+      "rep": 2,
+      "rate": 1234825537.6648483,
+      "sum": 1358505.169113482,
+      "crossings": 4119
+    },
+    {
+      "label": "hardware-28-2",
+      "utc": "2026-12-25T19:39:16.403197+00:00",
+      "runtime_sec": 0.5209,
+      "peak_ram_gb": 0.1406,
+      "cpu_machine_pct": 100.0,
+      "process_cores": 27.48,
+      "samples": 1,
+      "success": true,
+      "workers": 28,
+      "rep": 2,
+      "rate": 1153528711.6128805,
+      "sum": 1358505.169113482,
+      "crossings": 4119
+    },
+    {
+      "label": "hardware-16-2",
+      "utc": "2026-12-25T19:39:17.013877+00:00",
+      "runtime_sec": 0.5976,
+      "peak_ram_gb": 0.1404,
+      "cpu_machine_pct": 56.83,
+      "process_cores": 15.92,
+      "samples": 2,
+      "success": true,
+      "workers": 16,
+      "rep": 2,
+      "rate": 1005308363.270732,
+      "sum": 1358505.169113482,
+      "crossings": 4119
+    },
+    {
+      "label": "hardware-20-2",
+      "utc": "2026-12-25T19:39:17.541035+00:00",
+      "runtime_sec": 0.5204,
+      "peak_ram_gb": 0.1401,
+      "cpu_machine_pct": 71.55,
+      "process_cores": 21.19,
+      "samples": 1,
+      "success": true,
+      "workers": 20,
+      "rep": 2,
+      "rate": 1155101215.7558138,
+      "sum": 1358505.169113482,
+      "crossings": 4119
+    }
+  ],
+  "n": 120000,
+  "T": 5000
+}

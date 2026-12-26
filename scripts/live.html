@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anytime evaluation · Live progress</title>
+<style>
+:root{font:16px/1.48 "Segoe UI",system-ui,sans-serif;color:#132d3f;background:#f1f4f5;--muted:#566b76;--green:#006c5b;--line:#d7e1e4}
+*{box-sizing:border-box}body{margin:0}main{max-width:1060px;margin:auto;padding:32px 24px 50px}
+header,nav,.line,.values{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{margin-bottom:20px}h1,h2,h3,p{margin:0}h1{font:600 clamp(25px,4vw,34px)/1.25 Georgia,serif;letter-spacing:-.6px}
+h2{font-size:21px;font-weight:600}h3{font-size:15px;font-weight:600}small,.label{color:var(--muted);font-size:13px}
+a{color:#075977;text-underline-offset:4px}a:hover{color:var(--green)}
+section{background:white;box-shadow:0 2px 8px #243d4c08;border:1px solid var(--line);border-radius:12px;padding:23px;margin:16px 0}
+#signal{font-size:13px;color:var(--green);font-weight:600}#signal:before{content:"";display:inline-block;border-radius:50%;width:8px;height:8px;background:currentColor;margin-right:7px}
+#state{padding:4px 12px;border-radius:20px;background:#e1f0ec;color:var(--green);font-size:14px;font-weight:600}
+#state[data-kind=failed],#state[data-kind=interrupted]{color:#913921;background:#fee6dc}
+#detail{margin-top:8px;color:#415867;font-size:15px}
+progress{width:100%;height:9px;border:0;border-radius:6px;overflow:hidden;background:#e7eeef;display:block;margin:22px 0 10px}
+progress::-webkit-progress-bar{background:#e7eeef}progress::-webkit-progress-value{background:var(--green)}progress::-moz-progress-bar{background:var(--green)}
+.values{align-items:start;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:20px}
+.values div{padding-left:15px;border-left:1px solid var(--line)}.values div:first-child{border:0;padding-left:0}
+b{font-size:23px;display:block;letter-spacing:-.4px;font-variant-numeric:tabular-nums;font-weight:600}
+.grid{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}.grid section{margin:0}
+ol{margin:12px 0 0;padding:0;list-style:none;font-size:14px}
+li{padding:8px 0;border-top:1px solid var(--line);color:#415867}
+#latest,#next{margin:8px 0 14px;font-size:14px}nav{justify-content:flex-start;gap:18px;font-size:14px;margin-top:20px}
+footer{margin-top:16px;font-size:13px;color:var(--muted)}.label{display:block}
+@media(max-width:690px){main{padding:18px 12px}.grid{grid-template-columns:1fr}.values{grid-template-columns:1fr 1fr;gap:18px}.values div:nth-child(3){border:0;padding-left:0}section{padding:17px}b{font-size:20px}}
+</style>
+<main>
+<header><div><small>Research workspace</small><h1>Anytime evaluation</h1></div><span id="signal">Connecting</span></header>
+<section>
+<div class="line"><h2 id="stage">Loading project status</h2><span id="state"></span></div>
+<p id="detail"></p>
+<progress id="progress" aria-label="Current stage progress"></progress>
+<div class="line"><small id="count"></small><small id="stamp"></small></div>
+<div class="values">
+<div><span class="label">Elapsed</span><b id="elapsed">—</b></div>
+<div><span class="label">Stage time left</span><b id="eta">—</b></div>
+<div><span class="label">Machine CPU</span><b id="cpu">—</b></div>
+<div><span class="label">Job memory</span><b id="rss">—</b></div>
+</div>
+</section>
+<div class="grid">
+<section><div class="line"><h3>Activity</h3><small id="updated"></small></div><ol id="events"></ol></section>
+<section><h3 id="iteration">Last verified iteration</h3><p id="latest"></p><h3>Next action</h3><p id="next"></p></section>
+</div>
+<section>
+<div class="line"><h2>Verified results</h2><small id="hardware"></small></div>
+<div class="values">
+<div><span class="label">Pinned files</span><b id="files"></b></div>
+<div><span class="label">Package stress cells</span><b id="cells"></b></div>
+<div><span class="label">RewardBench false edges¹</span><b id="risk"></b></div>
+<div><span class="label">Work saved²</span><b id="saved"></b></div>
+</div>
+<nav><a href="/paper" target="_blank">Research supplement</a><a href="/report" target="_blank">Executive report</a><a href="/figure" target="_blank">Failure audit</a><a href="/guide" target="_blank">Package guide</a><a href="/history" target="_blank">Study limitations</a></nav>
+</section>
+<footer>¹ Share of 20-model subsets with a false comparison when treating the released order as a random shuffle. ² Mean retirement savings across nine panels with one random probe in five. Time estimates apply to the current stage. Chat token usage is unavailable.</footer>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+const show=(id,value)=>{el(id).textContent=value};
+const clock=seconds=>seconds==null?'—':Math.floor(seconds/60)+'m '+String(seconds%60).padStart(2,'0')+'s';
+async function update(){
+  try{
+    const response=await fetch('/status',{cache:'no-store',signal:AbortSignal.timeout(4500)});
+    if(!response.ok)throw Error(response.status);
+    const data=await response.json(),job=data.job;
+    show('signal','Connected · updates every 3s');
+    show('stage',job.stage);
+    show('state',({running:'Running',complete:'Complete',failed:'Failed',interrupted:'Interrupted'})[job.state]);
+    el('state').dataset.kind=job.state;
+    show('detail',job.detail);
+    el('progress').max=job.total;
+    el('progress').value=job.done;
+    show('count',job.done+' of '+job.total+' checks complete · '+(100*job.done/job.total).toFixed(0)+'%');
+    show('stamp','Checked '+new Date(data.now*1000).toLocaleTimeString());
+    show('elapsed',clock(job.elapsed));
+    show('eta',job.state==='complete'?'0m 00s':job.eta==null?'—':job.eta===0?'Finishing':'~'+clock(job.eta));
+    show('cpu',data.cpu.toFixed(1)+'%');
+    show('rss',job.rss==null?'—':job.rss.toFixed(2)+' GB');
+    show('updated',new Date(job.updated*1000).toLocaleTimeString());
+    show('iteration','Last verified · '+data.iteration);
+    show('latest',data.last);
+    show('next',data.next);
+    show('hardware',data.workers+' workers · '+data.ram.toFixed(0)+'% system memory used');
+    show('files',data.files.toLocaleString());show('cells',data.metrics.package_cells);
+    show('risk',data.claims.RewardRisk+'%');show('saved',data.claims.SaveNX+'%');
+    el('events').replaceChildren(...(job.events.length?job.events:[job.detail]).slice().reverse().map(text=>{
+      const item=document.createElement('li');item.textContent=text;return item;
+    }));
+  }catch(error){show('signal','Disconnected · retrying');show('eta','—')}
+  setTimeout(update,3000);
+}
+update();
+</script>
+</html>

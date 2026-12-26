@@ -1,0 +1,52 @@
+\section{Experimental protocol and implementation}
+\label{app:experiments}
+\subsection{Data provenance and selection}
+All scores are archived. The supplementary code includes manifests with source URLs, commit identifiers, sizes, row counts and SHA-256 digests. The primary source for SWE is the public \href{https://github.com/swe-bench/experiments}{experiment archive} at commit \texttt{40f164d5b8f1d249bf95a6df8b74b577fd8e519d}. We join resolved IDs to the Verified and Lite task rosters. A missing generation counts as unresolved. If the main results file is absent we use a detailed per-instance file when available. A missing submission is excluded. Issue creation time gives a task date. The study does not infer the date of a model run from this field.
+
+For BigCodeBench we align binary performance tables to task metadata by ID and separate Complete and Instruct. A task's library set may overlap another. The first listed library defines the primary group. We retain the full set for the overlap experiment. For both coding sources the primary analysis excludes submissions whose aggregate rate differs from the archived reported rate by more than .050001 percentage points. BigCodeBench also requires a corresponding summary. These are screening rules. Exact denominators and exclusions are in the inventory.
+
+We use the public historical Open LLM Leaderboard MMLU archive. The current gated details hub was skipped. Among 34 sampled model releases, 33 have all 57 subjects. We verify alignment by question text and subject ordinal. The continuous margin is the difference between the first and second prediction scores. For RewardBench we use the filtered benchmark's (subset, ID) key. The ID alone is ambiguous. We require a complete roster of binary judgments with unique keys. We exclude 81 unkeyed files and 12 files with nonbinary values. The target is the unweighted mean of the 2,985 retained items.
+
+The external WILD release at \texttt{fe90808058cbfe6748ce6d17f1af8e3bc087a681} has 7,237,945 responses. We take exactly one response for each of 65 systems per key. Exclude MMLU, cap tasks at 256 keys and use the prespecified deterministic hash selection. The 6,454 retained items cover 26 tasks. A separate question table supplies lengths. For 248 unmatched questions the length proxy uses a sentinel, without imputing an outcome. The mixed task, subtask and key order is constructed. WILD is held out of stake choice. The comparison dropping BigCodeBench is a later sensitivity analysis.
+
+\subsection{Diagnostic calculations}
+Let $n_g$ be the group sizes, $G$ the group count and $n=\sum_g n_g$. With between and within mean squares $B,W$ and $n_0=(n-\sum_g n_g^2/n)/(G-1)$, use $(B-W)/(B+(n_0-1)W)$. Omit undefined correlations for constant rows and retain negative values. The heuristic design effect is $1+\max(0,\mathrm{median\ ICC})(\sum_g n_g^2/n-1)$. Kish effective group count is $n^2/\sum_g n_g^2$. These do not set testing levels. The interaction ratio divides between-group variation in a difference by the sum of the two individual quantities. Lag correlations use shifted vectors at offsets 1, 2, 5, 10 and 20.
+
+\subsection{Control designs}
+For a signed gap $d$ let $x=(1+d)/2$. The i.i.d. control uses a predictable mean $\hat\mu_{t-1}=(1/2+\sum_{s<t}x_s)/t$ and variance $v_{t-1}=(1/4+\sum_{s<t}(x_s-\hat\mu_s)^2)/t$. The empirical Bernstein log increment at null $m_0$ is
+\[
+ \pm\lambda_t(x_t-m_0)-[-\log(1-\lambda_t)-\lambda_t](x_t-\hat\mu_{t-1})^2,
+ \quad \lambda_t=\min\{.5,\sqrt{2\log(2/\alpha)/(t\log(t+1)v_{t-1})}\}.
+\]
+The hedge uses the directional linear factor with the same uncapped rate and cap $.5/m_0$ for plus or $.5/(1-m_0)$ for minus. These follow the predictable empirical Bernstein and hedging constructions \citep{betting}. We use fixed-look Wald, Wilson and exact conditional binomial comparisons on binary contrasts. Cluster references use the intercept sandwich with a degrees-of-freedom correction and a whole-cluster percentile bootstrap.
+
+The Rank-F grid \citep{rankcs} averages five products. At step $t$ the factor is $1+k(d_t-b)/(1+b)$ with $k\in\{.03,.06,.12,.25,.5\}$ and $b=\operatorname{clip}(-S_{t-1}/(N-t+1),-.99,1)$. The i.i.d. variant uses $b=0$. The uniform CELEUS control \citep{celeus} uses a zero surrogate and signal $z_t=(S_{t-1}+(N-t+1)d_t)/N$. Its directional factor is $1\pm c_t z_t/2$, with
+\[
+ c_t=\min\{1,\sqrt{2\log(h/\alpha)/(\log(t+1)(1/4+\sum_{s<t}(z_s-\bar z_s)^2/4))}\},
+ \qquad \bar z_s=\sum_{r\le s}z_r/(s+1).
+\]
+This is a directional component with a family threshold. The complete adaptive acquisition check uses positive propensities and the residual correction in the source.
+
+For BB-EDGE \citep{bbedge} a complete replicate contains independent protocol blocks with weights $(4,2,1,1)/8$. We use 96 independent replicates and block mean gaps $(.2,-.4,0,0)$ under the null. The log update sums empirical Bernstein terms over blocks with 41 grid stakes from zero through .95 scaled by the ratio of each weight to the largest weight. Previous replicates form the block predictor. The equal-weight average is over capitals. The aGRAPA comparison \citep{depth} uses independent tasks with repeated conditionally independent observations, starting with two no-bet tasks. The observed group-collapse adaptation treats complete groups as its units. Equal group weights can change the target.
+
+We run 40,000 simulations per original-design check. The 54 calibration cells all meet the specified three-standard-error screen. At .05, the hedged control crosses in 2.760\%, the three-system Rank-F shortcut in 1.4225\%, BB-EDGE in .300\%, and the uniform CELEUS mixture in 3.260\%. These are operating checks under the implemented conditions. The fixed-look approximations have no implied exact guarantee.
+
+\subsection{Replays, ablations and uncertainty}
+Independent rosters are sampled without replacement within each trial. Paired methods use common rosters and schedules. The grouped law shuffles inside each ordered group. A second law permutes whole groups. The overlap law gives each tag a random priority, then assigns each item to its earliest tag. Each item appears once. Only SWE supports the issue-month ordering. On other panels the separate simulated trend is a signed linear shift with zero net mean. In the common-memory condition the previous score vector is copied with probability .85. A separate failure cascade retains preceding failures with probability .8. The target under feedback is the realized clean continuation. A centered input is a tie before feedback and can cease to be tied afterward.
+
+For the initial stake comparison, use the eight development panels, both gap bands, all three levels, full shuffle, one global probe in five and 80\% FIFO. Average the fraction of work saved with zero credit for a false call or an unresolved decision. All-payment Kelly gives 38.4727\%, probe-only Kelly 38.3932\%, the equal mixture 37.7651\% and a variance-adaptive stake 37.6916\%. The small difference between the two Kelly rules motivates the simpler implementation. The WILD comparison uses this fixed choice. The full roster analyses report both challenge and control arms. In particular the hidden-order control for FIFO uses the coupling in Appendix F.
+
+For the state experiment, each twentieth payment can change one future gap by at most one. Select the earliest remaining label sharing a tag with the paid item. A discordance triggers the update with probability .85. A failed trigger releases its unused unit of reserve. The momentum rule moves the target toward the paid sign. The anchoring rule moves it toward the opposite sign. The original public gap table is the initial state. The judge-only arm has a separate receipt for every affected payment. The forward comparator discards only the refund term. Across 972 cells the largest 5\% protected wrong-sign rate is \StateWorst\%.
+
+We provide exact Clopper--Pearson intervals for a single simulated error probability and paired normal intervals for differences in savings. For example, zero errors in 10,000 independent draws has a two-sided 95\% upper endpoint of about .037\%. We report conditional simulation uncertainties only. Correlated cells, selection of the betting rule and shared benchmark tasks preclude interpreting these as uncertainty about future panels.
+
+\subsection{Adversarial checks and computation}
+The stress tests use 20,000 independent paths of length 5,000 per setting. They include interaction ties, one 40\% group and 50 smaller groups, overlapping row and column effects, bounded Gaussian and heavy-tailed contrasts, latent autoregression with five correlations from zero to .95, a switching process, step and sine trends, copy memory, adverse updates and judge errors. We record the maximum evidence at the true value over all times. The prespecified diagnostic flags an empirical error above $\alpha+3\sqrt{\alpha(1-\alpha)/20000}$. At .05 the largest three-system joint envelope rate is \GraphEnvelope\%. The direct, cut and path rates reach \GraphDirect\%, \GraphCut\% and \GraphPath\% respectively. These maxima can come from different cells.
+
+A comparison of 16, 20, 24, 26 and 28 workers selected 24 for throughput. The implementation uses a 22 GB resident-memory guard. The resource ledger gives separate timings and observed peak RAM. The main reproduction entry point is \texttt{python reproduce\_all.py --full}. A fast offline path uses aggregate data. The independent verifier reads the stored arrays, checks data alignment and recomputes error and saving statistics. The full reference implementation and its checks share the stated analysis specifications.
+
+\begin{figure}[ht]
+\centering
+\fig{fig6_timelines}
+\caption{The first roster per panel under the one-in-five schedule at nominal .05. The top row counts correct edges. The bottom row shows mean rank width, truncated at zero. A false comparison can reduce width. The first unadjusted false edge on the depicted RewardBench roster occurs at payment 345.}
+\end{figure}

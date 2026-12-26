@@ -1,0 +1,1151 @@
+panel,order,method,M,qualifying_pairs,n_pairs
+swe_verified,source,Rank-F,2,36,14706
+swe_verified,source,Rank-S,2,2,14706
+swe_verified,source,WSR hedge,2,8,14706
+swe_verified,source,PrPl-EB,2,1,14706
+swe_verified,source,CELEUS component,2,22,14706
+swe_verified,source,Rank-F,5,9,14706
+swe_verified,source,Rank-S,5,0,14706
+swe_verified,source,WSR hedge,5,0,14706
+swe_verified,source,PrPl-EB,5,0,14706
+swe_verified,source,CELEUS component,5,5,14706
+swe_verified,source,Rank-F,10,3,14706
+swe_verified,source,Rank-S,10,0,14706
+swe_verified,source,WSR hedge,10,0,14706
+swe_verified,source,PrPl-EB,10,0,14706
+swe_verified,source,CELEUS component,10,0,14706
+swe_verified,source,Rank-F,20,2,14706
+swe_verified,source,Rank-S,20,0,14706
+swe_verified,source,WSR hedge,20,0,14706
+swe_verified,source,PrPl-EB,20,0,14706
+swe_verified,source,CELEUS component,20,0,14706
+swe_verified,source,Rank-F,30,2,14706
+swe_verified,source,Rank-S,30,0,14706
+swe_verified,source,WSR hedge,30,0,14706
+swe_verified,source,PrPl-EB,30,0,14706
+swe_verified,source,CELEUS component,30,0,14706
+swe_verified,alphabetic,Rank-F,2,36,14706
+swe_verified,alphabetic,Rank-S,2,2,14706
+swe_verified,alphabetic,WSR hedge,2,8,14706
+swe_verified,alphabetic,PrPl-EB,2,1,14706
+swe_verified,alphabetic,CELEUS component,2,22,14706
+swe_verified,alphabetic,Rank-F,5,9,14706
+swe_verified,alphabetic,Rank-S,5,0,14706
+swe_verified,alphabetic,WSR hedge,5,0,14706
+swe_verified,alphabetic,PrPl-EB,5,0,14706
+swe_verified,alphabetic,CELEUS component,5,5,14706
+swe_verified,alphabetic,Rank-F,10,3,14706
+swe_verified,alphabetic,Rank-S,10,0,14706
+swe_verified,alphabetic,WSR hedge,10,0,14706
+swe_verified,alphabetic,PrPl-EB,10,0,14706
+swe_verified,alphabetic,CELEUS component,10,0,14706
+swe_verified,alphabetic,Rank-F,20,2,14706
+swe_verified,alphabetic,Rank-S,20,0,14706
+swe_verified,alphabetic,WSR hedge,20,0,14706
+swe_verified,alphabetic,PrPl-EB,20,0,14706
+swe_verified,alphabetic,CELEUS component,20,0,14706
+swe_verified,alphabetic,Rank-F,30,2,14706
+swe_verified,alphabetic,Rank-S,30,0,14706
+swe_verified,alphabetic,WSR hedge,30,0,14706
+swe_verified,alphabetic,PrPl-EB,30,0,14706
+swe_verified,alphabetic,CELEUS component,30,0,14706
+swe_verified,group,Rank-F,2,36,14706
+swe_verified,group,Rank-S,2,2,14706
+swe_verified,group,WSR hedge,2,8,14706
+swe_verified,group,PrPl-EB,2,1,14706
+swe_verified,group,CELEUS component,2,22,14706
+swe_verified,group,Rank-F,5,9,14706
+swe_verified,group,Rank-S,5,0,14706
+swe_verified,group,WSR hedge,5,0,14706
+swe_verified,group,PrPl-EB,5,0,14706
+swe_verified,group,CELEUS component,5,5,14706
+swe_verified,group,Rank-F,10,3,14706
+swe_verified,group,Rank-S,10,0,14706
+swe_verified,group,WSR hedge,10,0,14706
+swe_verified,group,PrPl-EB,10,0,14706
+swe_verified,group,CELEUS component,10,0,14706
+swe_verified,group,Rank-F,20,2,14706
+swe_verified,group,Rank-S,20,0,14706
+swe_verified,group,WSR hedge,20,0,14706
+swe_verified,group,PrPl-EB,20,0,14706
+swe_verified,group,CELEUS component,20,0,14706
+swe_verified,group,Rank-F,30,2,14706
+swe_verified,group,Rank-S,30,0,14706
+swe_verified,group,WSR hedge,30,0,14706
+swe_verified,group,PrPl-EB,30,0,14706
+swe_verified,group,CELEUS component,30,0,14706
+swe_verified,length,Rank-F,2,4,14706
+swe_verified,length,Rank-S,2,0,14706
+swe_verified,length,WSR hedge,2,1,14706
+swe_verified,length,PrPl-EB,2,0,14706
+swe_verified,length,CELEUS component,2,4,14706
+swe_verified,length,Rank-F,5,1,14706
+swe_verified,length,Rank-S,5,0,14706
+swe_verified,length,WSR hedge,5,0,14706
+swe_verified,length,PrPl-EB,5,0,14706
+swe_verified,length,CELEUS component,5,0,14706
+swe_verified,length,Rank-F,10,1,14706
+swe_verified,length,Rank-S,10,0,14706
+swe_verified,length,WSR hedge,10,0,14706
+swe_verified,length,PrPl-EB,10,0,14706
+swe_verified,length,CELEUS component,10,0,14706
+swe_verified,length,Rank-F,20,1,14706
+swe_verified,length,Rank-S,20,0,14706
+swe_verified,length,WSR hedge,20,0,14706
+swe_verified,length,PrPl-EB,20,0,14706
+swe_verified,length,CELEUS component,20,0,14706
+swe_verified,length,Rank-F,30,0,14706
+swe_verified,length,Rank-S,30,0,14706
+swe_verified,length,WSR hedge,30,0,14706
+swe_verified,length,PrPl-EB,30,0,14706
+swe_verified,length,CELEUS component,30,0,14706
+swe_verified,id,Rank-F,2,36,14706
+swe_verified,id,Rank-S,2,2,14706
+swe_verified,id,WSR hedge,2,8,14706
+swe_verified,id,PrPl-EB,2,1,14706
+swe_verified,id,CELEUS component,2,22,14706
+swe_verified,id,Rank-F,5,9,14706
+swe_verified,id,Rank-S,5,0,14706
+swe_verified,id,WSR hedge,5,0,14706
+swe_verified,id,PrPl-EB,5,0,14706
+swe_verified,id,CELEUS component,5,5,14706
+swe_verified,id,Rank-F,10,3,14706
+swe_verified,id,Rank-S,10,0,14706
+swe_verified,id,WSR hedge,10,0,14706
+swe_verified,id,PrPl-EB,10,0,14706
+swe_verified,id,CELEUS component,10,0,14706
+swe_verified,id,Rank-F,20,2,14706
+swe_verified,id,Rank-S,20,0,14706
+swe_verified,id,WSR hedge,20,0,14706
+swe_verified,id,PrPl-EB,20,0,14706
+swe_verified,id,CELEUS component,20,0,14706
+swe_verified,id,Rank-F,30,2,14706
+swe_verified,id,Rank-S,30,0,14706
+swe_verified,id,WSR hedge,30,0,14706
+swe_verified,id,PrPl-EB,30,0,14706
+swe_verified,id,CELEUS component,30,0,14706
+swe_verified,chronological,Rank-F,2,19,14706
+swe_verified,chronological,Rank-S,2,6,14706
+swe_verified,chronological,WSR hedge,2,14,14706
+swe_verified,chronological,PrPl-EB,2,2,14706
+swe_verified,chronological,CELEUS component,2,30,14706
+swe_verified,chronological,Rank-F,5,14,14706
+swe_verified,chronological,Rank-S,5,2,14706
+swe_verified,chronological,WSR hedge,5,3,14706
+swe_verified,chronological,PrPl-EB,5,0,14706
+swe_verified,chronological,CELEUS component,5,7,14706
+swe_verified,chronological,Rank-F,10,11,14706
+swe_verified,chronological,Rank-S,10,0,14706
+swe_verified,chronological,WSR hedge,10,0,14706
+swe_verified,chronological,PrPl-EB,10,0,14706
+swe_verified,chronological,CELEUS component,10,4,14706
+swe_verified,chronological,Rank-F,20,6,14706
+swe_verified,chronological,Rank-S,20,0,14706
+swe_verified,chronological,WSR hedge,20,0,14706
+swe_verified,chronological,PrPl-EB,20,0,14706
+swe_verified,chronological,CELEUS component,20,1,14706
+swe_verified,chronological,Rank-F,30,5,14706
+swe_verified,chronological,Rank-S,30,0,14706
+swe_verified,chronological,WSR hedge,30,0,14706
+swe_verified,chronological,PrPl-EB,30,0,14706
+swe_verified,chronological,CELEUS component,30,0,14706
+swe_lite,source,Rank-F,2,0,3486
+swe_lite,source,Rank-S,2,0,3486
+swe_lite,source,WSR hedge,2,0,3486
+swe_lite,source,PrPl-EB,2,0,3486
+swe_lite,source,CELEUS component,2,0,3486
+swe_lite,source,Rank-F,5,0,3486
+swe_lite,source,Rank-S,5,0,3486
+swe_lite,source,WSR hedge,5,0,3486
+swe_lite,source,PrPl-EB,5,0,3486
+swe_lite,source,CELEUS component,5,0,3486
+swe_lite,source,Rank-F,10,0,3486
+swe_lite,source,Rank-S,10,0,3486
+swe_lite,source,WSR hedge,10,0,3486
+swe_lite,source,PrPl-EB,10,0,3486
+swe_lite,source,CELEUS component,10,0,3486
+swe_lite,source,Rank-F,20,0,3486
+swe_lite,source,Rank-S,20,0,3486
+swe_lite,source,WSR hedge,20,0,3486
+swe_lite,source,PrPl-EB,20,0,3486
+swe_lite,source,CELEUS component,20,0,3486
+swe_lite,source,Rank-F,30,0,3486
+swe_lite,source,Rank-S,30,0,3486
+swe_lite,source,WSR hedge,30,0,3486
+swe_lite,source,PrPl-EB,30,0,3486
+swe_lite,source,CELEUS component,30,0,3486
+swe_lite,alphabetic,Rank-F,2,0,3486
+swe_lite,alphabetic,Rank-S,2,0,3486
+swe_lite,alphabetic,WSR hedge,2,0,3486
+swe_lite,alphabetic,PrPl-EB,2,0,3486
+swe_lite,alphabetic,CELEUS component,2,0,3486
+swe_lite,alphabetic,Rank-F,5,0,3486
+swe_lite,alphabetic,Rank-S,5,0,3486
+swe_lite,alphabetic,WSR hedge,5,0,3486
+swe_lite,alphabetic,PrPl-EB,5,0,3486
+swe_lite,alphabetic,CELEUS component,5,0,3486
+swe_lite,alphabetic,Rank-F,10,0,3486
+swe_lite,alphabetic,Rank-S,10,0,3486
+swe_lite,alphabetic,WSR hedge,10,0,3486
+swe_lite,alphabetic,PrPl-EB,10,0,3486
+swe_lite,alphabetic,CELEUS component,10,0,3486
+swe_lite,alphabetic,Rank-F,20,0,3486
+swe_lite,alphabetic,Rank-S,20,0,3486
+swe_lite,alphabetic,WSR hedge,20,0,3486
+swe_lite,alphabetic,PrPl-EB,20,0,3486
+swe_lite,alphabetic,CELEUS component,20,0,3486
+swe_lite,alphabetic,Rank-F,30,0,3486
+swe_lite,alphabetic,Rank-S,30,0,3486
+swe_lite,alphabetic,WSR hedge,30,0,3486
+swe_lite,alphabetic,PrPl-EB,30,0,3486
+swe_lite,alphabetic,CELEUS component,30,0,3486
+swe_lite,group,Rank-F,2,0,3486
+swe_lite,group,Rank-S,2,0,3486
+swe_lite,group,WSR hedge,2,0,3486
+swe_lite,group,PrPl-EB,2,0,3486
+swe_lite,group,CELEUS component,2,0,3486
+swe_lite,group,Rank-F,5,0,3486
+swe_lite,group,Rank-S,5,0,3486
+swe_lite,group,WSR hedge,5,0,3486
+swe_lite,group,PrPl-EB,5,0,3486
+swe_lite,group,CELEUS component,5,0,3486
+swe_lite,group,Rank-F,10,0,3486
+swe_lite,group,Rank-S,10,0,3486
+swe_lite,group,WSR hedge,10,0,3486
+swe_lite,group,PrPl-EB,10,0,3486
+swe_lite,group,CELEUS component,10,0,3486
+swe_lite,group,Rank-F,20,0,3486
+swe_lite,group,Rank-S,20,0,3486
+swe_lite,group,WSR hedge,20,0,3486
+swe_lite,group,PrPl-EB,20,0,3486
+swe_lite,group,CELEUS component,20,0,3486
+swe_lite,group,Rank-F,30,0,3486
+swe_lite,group,Rank-S,30,0,3486
+swe_lite,group,WSR hedge,30,0,3486
+swe_lite,group,PrPl-EB,30,0,3486
+swe_lite,group,CELEUS component,30,0,3486
+swe_lite,length,Rank-F,2,0,3486
+swe_lite,length,Rank-S,2,0,3486
+swe_lite,length,WSR hedge,2,0,3486
+swe_lite,length,PrPl-EB,2,0,3486
+swe_lite,length,CELEUS component,2,0,3486
+swe_lite,length,Rank-F,5,0,3486
+swe_lite,length,Rank-S,5,0,3486
+swe_lite,length,WSR hedge,5,0,3486
+swe_lite,length,PrPl-EB,5,0,3486
+swe_lite,length,CELEUS component,5,0,3486
+swe_lite,length,Rank-F,10,0,3486
+swe_lite,length,Rank-S,10,0,3486
+swe_lite,length,WSR hedge,10,0,3486
+swe_lite,length,PrPl-EB,10,0,3486
+swe_lite,length,CELEUS component,10,0,3486
+swe_lite,length,Rank-F,20,0,3486
+swe_lite,length,Rank-S,20,0,3486
+swe_lite,length,WSR hedge,20,0,3486
+swe_lite,length,PrPl-EB,20,0,3486
+swe_lite,length,CELEUS component,20,0,3486
+swe_lite,length,Rank-F,30,0,3486
+swe_lite,length,Rank-S,30,0,3486
+swe_lite,length,WSR hedge,30,0,3486
+swe_lite,length,PrPl-EB,30,0,3486
+swe_lite,length,CELEUS component,30,0,3486
+swe_lite,id,Rank-F,2,0,3486
+swe_lite,id,Rank-S,2,0,3486
+swe_lite,id,WSR hedge,2,0,3486
+swe_lite,id,PrPl-EB,2,0,3486
+swe_lite,id,CELEUS component,2,0,3486
+swe_lite,id,Rank-F,5,0,3486
+swe_lite,id,Rank-S,5,0,3486
+swe_lite,id,WSR hedge,5,0,3486
+swe_lite,id,PrPl-EB,5,0,3486
+swe_lite,id,CELEUS component,5,0,3486
+swe_lite,id,Rank-F,10,0,3486
+swe_lite,id,Rank-S,10,0,3486
+swe_lite,id,WSR hedge,10,0,3486
+swe_lite,id,PrPl-EB,10,0,3486
+swe_lite,id,CELEUS component,10,0,3486
+swe_lite,id,Rank-F,20,0,3486
+swe_lite,id,Rank-S,20,0,3486
+swe_lite,id,WSR hedge,20,0,3486
+swe_lite,id,PrPl-EB,20,0,3486
+swe_lite,id,CELEUS component,20,0,3486
+swe_lite,id,Rank-F,30,0,3486
+swe_lite,id,Rank-S,30,0,3486
+swe_lite,id,WSR hedge,30,0,3486
+swe_lite,id,PrPl-EB,30,0,3486
+swe_lite,id,CELEUS component,30,0,3486
+swe_lite,chronological,Rank-F,2,1,3486
+swe_lite,chronological,Rank-S,2,0,3486
+swe_lite,chronological,WSR hedge,2,1,3486
+swe_lite,chronological,PrPl-EB,2,0,3486
+swe_lite,chronological,CELEUS component,2,4,3486
+swe_lite,chronological,Rank-F,5,0,3486
+swe_lite,chronological,Rank-S,5,0,3486
+swe_lite,chronological,WSR hedge,5,0,3486
+swe_lite,chronological,PrPl-EB,5,0,3486
+swe_lite,chronological,CELEUS component,5,0,3486
+swe_lite,chronological,Rank-F,10,0,3486
+swe_lite,chronological,Rank-S,10,0,3486
+swe_lite,chronological,WSR hedge,10,0,3486
+swe_lite,chronological,PrPl-EB,10,0,3486
+swe_lite,chronological,CELEUS component,10,0,3486
+swe_lite,chronological,Rank-F,20,0,3486
+swe_lite,chronological,Rank-S,20,0,3486
+swe_lite,chronological,WSR hedge,20,0,3486
+swe_lite,chronological,PrPl-EB,20,0,3486
+swe_lite,chronological,CELEUS component,20,0,3486
+swe_lite,chronological,Rank-F,30,0,3486
+swe_lite,chronological,Rank-S,30,0,3486
+swe_lite,chronological,WSR hedge,30,0,3486
+swe_lite,chronological,PrPl-EB,30,0,3486
+swe_lite,chronological,CELEUS component,30,0,3486
+bcb,source,Rank-F,2,21,11325
+bcb,source,Rank-S,2,6,11325
+bcb,source,WSR hedge,2,27,11325
+bcb,source,PrPl-EB,2,2,11325
+bcb,source,CELEUS component,2,32,11325
+bcb,source,Rank-F,5,2,11325
+bcb,source,Rank-S,5,0,11325
+bcb,source,WSR hedge,5,1,11325
+bcb,source,PrPl-EB,5,0,11325
+bcb,source,CELEUS component,5,4,11325
+bcb,source,Rank-F,10,0,11325
+bcb,source,Rank-S,10,0,11325
+bcb,source,WSR hedge,10,0,11325
+bcb,source,PrPl-EB,10,0,11325
+bcb,source,CELEUS component,10,0,11325
+bcb,source,Rank-F,20,0,11325
+bcb,source,Rank-S,20,0,11325
+bcb,source,WSR hedge,20,0,11325
+bcb,source,PrPl-EB,20,0,11325
+bcb,source,CELEUS component,20,0,11325
+bcb,source,Rank-F,30,0,11325
+bcb,source,Rank-S,30,0,11325
+bcb,source,WSR hedge,30,0,11325
+bcb,source,PrPl-EB,30,0,11325
+bcb,source,CELEUS component,30,0,11325
+bcb,alphabetic,Rank-F,2,9,11325
+bcb,alphabetic,Rank-S,2,4,11325
+bcb,alphabetic,WSR hedge,2,39,11325
+bcb,alphabetic,PrPl-EB,2,1,11325
+bcb,alphabetic,CELEUS component,2,46,11325
+bcb,alphabetic,Rank-F,5,1,11325
+bcb,alphabetic,Rank-S,5,0,11325
+bcb,alphabetic,WSR hedge,5,0,11325
+bcb,alphabetic,PrPl-EB,5,0,11325
+bcb,alphabetic,CELEUS component,5,1,11325
+bcb,alphabetic,Rank-F,10,0,11325
+bcb,alphabetic,Rank-S,10,0,11325
+bcb,alphabetic,WSR hedge,10,0,11325
+bcb,alphabetic,PrPl-EB,10,0,11325
+bcb,alphabetic,CELEUS component,10,0,11325
+bcb,alphabetic,Rank-F,20,0,11325
+bcb,alphabetic,Rank-S,20,0,11325
+bcb,alphabetic,WSR hedge,20,0,11325
+bcb,alphabetic,PrPl-EB,20,0,11325
+bcb,alphabetic,CELEUS component,20,0,11325
+bcb,alphabetic,Rank-F,30,0,11325
+bcb,alphabetic,Rank-S,30,0,11325
+bcb,alphabetic,WSR hedge,30,0,11325
+bcb,alphabetic,PrPl-EB,30,0,11325
+bcb,alphabetic,CELEUS component,30,0,11325
+bcb,group,Rank-F,2,20,11325
+bcb,group,Rank-S,2,7,11325
+bcb,group,WSR hedge,2,18,11325
+bcb,group,PrPl-EB,2,1,11325
+bcb,group,CELEUS component,2,24,11325
+bcb,group,Rank-F,5,1,11325
+bcb,group,Rank-S,5,0,11325
+bcb,group,WSR hedge,5,1,11325
+bcb,group,PrPl-EB,5,0,11325
+bcb,group,CELEUS component,5,2,11325
+bcb,group,Rank-F,10,1,11325
+bcb,group,Rank-S,10,0,11325
+bcb,group,WSR hedge,10,0,11325
+bcb,group,PrPl-EB,10,0,11325
+bcb,group,CELEUS component,10,0,11325
+bcb,group,Rank-F,20,0,11325
+bcb,group,Rank-S,20,0,11325
+bcb,group,WSR hedge,20,0,11325
+bcb,group,PrPl-EB,20,0,11325
+bcb,group,CELEUS component,20,0,11325
+bcb,group,Rank-F,30,0,11325
+bcb,group,Rank-S,30,0,11325
+bcb,group,WSR hedge,30,0,11325
+bcb,group,PrPl-EB,30,0,11325
+bcb,group,CELEUS component,30,0,11325
+bcb,length,Rank-F,2,19,11325
+bcb,length,Rank-S,2,6,11325
+bcb,length,WSR hedge,2,24,11325
+bcb,length,PrPl-EB,2,4,11325
+bcb,length,CELEUS component,2,42,11325
+bcb,length,Rank-F,5,4,11325
+bcb,length,Rank-S,5,1,11325
+bcb,length,WSR hedge,5,0,11325
+bcb,length,PrPl-EB,5,0,11325
+bcb,length,CELEUS component,5,1,11325
+bcb,length,Rank-F,10,0,11325
+bcb,length,Rank-S,10,0,11325
+bcb,length,WSR hedge,10,0,11325
+bcb,length,PrPl-EB,10,0,11325
+bcb,length,CELEUS component,10,0,11325
+bcb,length,Rank-F,20,0,11325
+bcb,length,Rank-S,20,0,11325
+bcb,length,WSR hedge,20,0,11325
+bcb,length,PrPl-EB,20,0,11325
+bcb,length,CELEUS component,20,0,11325
+bcb,length,Rank-F,30,0,11325
+bcb,length,Rank-S,30,0,11325
+bcb,length,WSR hedge,30,0,11325
+bcb,length,PrPl-EB,30,0,11325
+bcb,length,CELEUS component,30,0,11325
+bcb,id,Rank-F,2,9,11325
+bcb,id,Rank-S,2,4,11325
+bcb,id,WSR hedge,2,39,11325
+bcb,id,PrPl-EB,2,1,11325
+bcb,id,CELEUS component,2,46,11325
+bcb,id,Rank-F,5,1,11325
+bcb,id,Rank-S,5,0,11325
+bcb,id,WSR hedge,5,0,11325
+bcb,id,PrPl-EB,5,0,11325
+bcb,id,CELEUS component,5,1,11325
+bcb,id,Rank-F,10,0,11325
+bcb,id,Rank-S,10,0,11325
+bcb,id,WSR hedge,10,0,11325
+bcb,id,PrPl-EB,10,0,11325
+bcb,id,CELEUS component,10,0,11325
+bcb,id,Rank-F,20,0,11325
+bcb,id,Rank-S,20,0,11325
+bcb,id,WSR hedge,20,0,11325
+bcb,id,PrPl-EB,20,0,11325
+bcb,id,CELEUS component,20,0,11325
+bcb,id,Rank-F,30,0,11325
+bcb,id,Rank-S,30,0,11325
+bcb,id,WSR hedge,30,0,11325
+bcb,id,PrPl-EB,30,0,11325
+bcb,id,CELEUS component,30,0,11325
+bcb,overlap,Rank-F,2,27,11325
+bcb,overlap,Rank-S,2,6,11325
+bcb,overlap,WSR hedge,2,18,11325
+bcb,overlap,PrPl-EB,2,2,11325
+bcb,overlap,CELEUS component,2,27,11325
+bcb,overlap,Rank-F,5,7,11325
+bcb,overlap,Rank-S,5,2,11325
+bcb,overlap,WSR hedge,5,2,11325
+bcb,overlap,PrPl-EB,5,0,11325
+bcb,overlap,CELEUS component,5,2,11325
+bcb,overlap,Rank-F,10,4,11325
+bcb,overlap,Rank-S,10,2,11325
+bcb,overlap,WSR hedge,10,0,11325
+bcb,overlap,PrPl-EB,10,0,11325
+bcb,overlap,CELEUS component,10,2,11325
+bcb,overlap,Rank-F,20,2,11325
+bcb,overlap,Rank-S,20,1,11325
+bcb,overlap,WSR hedge,20,0,11325
+bcb,overlap,PrPl-EB,20,0,11325
+bcb,overlap,CELEUS component,20,1,11325
+bcb,overlap,Rank-F,30,2,11325
+bcb,overlap,Rank-S,30,1,11325
+bcb,overlap,WSR hedge,30,0,11325
+bcb,overlap,PrPl-EB,30,0,11325
+bcb,overlap,CELEUS component,30,0,11325
+bch,source,Rank-F,2,10,18336
+bch,source,Rank-S,2,0,18336
+bch,source,WSR hedge,2,0,18336
+bch,source,PrPl-EB,2,0,18336
+bch,source,CELEUS component,2,3,18336
+bch,source,Rank-F,5,1,18336
+bch,source,Rank-S,5,0,18336
+bch,source,WSR hedge,5,0,18336
+bch,source,PrPl-EB,5,0,18336
+bch,source,CELEUS component,5,0,18336
+bch,source,Rank-F,10,0,18336
+bch,source,Rank-S,10,0,18336
+bch,source,WSR hedge,10,0,18336
+bch,source,PrPl-EB,10,0,18336
+bch,source,CELEUS component,10,0,18336
+bch,source,Rank-F,20,0,18336
+bch,source,Rank-S,20,0,18336
+bch,source,WSR hedge,20,0,18336
+bch,source,PrPl-EB,20,0,18336
+bch,source,CELEUS component,20,0,18336
+bch,source,Rank-F,30,0,18336
+bch,source,Rank-S,30,0,18336
+bch,source,WSR hedge,30,0,18336
+bch,source,PrPl-EB,30,0,18336
+bch,source,CELEUS component,30,0,18336
+bch,alphabetic,Rank-F,2,12,18336
+bch,alphabetic,Rank-S,2,0,18336
+bch,alphabetic,WSR hedge,2,2,18336
+bch,alphabetic,PrPl-EB,2,0,18336
+bch,alphabetic,CELEUS component,2,12,18336
+bch,alphabetic,Rank-F,5,1,18336
+bch,alphabetic,Rank-S,5,0,18336
+bch,alphabetic,WSR hedge,5,0,18336
+bch,alphabetic,PrPl-EB,5,0,18336
+bch,alphabetic,CELEUS component,5,0,18336
+bch,alphabetic,Rank-F,10,0,18336
+bch,alphabetic,Rank-S,10,0,18336
+bch,alphabetic,WSR hedge,10,0,18336
+bch,alphabetic,PrPl-EB,10,0,18336
+bch,alphabetic,CELEUS component,10,0,18336
+bch,alphabetic,Rank-F,20,0,18336
+bch,alphabetic,Rank-S,20,0,18336
+bch,alphabetic,WSR hedge,20,0,18336
+bch,alphabetic,PrPl-EB,20,0,18336
+bch,alphabetic,CELEUS component,20,0,18336
+bch,alphabetic,Rank-F,30,0,18336
+bch,alphabetic,Rank-S,30,0,18336
+bch,alphabetic,WSR hedge,30,0,18336
+bch,alphabetic,PrPl-EB,30,0,18336
+bch,alphabetic,CELEUS component,30,0,18336
+bch,group,Rank-F,2,7,18336
+bch,group,Rank-S,2,0,18336
+bch,group,WSR hedge,2,1,18336
+bch,group,PrPl-EB,2,0,18336
+bch,group,CELEUS component,2,3,18336
+bch,group,Rank-F,5,0,18336
+bch,group,Rank-S,5,0,18336
+bch,group,WSR hedge,5,0,18336
+bch,group,PrPl-EB,5,0,18336
+bch,group,CELEUS component,5,0,18336
+bch,group,Rank-F,10,0,18336
+bch,group,Rank-S,10,0,18336
+bch,group,WSR hedge,10,0,18336
+bch,group,PrPl-EB,10,0,18336
+bch,group,CELEUS component,10,0,18336
+bch,group,Rank-F,20,0,18336
+bch,group,Rank-S,20,0,18336
+bch,group,WSR hedge,20,0,18336
+bch,group,PrPl-EB,20,0,18336
+bch,group,CELEUS component,20,0,18336
+bch,group,Rank-F,30,0,18336
+bch,group,Rank-S,30,0,18336
+bch,group,WSR hedge,30,0,18336
+bch,group,PrPl-EB,30,0,18336
+bch,group,CELEUS component,30,0,18336
+bch,length,Rank-F,2,1,18336
+bch,length,Rank-S,2,0,18336
+bch,length,WSR hedge,2,0,18336
+bch,length,PrPl-EB,2,0,18336
+bch,length,CELEUS component,2,3,18336
+bch,length,Rank-F,5,0,18336
+bch,length,Rank-S,5,0,18336
+bch,length,WSR hedge,5,0,18336
+bch,length,PrPl-EB,5,0,18336
+bch,length,CELEUS component,5,0,18336
+bch,length,Rank-F,10,0,18336
+bch,length,Rank-S,10,0,18336
+bch,length,WSR hedge,10,0,18336
+bch,length,PrPl-EB,10,0,18336
+bch,length,CELEUS component,10,0,18336
+bch,length,Rank-F,20,0,18336
+bch,length,Rank-S,20,0,18336
+bch,length,WSR hedge,20,0,18336
+bch,length,PrPl-EB,20,0,18336
+bch,length,CELEUS component,20,0,18336
+bch,length,Rank-F,30,0,18336
+bch,length,Rank-S,30,0,18336
+bch,length,WSR hedge,30,0,18336
+bch,length,PrPl-EB,30,0,18336
+bch,length,CELEUS component,30,0,18336
+bch,id,Rank-F,2,12,18336
+bch,id,Rank-S,2,0,18336
+bch,id,WSR hedge,2,2,18336
+bch,id,PrPl-EB,2,0,18336
+bch,id,CELEUS component,2,12,18336
+bch,id,Rank-F,5,1,18336
+bch,id,Rank-S,5,0,18336
+bch,id,WSR hedge,5,0,18336
+bch,id,PrPl-EB,5,0,18336
+bch,id,CELEUS component,5,0,18336
+bch,id,Rank-F,10,0,18336
+bch,id,Rank-S,10,0,18336
+bch,id,WSR hedge,10,0,18336
+bch,id,PrPl-EB,10,0,18336
+bch,id,CELEUS component,10,0,18336
+bch,id,Rank-F,20,0,18336
+bch,id,Rank-S,20,0,18336
+bch,id,WSR hedge,20,0,18336
+bch,id,PrPl-EB,20,0,18336
+bch,id,CELEUS component,20,0,18336
+bch,id,Rank-F,30,0,18336
+bch,id,Rank-S,30,0,18336
+bch,id,WSR hedge,30,0,18336
+bch,id,PrPl-EB,30,0,18336
+bch,id,CELEUS component,30,0,18336
+bch,overlap,Rank-F,2,5,18336
+bch,overlap,Rank-S,2,0,18336
+bch,overlap,WSR hedge,2,0,18336
+bch,overlap,PrPl-EB,2,0,18336
+bch,overlap,CELEUS component,2,4,18336
+bch,overlap,Rank-F,5,0,18336
+bch,overlap,Rank-S,5,0,18336
+bch,overlap,WSR hedge,5,0,18336
+bch,overlap,PrPl-EB,5,0,18336
+bch,overlap,CELEUS component,5,0,18336
+bch,overlap,Rank-F,10,0,18336
+bch,overlap,Rank-S,10,0,18336
+bch,overlap,WSR hedge,10,0,18336
+bch,overlap,PrPl-EB,10,0,18336
+bch,overlap,CELEUS component,10,0,18336
+bch,overlap,Rank-F,20,0,18336
+bch,overlap,Rank-S,20,0,18336
+bch,overlap,WSR hedge,20,0,18336
+bch,overlap,PrPl-EB,20,0,18336
+bch,overlap,CELEUS component,20,0,18336
+bch,overlap,Rank-F,30,0,18336
+bch,overlap,Rank-S,30,0,18336
+bch,overlap,WSR hedge,30,0,18336
+bch,overlap,PrPl-EB,30,0,18336
+bch,overlap,CELEUS component,30,0,18336
+bcb_instruct,source,Rank-F,2,2,7875
+bcb_instruct,source,Rank-S,2,0,7875
+bcb_instruct,source,WSR hedge,2,5,7875
+bcb_instruct,source,PrPl-EB,2,0,7875
+bcb_instruct,source,CELEUS component,2,8,7875
+bcb_instruct,source,Rank-F,5,0,7875
+bcb_instruct,source,Rank-S,5,0,7875
+bcb_instruct,source,WSR hedge,5,0,7875
+bcb_instruct,source,PrPl-EB,5,0,7875
+bcb_instruct,source,CELEUS component,5,0,7875
+bcb_instruct,source,Rank-F,10,0,7875
+bcb_instruct,source,Rank-S,10,0,7875
+bcb_instruct,source,WSR hedge,10,0,7875
+bcb_instruct,source,PrPl-EB,10,0,7875
+bcb_instruct,source,CELEUS component,10,0,7875
+bcb_instruct,source,Rank-F,20,0,7875
+bcb_instruct,source,Rank-S,20,0,7875
+bcb_instruct,source,WSR hedge,20,0,7875
+bcb_instruct,source,PrPl-EB,20,0,7875
+bcb_instruct,source,CELEUS component,20,0,7875
+bcb_instruct,source,Rank-F,30,0,7875
+bcb_instruct,source,Rank-S,30,0,7875
+bcb_instruct,source,WSR hedge,30,0,7875
+bcb_instruct,source,PrPl-EB,30,0,7875
+bcb_instruct,source,CELEUS component,30,0,7875
+bcb_instruct,alphabetic,Rank-F,2,18,7875
+bcb_instruct,alphabetic,Rank-S,2,9,7875
+bcb_instruct,alphabetic,WSR hedge,2,18,7875
+bcb_instruct,alphabetic,PrPl-EB,2,0,7875
+bcb_instruct,alphabetic,CELEUS component,2,22,7875
+bcb_instruct,alphabetic,Rank-F,5,0,7875
+bcb_instruct,alphabetic,Rank-S,5,0,7875
+bcb_instruct,alphabetic,WSR hedge,5,0,7875
+bcb_instruct,alphabetic,PrPl-EB,5,0,7875
+bcb_instruct,alphabetic,CELEUS component,5,1,7875
+bcb_instruct,alphabetic,Rank-F,10,0,7875
+bcb_instruct,alphabetic,Rank-S,10,0,7875
+bcb_instruct,alphabetic,WSR hedge,10,0,7875
+bcb_instruct,alphabetic,PrPl-EB,10,0,7875
+bcb_instruct,alphabetic,CELEUS component,10,0,7875
+bcb_instruct,alphabetic,Rank-F,20,0,7875
+bcb_instruct,alphabetic,Rank-S,20,0,7875
+bcb_instruct,alphabetic,WSR hedge,20,0,7875
+bcb_instruct,alphabetic,PrPl-EB,20,0,7875
+bcb_instruct,alphabetic,CELEUS component,20,0,7875
+bcb_instruct,alphabetic,Rank-F,30,0,7875
+bcb_instruct,alphabetic,Rank-S,30,0,7875
+bcb_instruct,alphabetic,WSR hedge,30,0,7875
+bcb_instruct,alphabetic,PrPl-EB,30,0,7875
+bcb_instruct,alphabetic,CELEUS component,30,0,7875
+bcb_instruct,group,Rank-F,2,14,7875
+bcb_instruct,group,Rank-S,2,6,7875
+bcb_instruct,group,WSR hedge,2,18,7875
+bcb_instruct,group,PrPl-EB,2,0,7875
+bcb_instruct,group,CELEUS component,2,27,7875
+bcb_instruct,group,Rank-F,5,0,7875
+bcb_instruct,group,Rank-S,5,0,7875
+bcb_instruct,group,WSR hedge,5,0,7875
+bcb_instruct,group,PrPl-EB,5,0,7875
+bcb_instruct,group,CELEUS component,5,0,7875
+bcb_instruct,group,Rank-F,10,0,7875
+bcb_instruct,group,Rank-S,10,0,7875
+bcb_instruct,group,WSR hedge,10,0,7875
+bcb_instruct,group,PrPl-EB,10,0,7875
+bcb_instruct,group,CELEUS component,10,0,7875
+bcb_instruct,group,Rank-F,20,0,7875
+bcb_instruct,group,Rank-S,20,0,7875
+bcb_instruct,group,WSR hedge,20,0,7875
+bcb_instruct,group,PrPl-EB,20,0,7875
+bcb_instruct,group,CELEUS component,20,0,7875
+bcb_instruct,group,Rank-F,30,0,7875
+bcb_instruct,group,Rank-S,30,0,7875
+bcb_instruct,group,WSR hedge,30,0,7875
+bcb_instruct,group,PrPl-EB,30,0,7875
+bcb_instruct,group,CELEUS component,30,0,7875
+bcb_instruct,length,Rank-F,2,23,7875
+bcb_instruct,length,Rank-S,2,10,7875
+bcb_instruct,length,WSR hedge,2,24,7875
+bcb_instruct,length,PrPl-EB,2,0,7875
+bcb_instruct,length,CELEUS component,2,31,7875
+bcb_instruct,length,Rank-F,5,0,7875
+bcb_instruct,length,Rank-S,5,0,7875
+bcb_instruct,length,WSR hedge,5,1,7875
+bcb_instruct,length,PrPl-EB,5,0,7875
+bcb_instruct,length,CELEUS component,5,1,7875
+bcb_instruct,length,Rank-F,10,0,7875
+bcb_instruct,length,Rank-S,10,0,7875
+bcb_instruct,length,WSR hedge,10,0,7875
+bcb_instruct,length,PrPl-EB,10,0,7875
+bcb_instruct,length,CELEUS component,10,0,7875
+bcb_instruct,length,Rank-F,20,0,7875
+bcb_instruct,length,Rank-S,20,0,7875
+bcb_instruct,length,WSR hedge,20,0,7875
+bcb_instruct,length,PrPl-EB,20,0,7875
+bcb_instruct,length,CELEUS component,20,0,7875
+bcb_instruct,length,Rank-F,30,0,7875
+bcb_instruct,length,Rank-S,30,0,7875
+bcb_instruct,length,WSR hedge,30,0,7875
+bcb_instruct,length,PrPl-EB,30,0,7875
+bcb_instruct,length,CELEUS component,30,0,7875
+bcb_instruct,id,Rank-F,2,18,7875
+bcb_instruct,id,Rank-S,2,9,7875
+bcb_instruct,id,WSR hedge,2,18,7875
+bcb_instruct,id,PrPl-EB,2,0,7875
+bcb_instruct,id,CELEUS component,2,22,7875
+bcb_instruct,id,Rank-F,5,0,7875
+bcb_instruct,id,Rank-S,5,0,7875
+bcb_instruct,id,WSR hedge,5,0,7875
+bcb_instruct,id,PrPl-EB,5,0,7875
+bcb_instruct,id,CELEUS component,5,1,7875
+bcb_instruct,id,Rank-F,10,0,7875
+bcb_instruct,id,Rank-S,10,0,7875
+bcb_instruct,id,WSR hedge,10,0,7875
+bcb_instruct,id,PrPl-EB,10,0,7875
+bcb_instruct,id,CELEUS component,10,0,7875
+bcb_instruct,id,Rank-F,20,0,7875
+bcb_instruct,id,Rank-S,20,0,7875
+bcb_instruct,id,WSR hedge,20,0,7875
+bcb_instruct,id,PrPl-EB,20,0,7875
+bcb_instruct,id,CELEUS component,20,0,7875
+bcb_instruct,id,Rank-F,30,0,7875
+bcb_instruct,id,Rank-S,30,0,7875
+bcb_instruct,id,WSR hedge,30,0,7875
+bcb_instruct,id,PrPl-EB,30,0,7875
+bcb_instruct,id,CELEUS component,30,0,7875
+bcb_instruct,overlap,Rank-F,2,11,7875
+bcb_instruct,overlap,Rank-S,2,2,7875
+bcb_instruct,overlap,WSR hedge,2,8,7875
+bcb_instruct,overlap,PrPl-EB,2,0,7875
+bcb_instruct,overlap,CELEUS component,2,15,7875
+bcb_instruct,overlap,Rank-F,5,1,7875
+bcb_instruct,overlap,Rank-S,5,0,7875
+bcb_instruct,overlap,WSR hedge,5,0,7875
+bcb_instruct,overlap,PrPl-EB,5,0,7875
+bcb_instruct,overlap,CELEUS component,5,0,7875
+bcb_instruct,overlap,Rank-F,10,0,7875
+bcb_instruct,overlap,Rank-S,10,0,7875
+bcb_instruct,overlap,WSR hedge,10,0,7875
+bcb_instruct,overlap,PrPl-EB,10,0,7875
+bcb_instruct,overlap,CELEUS component,10,0,7875
+bcb_instruct,overlap,Rank-F,20,0,7875
+bcb_instruct,overlap,Rank-S,20,0,7875
+bcb_instruct,overlap,WSR hedge,20,0,7875
+bcb_instruct,overlap,PrPl-EB,20,0,7875
+bcb_instruct,overlap,CELEUS component,20,0,7875
+bcb_instruct,overlap,Rank-F,30,0,7875
+bcb_instruct,overlap,Rank-S,30,0,7875
+bcb_instruct,overlap,WSR hedge,30,0,7875
+bcb_instruct,overlap,PrPl-EB,30,0,7875
+bcb_instruct,overlap,CELEUS component,30,0,7875
+bch_instruct,source,Rank-F,2,2,14365
+bch_instruct,source,Rank-S,2,0,14365
+bch_instruct,source,WSR hedge,2,0,14365
+bch_instruct,source,PrPl-EB,2,0,14365
+bch_instruct,source,CELEUS component,2,1,14365
+bch_instruct,source,Rank-F,5,0,14365
+bch_instruct,source,Rank-S,5,0,14365
+bch_instruct,source,WSR hedge,5,0,14365
+bch_instruct,source,PrPl-EB,5,0,14365
+bch_instruct,source,CELEUS component,5,0,14365
+bch_instruct,source,Rank-F,10,0,14365
+bch_instruct,source,Rank-S,10,0,14365
+bch_instruct,source,WSR hedge,10,0,14365
+bch_instruct,source,PrPl-EB,10,0,14365
+bch_instruct,source,CELEUS component,10,0,14365
+bch_instruct,source,Rank-F,20,0,14365
+bch_instruct,source,Rank-S,20,0,14365
+bch_instruct,source,WSR hedge,20,0,14365
+bch_instruct,source,PrPl-EB,20,0,14365
+bch_instruct,source,CELEUS component,20,0,14365
+bch_instruct,source,Rank-F,30,0,14365
+bch_instruct,source,Rank-S,30,0,14365
+bch_instruct,source,WSR hedge,30,0,14365
+bch_instruct,source,PrPl-EB,30,0,14365
+bch_instruct,source,CELEUS component,30,0,14365
+bch_instruct,alphabetic,Rank-F,2,5,14365
+bch_instruct,alphabetic,Rank-S,2,0,14365
+bch_instruct,alphabetic,WSR hedge,2,1,14365
+bch_instruct,alphabetic,PrPl-EB,2,0,14365
+bch_instruct,alphabetic,CELEUS component,2,3,14365
+bch_instruct,alphabetic,Rank-F,5,0,14365
+bch_instruct,alphabetic,Rank-S,5,0,14365
+bch_instruct,alphabetic,WSR hedge,5,0,14365
+bch_instruct,alphabetic,PrPl-EB,5,0,14365
+bch_instruct,alphabetic,CELEUS component,5,0,14365
+bch_instruct,alphabetic,Rank-F,10,0,14365
+bch_instruct,alphabetic,Rank-S,10,0,14365
+bch_instruct,alphabetic,WSR hedge,10,0,14365
+bch_instruct,alphabetic,PrPl-EB,10,0,14365
+bch_instruct,alphabetic,CELEUS component,10,0,14365
+bch_instruct,alphabetic,Rank-F,20,0,14365
+bch_instruct,alphabetic,Rank-S,20,0,14365
+bch_instruct,alphabetic,WSR hedge,20,0,14365
+bch_instruct,alphabetic,PrPl-EB,20,0,14365
+bch_instruct,alphabetic,CELEUS component,20,0,14365
+bch_instruct,alphabetic,Rank-F,30,0,14365
+bch_instruct,alphabetic,Rank-S,30,0,14365
+bch_instruct,alphabetic,WSR hedge,30,0,14365
+bch_instruct,alphabetic,PrPl-EB,30,0,14365
+bch_instruct,alphabetic,CELEUS component,30,0,14365
+bch_instruct,group,Rank-F,2,1,14365
+bch_instruct,group,Rank-S,2,0,14365
+bch_instruct,group,WSR hedge,2,0,14365
+bch_instruct,group,PrPl-EB,2,0,14365
+bch_instruct,group,CELEUS component,2,0,14365
+bch_instruct,group,Rank-F,5,0,14365
+bch_instruct,group,Rank-S,5,0,14365
+bch_instruct,group,WSR hedge,5,0,14365
+bch_instruct,group,PrPl-EB,5,0,14365
+bch_instruct,group,CELEUS component,5,0,14365
+bch_instruct,group,Rank-F,10,0,14365
+bch_instruct,group,Rank-S,10,0,14365
+bch_instruct,group,WSR hedge,10,0,14365
+bch_instruct,group,PrPl-EB,10,0,14365
+bch_instruct,group,CELEUS component,10,0,14365
+bch_instruct,group,Rank-F,20,0,14365
+bch_instruct,group,Rank-S,20,0,14365
+bch_instruct,group,WSR hedge,20,0,14365
+bch_instruct,group,PrPl-EB,20,0,14365
+bch_instruct,group,CELEUS component,20,0,14365
+bch_instruct,group,Rank-F,30,0,14365
+bch_instruct,group,Rank-S,30,0,14365
+bch_instruct,group,WSR hedge,30,0,14365
+bch_instruct,group,PrPl-EB,30,0,14365
+bch_instruct,group,CELEUS component,30,0,14365
+bch_instruct,length,Rank-F,2,0,14365
+bch_instruct,length,Rank-S,2,0,14365
+bch_instruct,length,WSR hedge,2,0,14365
+bch_instruct,length,PrPl-EB,2,0,14365
+bch_instruct,length,CELEUS component,2,2,14365
+bch_instruct,length,Rank-F,5,0,14365
+bch_instruct,length,Rank-S,5,0,14365
+bch_instruct,length,WSR hedge,5,0,14365
+bch_instruct,length,PrPl-EB,5,0,14365
+bch_instruct,length,CELEUS component,5,0,14365
+bch_instruct,length,Rank-F,10,0,14365
+bch_instruct,length,Rank-S,10,0,14365
+bch_instruct,length,WSR hedge,10,0,14365
+bch_instruct,length,PrPl-EB,10,0,14365
+bch_instruct,length,CELEUS component,10,0,14365
+bch_instruct,length,Rank-F,20,0,14365
+bch_instruct,length,Rank-S,20,0,14365
+bch_instruct,length,WSR hedge,20,0,14365
+bch_instruct,length,PrPl-EB,20,0,14365
+bch_instruct,length,CELEUS component,20,0,14365
+bch_instruct,length,Rank-F,30,0,14365
+bch_instruct,length,Rank-S,30,0,14365
+bch_instruct,length,WSR hedge,30,0,14365
+bch_instruct,length,PrPl-EB,30,0,14365
+bch_instruct,length,CELEUS component,30,0,14365
+bch_instruct,id,Rank-F,2,5,14365
+bch_instruct,id,Rank-S,2,0,14365
+bch_instruct,id,WSR hedge,2,1,14365
+bch_instruct,id,PrPl-EB,2,0,14365
+bch_instruct,id,CELEUS component,2,3,14365
+bch_instruct,id,Rank-F,5,0,14365
+bch_instruct,id,Rank-S,5,0,14365
+bch_instruct,id,WSR hedge,5,0,14365
+bch_instruct,id,PrPl-EB,5,0,14365
+bch_instruct,id,CELEUS component,5,0,14365
+bch_instruct,id,Rank-F,10,0,14365
+bch_instruct,id,Rank-S,10,0,14365
+bch_instruct,id,WSR hedge,10,0,14365
+bch_instruct,id,PrPl-EB,10,0,14365
+bch_instruct,id,CELEUS component,10,0,14365
+bch_instruct,id,Rank-F,20,0,14365
+bch_instruct,id,Rank-S,20,0,14365
+bch_instruct,id,WSR hedge,20,0,14365
+bch_instruct,id,PrPl-EB,20,0,14365
+bch_instruct,id,CELEUS component,20,0,14365
+bch_instruct,id,Rank-F,30,0,14365
+bch_instruct,id,Rank-S,30,0,14365
+bch_instruct,id,WSR hedge,30,0,14365
+bch_instruct,id,PrPl-EB,30,0,14365
+bch_instruct,id,CELEUS component,30,0,14365
+bch_instruct,overlap,Rank-F,2,0,14365
+bch_instruct,overlap,Rank-S,2,0,14365
+bch_instruct,overlap,WSR hedge,2,0,14365
+bch_instruct,overlap,PrPl-EB,2,0,14365
+bch_instruct,overlap,CELEUS component,2,0,14365
+bch_instruct,overlap,Rank-F,5,0,14365
+bch_instruct,overlap,Rank-S,5,0,14365
+bch_instruct,overlap,WSR hedge,5,0,14365
+bch_instruct,overlap,PrPl-EB,5,0,14365
+bch_instruct,overlap,CELEUS component,5,0,14365
+bch_instruct,overlap,Rank-F,10,0,14365
+bch_instruct,overlap,Rank-S,10,0,14365
+bch_instruct,overlap,WSR hedge,10,0,14365
+bch_instruct,overlap,PrPl-EB,10,0,14365
+bch_instruct,overlap,CELEUS component,10,0,14365
+bch_instruct,overlap,Rank-F,20,0,14365
+bch_instruct,overlap,Rank-S,20,0,14365
+bch_instruct,overlap,WSR hedge,20,0,14365
+bch_instruct,overlap,PrPl-EB,20,0,14365
+bch_instruct,overlap,CELEUS component,20,0,14365
+bch_instruct,overlap,Rank-F,30,0,14365
+bch_instruct,overlap,Rank-S,30,0,14365
+bch_instruct,overlap,WSR hedge,30,0,14365
+bch_instruct,overlap,PrPl-EB,30,0,14365
+bch_instruct,overlap,CELEUS component,30,0,14365
+mmlu,source,Rank-F,2,5,528
+mmlu,source,Rank-S,2,5,528
+mmlu,source,WSR hedge,2,0,528
+mmlu,source,PrPl-EB,2,0,528
+mmlu,source,CELEUS component,2,1,528
+mmlu,source,Rank-F,5,1,528
+mmlu,source,Rank-S,5,0,528
+mmlu,source,WSR hedge,5,0,528
+mmlu,source,PrPl-EB,5,0,528
+mmlu,source,CELEUS component,5,0,528
+mmlu,source,Rank-F,10,1,528
+mmlu,source,Rank-S,10,0,528
+mmlu,source,WSR hedge,10,0,528
+mmlu,source,PrPl-EB,10,0,528
+mmlu,source,CELEUS component,10,0,528
+mmlu,source,Rank-F,20,0,528
+mmlu,source,Rank-S,20,0,528
+mmlu,source,WSR hedge,20,0,528
+mmlu,source,PrPl-EB,20,0,528
+mmlu,source,CELEUS component,20,0,528
+mmlu,source,Rank-F,30,0,528
+mmlu,source,Rank-S,30,0,528
+mmlu,source,WSR hedge,30,0,528
+mmlu,source,PrPl-EB,30,0,528
+mmlu,source,CELEUS component,30,0,528
+mmlu,alphabetic,Rank-F,2,9,528
+mmlu,alphabetic,Rank-S,2,9,528
+mmlu,alphabetic,WSR hedge,2,7,528
+mmlu,alphabetic,PrPl-EB,2,8,528
+mmlu,alphabetic,CELEUS component,2,7,528
+mmlu,alphabetic,Rank-F,5,8,528
+mmlu,alphabetic,Rank-S,5,8,528
+mmlu,alphabetic,WSR hedge,5,5,528
+mmlu,alphabetic,PrPl-EB,5,6,528
+mmlu,alphabetic,CELEUS component,5,5,528
+mmlu,alphabetic,Rank-F,10,7,528
+mmlu,alphabetic,Rank-S,10,7,528
+mmlu,alphabetic,WSR hedge,10,4,528
+mmlu,alphabetic,PrPl-EB,10,3,528
+mmlu,alphabetic,CELEUS component,10,4,528
+mmlu,alphabetic,Rank-F,20,7,528
+mmlu,alphabetic,Rank-S,20,7,528
+mmlu,alphabetic,WSR hedge,20,2,528
+mmlu,alphabetic,PrPl-EB,20,2,528
+mmlu,alphabetic,CELEUS component,20,2,528
+mmlu,alphabetic,Rank-F,30,7,528
+mmlu,alphabetic,Rank-S,30,5,528
+mmlu,alphabetic,WSR hedge,30,2,528
+mmlu,alphabetic,PrPl-EB,30,2,528
+mmlu,alphabetic,CELEUS component,30,2,528
+mmlu,group,Rank-F,2,5,528
+mmlu,group,Rank-S,2,5,528
+mmlu,group,WSR hedge,2,0,528
+mmlu,group,PrPl-EB,2,0,528
+mmlu,group,CELEUS component,2,1,528
+mmlu,group,Rank-F,5,1,528
+mmlu,group,Rank-S,5,0,528
+mmlu,group,WSR hedge,5,0,528
+mmlu,group,PrPl-EB,5,0,528
+mmlu,group,CELEUS component,5,0,528
+mmlu,group,Rank-F,10,1,528
+mmlu,group,Rank-S,10,0,528
+mmlu,group,WSR hedge,10,0,528
+mmlu,group,PrPl-EB,10,0,528
+mmlu,group,CELEUS component,10,0,528
+mmlu,group,Rank-F,20,0,528
+mmlu,group,Rank-S,20,0,528
+mmlu,group,WSR hedge,20,0,528
+mmlu,group,PrPl-EB,20,0,528
+mmlu,group,CELEUS component,20,0,528
+mmlu,group,Rank-F,30,0,528
+mmlu,group,Rank-S,30,0,528
+mmlu,group,WSR hedge,30,0,528
+mmlu,group,PrPl-EB,30,0,528
+mmlu,group,CELEUS component,30,0,528
+mmlu,length,Rank-F,2,8,528
+mmlu,length,Rank-S,2,4,528
+mmlu,length,WSR hedge,2,1,528
+mmlu,length,PrPl-EB,2,0,528
+mmlu,length,CELEUS component,2,1,528
+mmlu,length,Rank-F,5,4,528
+mmlu,length,Rank-S,5,0,528
+mmlu,length,WSR hedge,5,0,528
+mmlu,length,PrPl-EB,5,0,528
+mmlu,length,CELEUS component,5,0,528
+mmlu,length,Rank-F,10,1,528
+mmlu,length,Rank-S,10,0,528
+mmlu,length,WSR hedge,10,0,528
+mmlu,length,PrPl-EB,10,0,528
+mmlu,length,CELEUS component,10,0,528
+mmlu,length,Rank-F,20,0,528
+mmlu,length,Rank-S,20,0,528
+mmlu,length,WSR hedge,20,0,528
+mmlu,length,PrPl-EB,20,0,528
+mmlu,length,CELEUS component,20,0,528
+mmlu,length,Rank-F,30,0,528
+mmlu,length,Rank-S,30,0,528
+mmlu,length,WSR hedge,30,0,528
+mmlu,length,PrPl-EB,30,0,528
+mmlu,length,CELEUS component,30,0,528
+mmlu,id,Rank-F,2,5,528
+mmlu,id,Rank-S,2,5,528
+mmlu,id,WSR hedge,2,0,528
+mmlu,id,PrPl-EB,2,0,528
+mmlu,id,CELEUS component,2,1,528
+mmlu,id,Rank-F,5,1,528
+mmlu,id,Rank-S,5,0,528
+mmlu,id,WSR hedge,5,0,528
+mmlu,id,PrPl-EB,5,0,528
+mmlu,id,CELEUS component,5,0,528
+mmlu,id,Rank-F,10,1,528
+mmlu,id,Rank-S,10,0,528
+mmlu,id,WSR hedge,10,0,528
+mmlu,id,PrPl-EB,10,0,528
+mmlu,id,CELEUS component,10,0,528
+mmlu,id,Rank-F,20,0,528
+mmlu,id,Rank-S,20,0,528
+mmlu,id,WSR hedge,20,0,528
+mmlu,id,PrPl-EB,20,0,528
+mmlu,id,CELEUS component,20,0,528
+mmlu,id,Rank-F,30,0,528
+mmlu,id,Rank-S,30,0,528
+mmlu,id,WSR hedge,30,0,528
+mmlu,id,PrPl-EB,30,0,528
+mmlu,id,CELEUS component,30,0,528
+reward,source,Rank-F,2,236,1596
+reward,source,Rank-S,2,216,1596
+reward,source,WSR hedge,2,228,1596
+reward,source,PrPl-EB,2,125,1596
+reward,source,CELEUS component,2,236,1596
+reward,source,Rank-F,5,160,1596
+reward,source,Rank-S,5,136,1596
+reward,source,WSR hedge,5,115,1596
+reward,source,PrPl-EB,5,56,1596
+reward,source,CELEUS component,5,120,1596
+reward,source,Rank-F,10,134,1596
+reward,source,Rank-S,10,103,1596
+reward,source,WSR hedge,10,71,1596
+reward,source,PrPl-EB,10,43,1596
+reward,source,CELEUS component,10,79,1596
+reward,source,Rank-F,20,110,1596
+reward,source,Rank-S,20,89,1596
+reward,source,WSR hedge,20,50,1596
+reward,source,PrPl-EB,20,27,1596
+reward,source,CELEUS component,20,54,1596
+reward,source,Rank-F,30,101,1596
+reward,source,Rank-S,30,81,1596
+reward,source,WSR hedge,30,41,1596
+reward,source,PrPl-EB,30,24,1596
+reward,source,CELEUS component,30,44,1596
+reward,alphabetic,Rank-F,2,58,1596
+reward,alphabetic,Rank-S,2,52,1596
+reward,alphabetic,WSR hedge,2,49,1596
+reward,alphabetic,PrPl-EB,2,26,1596
+reward,alphabetic,CELEUS component,2,53,1596
+reward,alphabetic,Rank-F,5,37,1596
+reward,alphabetic,Rank-S,5,25,1596
+reward,alphabetic,WSR hedge,5,22,1596
+reward,alphabetic,PrPl-EB,5,10,1596
+reward,alphabetic,CELEUS component,5,27,1596
+reward,alphabetic,Rank-F,10,28,1596
+reward,alphabetic,Rank-S,10,17,1596
+reward,alphabetic,WSR hedge,10,15,1596
+reward,alphabetic,PrPl-EB,10,10,1596
+reward,alphabetic,CELEUS component,10,20,1596
+reward,alphabetic,Rank-F,20,24,1596
+reward,alphabetic,Rank-S,20,15,1596
+reward,alphabetic,WSR hedge,20,12,1596
+reward,alphabetic,PrPl-EB,20,7,1596
+reward,alphabetic,CELEUS component,20,13,1596
+reward,alphabetic,Rank-F,30,22,1596
+reward,alphabetic,Rank-S,30,12,1596
+reward,alphabetic,WSR hedge,30,10,1596
+reward,alphabetic,PrPl-EB,30,6,1596
+reward,alphabetic,CELEUS component,30,11,1596
+reward,group,Rank-F,2,222,1596
+reward,group,Rank-S,2,209,1596
+reward,group,WSR hedge,2,234,1596
+reward,group,PrPl-EB,2,133,1596
+reward,group,CELEUS component,2,244,1596
+reward,group,Rank-F,5,164,1596
+reward,group,Rank-S,5,139,1596
+reward,group,WSR hedge,5,123,1596
+reward,group,PrPl-EB,5,69,1596
+reward,group,CELEUS component,5,134,1596
+reward,group,Rank-F,10,138,1596
+reward,group,Rank-S,10,111,1596
+reward,group,WSR hedge,10,82,1596
+reward,group,PrPl-EB,10,45,1596
+reward,group,CELEUS component,10,91,1596
+reward,group,Rank-F,20,122,1596
+reward,group,Rank-S,20,90,1596
+reward,group,WSR hedge,20,55,1596
+reward,group,PrPl-EB,20,36,1596
+reward,group,CELEUS component,20,66,1596
+reward,group,Rank-F,30,108,1596
+reward,group,Rank-S,30,81,1596
+reward,group,WSR hedge,30,48,1596
+reward,group,PrPl-EB,30,35,1596
+reward,group,CELEUS component,30,54,1596
+reward,length,Rank-F,2,56,1596
+reward,length,Rank-S,2,52,1596
+reward,length,WSR hedge,2,32,1596
+reward,length,PrPl-EB,2,31,1596
+reward,length,CELEUS component,2,38,1596
+reward,length,Rank-F,5,47,1596
+reward,length,Rank-S,5,31,1596
+reward,length,WSR hedge,5,15,1596
+reward,length,PrPl-EB,5,16,1596
+reward,length,CELEUS component,5,19,1596
+reward,length,Rank-F,10,38,1596
+reward,length,Rank-S,10,21,1596
+reward,length,WSR hedge,10,11,1596
+reward,length,PrPl-EB,10,13,1596
+reward,length,CELEUS component,10,14,1596
+reward,length,Rank-F,20,33,1596
+reward,length,Rank-S,20,18,1596
+reward,length,WSR hedge,20,7,1596
+reward,length,PrPl-EB,20,7,1596
+reward,length,CELEUS component,20,10,1596
+reward,length,Rank-F,30,32,1596
+reward,length,Rank-S,30,17,1596
+reward,length,WSR hedge,30,5,1596
+reward,length,PrPl-EB,30,6,1596
+reward,length,CELEUS component,30,9,1596
+reward,id,Rank-F,2,222,1596
+reward,id,Rank-S,2,209,1596
+reward,id,WSR hedge,2,234,1596
+reward,id,PrPl-EB,2,133,1596
+reward,id,CELEUS component,2,244,1596
+reward,id,Rank-F,5,164,1596
+reward,id,Rank-S,5,139,1596
+reward,id,WSR hedge,5,123,1596
+reward,id,PrPl-EB,5,69,1596
+reward,id,CELEUS component,5,134,1596
+reward,id,Rank-F,10,138,1596
+reward,id,Rank-S,10,111,1596
+reward,id,WSR hedge,10,82,1596
+reward,id,PrPl-EB,10,45,1596
+reward,id,CELEUS component,10,91,1596
+reward,id,Rank-F,20,122,1596
+reward,id,Rank-S,20,90,1596
+reward,id,WSR hedge,20,55,1596
+reward,id,PrPl-EB,20,36,1596
+reward,id,CELEUS component,20,66,1596
+reward,id,Rank-F,30,108,1596
+reward,id,Rank-S,30,81,1596
+reward,id,WSR hedge,30,48,1596
+reward,id,PrPl-EB,30,35,1596
+reward,id,CELEUS component,30,54,1596

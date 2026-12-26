@@ -1,0 +1,1216 @@
+case,law,method,alpha,trials,inside,any_wrong,above
+step-tie,shuffle,offset-grid,0.01,20000,True,0.00605,False
+step-tie,shuffle,offset-grid,0.05,20000,True,0.0367,False
+step-tie,shuffle,offset-grid,0.1,20000,True,0.07885,False
+step-tie,shuffle,discard-forced,0.01,20000,True,0.00605,False
+step-tie,shuffle,discard-forced,0.05,20000,True,0.0367,False
+step-tie,shuffle,discard-forced,0.1,20000,True,0.07885,False
+step-tie,shuffle,Rank-F unadjusted,0.01,20000,True,0.00605,False
+step-tie,shuffle,Rank-F unadjusted,0.05,20000,True,0.0367,False
+step-tie,shuffle,Rank-F unadjusted,0.1,20000,True,0.07885,False
+step-tie,shuffle,Rank-F cached,0.01,20000,True,0.00605,False
+step-tie,shuffle,Rank-F cached,0.05,20000,True,0.0367,False
+step-tie,shuffle,Rank-F cached,0.1,20000,True,0.07885,False
+step-tie,shuffle,CELEUS cached,0.01,20000,True,0.00665,False
+step-tie,shuffle,CELEUS cached,0.05,20000,True,0.03725,False
+step-tie,shuffle,CELEUS cached,0.1,20000,True,0.075,False
+step-tie,probe5,offset-grid,0.01,20000,True,0.00405,False
+step-tie,probe5,offset-grid,0.05,20000,True,0.02425,False
+step-tie,probe5,offset-grid,0.1,20000,True,0.0534,False
+step-tie,probe5,discard-forced,0.01,20000,True,0.00215,False
+step-tie,probe5,discard-forced,0.05,20000,True,0.01245,False
+step-tie,probe5,discard-forced,0.1,20000,True,0.0297,False
+step-tie,probe5,Rank-F unadjusted,0.01,20000,False,1,True
+step-tie,probe5,Rank-F unadjusted,0.05,20000,False,1,True
+step-tie,probe5,Rank-F unadjusted,0.1,20000,False,1,True
+step-tie,probe5,Rank-F cached,0.01,20000,True,0.00605,False
+step-tie,probe5,Rank-F cached,0.05,20000,True,0.0367,False
+step-tie,probe5,Rank-F cached,0.1,20000,True,0.07885,False
+step-tie,probe5,CELEUS cached,0.01,20000,True,0.00665,False
+step-tie,probe5,CELEUS cached,0.05,20000,True,0.03725,False
+step-tie,probe5,CELEUS cached,0.1,20000,True,0.075,False
+step-tie,fifo80,offset-grid,0.01,20000,True,0.0035,False
+step-tie,fifo80,offset-grid,0.05,20000,True,0.0193,False
+step-tie,fifo80,offset-grid,0.1,20000,True,0.04015,False
+step-tie,fifo80,discard-forced,0.01,20000,True,0.0035,False
+step-tie,fifo80,discard-forced,0.05,20000,True,0.0193,False
+step-tie,fifo80,discard-forced,0.1,20000,True,0.04015,False
+step-tie,fifo80,Rank-F unadjusted,0.01,20000,False,0.9145,True
+step-tie,fifo80,Rank-F unadjusted,0.05,20000,False,0.97535,True
+step-tie,fifo80,Rank-F unadjusted,0.1,20000,False,0.98895,True
+step-tie,fifo80,Rank-F cached,0.01,20000,True,0.00605,False
+step-tie,fifo80,Rank-F cached,0.05,20000,True,0.0367,False
+step-tie,fifo80,Rank-F cached,0.1,20000,True,0.07885,False
+step-tie,fifo80,CELEUS cached,0.01,20000,True,0.00665,False
+step-tie,fifo80,CELEUS cached,0.05,20000,True,0.03725,False
+step-tie,fifo80,CELEUS cached,0.1,20000,True,0.075,False
+giant40-tie,shuffle,offset-grid,0.01,20000,True,0.00675,False
+giant40-tie,shuffle,offset-grid,0.05,20000,True,0.03655,False
+giant40-tie,shuffle,offset-grid,0.1,20000,True,0.07705,False
+giant40-tie,shuffle,discard-forced,0.01,20000,True,0.00675,False
+giant40-tie,shuffle,discard-forced,0.05,20000,True,0.03655,False
+giant40-tie,shuffle,discard-forced,0.1,20000,True,0.07705,False
+giant40-tie,shuffle,Rank-F unadjusted,0.01,20000,True,0.00675,False
+giant40-tie,shuffle,Rank-F unadjusted,0.05,20000,True,0.03655,False
+giant40-tie,shuffle,Rank-F unadjusted,0.1,20000,True,0.07705,False
+giant40-tie,shuffle,Rank-F cached,0.01,20000,True,0.00675,False
+giant40-tie,shuffle,Rank-F cached,0.05,20000,True,0.03655,False
+giant40-tie,shuffle,Rank-F cached,0.1,20000,True,0.07705,False
+giant40-tie,shuffle,CELEUS cached,0.01,20000,True,0.0067,False
+giant40-tie,shuffle,CELEUS cached,0.05,20000,True,0.0381,False
+giant40-tie,shuffle,CELEUS cached,0.1,20000,True,0.0743,False
+giant40-tie,probe5,offset-grid,0.01,20000,True,0.0045,False
+giant40-tie,probe5,offset-grid,0.05,20000,True,0.02575,False
+giant40-tie,probe5,offset-grid,0.1,20000,True,0.0536,False
+giant40-tie,probe5,discard-forced,0.01,20000,True,0.00175,False
+giant40-tie,probe5,discard-forced,0.05,20000,True,0.0112,False
+giant40-tie,probe5,discard-forced,0.1,20000,True,0.0259,False
+giant40-tie,probe5,Rank-F unadjusted,0.01,20000,False,1,True
+giant40-tie,probe5,Rank-F unadjusted,0.05,20000,False,1,True
+giant40-tie,probe5,Rank-F unadjusted,0.1,20000,False,1,True
+giant40-tie,probe5,Rank-F cached,0.01,20000,True,0.00675,False
+giant40-tie,probe5,Rank-F cached,0.05,20000,True,0.03655,False
+giant40-tie,probe5,Rank-F cached,0.1,20000,True,0.07705,False
+giant40-tie,probe5,CELEUS cached,0.01,20000,True,0.0067,False
+giant40-tie,probe5,CELEUS cached,0.05,20000,True,0.0381,False
+giant40-tie,probe5,CELEUS cached,0.1,20000,True,0.0743,False
+giant40-tie,fifo80,offset-grid,0.01,20000,True,0.0001,False
+giant40-tie,fifo80,offset-grid,0.05,20000,True,0.001,False
+giant40-tie,fifo80,offset-grid,0.1,20000,True,0.00265,False
+giant40-tie,fifo80,discard-forced,0.01,20000,True,0.0001,False
+giant40-tie,fifo80,discard-forced,0.05,20000,True,0.001,False
+giant40-tie,fifo80,discard-forced,0.1,20000,True,0.00265,False
+giant40-tie,fifo80,Rank-F unadjusted,0.01,20000,False,0.55055,True
+giant40-tie,fifo80,Rank-F unadjusted,0.05,20000,False,0.77375,True
+giant40-tie,fifo80,Rank-F unadjusted,0.1,20000,False,0.85455,True
+giant40-tie,fifo80,Rank-F cached,0.01,20000,True,0.00675,False
+giant40-tie,fifo80,Rank-F cached,0.05,20000,True,0.03655,False
+giant40-tie,fifo80,Rank-F cached,0.1,20000,True,0.07705,False
+giant40-tie,fifo80,CELEUS cached,0.01,20000,True,0.0067,False
+giant40-tie,fifo80,CELEUS cached,0.05,20000,True,0.0381,False
+giant40-tie,fifo80,CELEUS cached,0.1,20000,True,0.0743,False
+bipartite-tie,shuffle,offset-grid,0.01,20000,True,0.0068,False
+bipartite-tie,shuffle,offset-grid,0.05,20000,True,0.03275,False
+bipartite-tie,shuffle,offset-grid,0.1,20000,True,0.06855,False
+bipartite-tie,shuffle,discard-forced,0.01,20000,True,0.0068,False
+bipartite-tie,shuffle,discard-forced,0.05,20000,True,0.03275,False
+bipartite-tie,shuffle,discard-forced,0.1,20000,True,0.06855,False
+bipartite-tie,shuffle,Rank-F unadjusted,0.01,20000,True,0.0068,False
+bipartite-tie,shuffle,Rank-F unadjusted,0.05,20000,True,0.03275,False
+bipartite-tie,shuffle,Rank-F unadjusted,0.1,20000,True,0.06855,False
+bipartite-tie,shuffle,Rank-F cached,0.01,20000,True,0.0068,False
+bipartite-tie,shuffle,Rank-F cached,0.05,20000,True,0.03275,False
+bipartite-tie,shuffle,Rank-F cached,0.1,20000,True,0.06855,False
+bipartite-tie,shuffle,CELEUS cached,0.01,20000,True,0.00645,False
+bipartite-tie,shuffle,CELEUS cached,0.05,20000,True,0.03385,False
+bipartite-tie,shuffle,CELEUS cached,0.1,20000,True,0.0689,False
+bipartite-tie,probe5,offset-grid,0.01,20000,True,0.0035,False
+bipartite-tie,probe5,offset-grid,0.05,20000,True,0.02265,False
+bipartite-tie,probe5,offset-grid,0.1,20000,True,0.0486,False
+bipartite-tie,probe5,discard-forced,0.01,20000,True,0.0003,False
+bipartite-tie,probe5,discard-forced,0.05,20000,True,0.0032,False
+bipartite-tie,probe5,discard-forced,0.1,20000,True,0.0086,False
+bipartite-tie,probe5,Rank-F unadjusted,0.01,20000,False,0.9998,True
+bipartite-tie,probe5,Rank-F unadjusted,0.05,20000,False,1,True
+bipartite-tie,probe5,Rank-F unadjusted,0.1,20000,False,1,True
+bipartite-tie,probe5,Rank-F cached,0.01,20000,True,0.0068,False
+bipartite-tie,probe5,Rank-F cached,0.05,20000,True,0.03275,False
+bipartite-tie,probe5,Rank-F cached,0.1,20000,True,0.06855,False
+bipartite-tie,probe5,CELEUS cached,0.01,20000,True,0.00645,False
+bipartite-tie,probe5,CELEUS cached,0.05,20000,True,0.03385,False
+bipartite-tie,probe5,CELEUS cached,0.1,20000,True,0.0689,False
+bipartite-tie,fifo80,offset-grid,0.01,20000,True,0,False
+bipartite-tie,fifo80,offset-grid,0.05,20000,True,0,False
+bipartite-tie,fifo80,offset-grid,0.1,20000,True,0,False
+bipartite-tie,fifo80,discard-forced,0.01,20000,True,0,False
+bipartite-tie,fifo80,discard-forced,0.05,20000,True,0,False
+bipartite-tie,fifo80,discard-forced,0.1,20000,True,0,False
+bipartite-tie,fifo80,Rank-F unadjusted,0.01,20000,False,0.0216,True
+bipartite-tie,fifo80,Rank-F unadjusted,0.05,20000,False,0.07385,True
+bipartite-tie,fifo80,Rank-F unadjusted,0.1,20000,False,0.12785,True
+bipartite-tie,fifo80,Rank-F cached,0.01,20000,True,0.0068,False
+bipartite-tie,fifo80,Rank-F cached,0.05,20000,True,0.03275,False
+bipartite-tie,fifo80,Rank-F cached,0.1,20000,True,0.06855,False
+bipartite-tie,fifo80,CELEUS cached,0.01,20000,True,0.00645,False
+bipartite-tie,fifo80,CELEUS cached,0.05,20000,True,0.03385,False
+bipartite-tie,fifo80,CELEUS cached,0.1,20000,True,0.0689,False
+gaussian-tie,shuffle,offset-grid,0.01,20000,True,0.00515,False
+gaussian-tie,shuffle,offset-grid,0.05,20000,True,0.03025,False
+gaussian-tie,shuffle,offset-grid,0.1,20000,True,0.06575,False
+gaussian-tie,shuffle,discard-forced,0.01,20000,True,0.00515,False
+gaussian-tie,shuffle,discard-forced,0.05,20000,True,0.03025,False
+gaussian-tie,shuffle,discard-forced,0.1,20000,True,0.06575,False
+gaussian-tie,shuffle,Rank-F unadjusted,0.01,20000,True,0.00515,False
+gaussian-tie,shuffle,Rank-F unadjusted,0.05,20000,True,0.03025,False
+gaussian-tie,shuffle,Rank-F unadjusted,0.1,20000,True,0.06575,False
+gaussian-tie,shuffle,Rank-F cached,0.01,20000,True,0.00515,False
+gaussian-tie,shuffle,Rank-F cached,0.05,20000,True,0.03025,False
+gaussian-tie,shuffle,Rank-F cached,0.1,20000,True,0.06575,False
+gaussian-tie,shuffle,CELEUS cached,0.01,20000,True,0.00515,False
+gaussian-tie,shuffle,CELEUS cached,0.05,20000,True,0.02945,False
+gaussian-tie,shuffle,CELEUS cached,0.1,20000,True,0.0595,False
+gaussian-tie,probe5,offset-grid,0.01,20000,True,0.00325,False
+gaussian-tie,probe5,offset-grid,0.05,20000,True,0.0193,False
+gaussian-tie,probe5,offset-grid,0.1,20000,True,0.04085,False
+gaussian-tie,probe5,discard-forced,0.01,20000,True,0,False
+gaussian-tie,probe5,discard-forced,0.05,20000,True,0.00015,False
+gaussian-tie,probe5,discard-forced,0.1,20000,True,0.00115,False
+gaussian-tie,probe5,Rank-F unadjusted,0.01,20000,False,0.9994,True
+gaussian-tie,probe5,Rank-F unadjusted,0.05,20000,False,1,True
+gaussian-tie,probe5,Rank-F unadjusted,0.1,20000,False,1,True
+gaussian-tie,probe5,Rank-F cached,0.01,20000,True,0.00515,False
+gaussian-tie,probe5,Rank-F cached,0.05,20000,True,0.03025,False
+gaussian-tie,probe5,Rank-F cached,0.1,20000,True,0.06575,False
+gaussian-tie,probe5,CELEUS cached,0.01,20000,True,0.00515,False
+gaussian-tie,probe5,CELEUS cached,0.05,20000,True,0.02945,False
+gaussian-tie,probe5,CELEUS cached,0.1,20000,True,0.0595,False
+gaussian-tie,fifo80,offset-grid,0.01,20000,True,0,False
+gaussian-tie,fifo80,offset-grid,0.05,20000,True,0,False
+gaussian-tie,fifo80,offset-grid,0.1,20000,True,0,False
+gaussian-tie,fifo80,discard-forced,0.01,20000,True,0,False
+gaussian-tie,fifo80,discard-forced,0.05,20000,True,0,False
+gaussian-tie,fifo80,discard-forced,0.1,20000,True,0,False
+gaussian-tie,fifo80,Rank-F unadjusted,0.01,20000,False,0.0301,True
+gaussian-tie,fifo80,Rank-F unadjusted,0.05,20000,False,0.0911,True
+gaussian-tie,fifo80,Rank-F unadjusted,0.1,20000,False,0.149,True
+gaussian-tie,fifo80,Rank-F cached,0.01,20000,True,0.00515,False
+gaussian-tie,fifo80,Rank-F cached,0.05,20000,True,0.03025,False
+gaussian-tie,fifo80,Rank-F cached,0.1,20000,True,0.06575,False
+gaussian-tie,fifo80,CELEUS cached,0.01,20000,True,0.00515,False
+gaussian-tie,fifo80,CELEUS cached,0.05,20000,True,0.02945,False
+gaussian-tie,fifo80,CELEUS cached,0.1,20000,True,0.0595,False
+exchangeable-blocks,shuffle,offset-grid,0.01,20000,True,0.00045,False
+exchangeable-blocks,shuffle,offset-grid,0.05,20000,True,0.00345,False
+exchangeable-blocks,shuffle,offset-grid,0.1,20000,True,0.00885,False
+exchangeable-blocks,shuffle,discard-forced,0.01,20000,True,0.00045,False
+exchangeable-blocks,shuffle,discard-forced,0.05,20000,True,0.00345,False
+exchangeable-blocks,shuffle,discard-forced,0.1,20000,True,0.00885,False
+exchangeable-blocks,shuffle,Rank-F unadjusted,0.01,20000,True,0.00045,False
+exchangeable-blocks,shuffle,Rank-F unadjusted,0.05,20000,True,0.00345,False
+exchangeable-blocks,shuffle,Rank-F unadjusted,0.1,20000,True,0.00885,False
+exchangeable-blocks,shuffle,Rank-F cached,0.01,20000,True,0.00045,False
+exchangeable-blocks,shuffle,Rank-F cached,0.05,20000,True,0.00345,False
+exchangeable-blocks,shuffle,Rank-F cached,0.1,20000,True,0.00885,False
+exchangeable-blocks,shuffle,CELEUS cached,0.01,20000,True,0.0009,False
+exchangeable-blocks,shuffle,CELEUS cached,0.05,20000,True,0.0077,False
+exchangeable-blocks,shuffle,CELEUS cached,0.1,20000,True,0.01695,False
+exchangeable-blocks,probe5,offset-grid,0.01,20000,True,0.00045,False
+exchangeable-blocks,probe5,offset-grid,0.05,20000,True,0.0029,False
+exchangeable-blocks,probe5,offset-grid,0.1,20000,True,0.00815,False
+exchangeable-blocks,probe5,discard-forced,0.01,20000,True,0.00015,False
+exchangeable-blocks,probe5,discard-forced,0.05,20000,True,0.00145,False
+exchangeable-blocks,probe5,discard-forced,0.1,20000,True,0.00425,False
+exchangeable-blocks,probe5,Rank-F unadjusted,0.01,20000,False,0.6482,True
+exchangeable-blocks,probe5,Rank-F unadjusted,0.05,20000,False,0.6754,True
+exchangeable-blocks,probe5,Rank-F unadjusted,0.1,20000,False,0.68905,True
+exchangeable-blocks,probe5,Rank-F cached,0.01,20000,True,0.00045,False
+exchangeable-blocks,probe5,Rank-F cached,0.05,20000,True,0.00345,False
+exchangeable-blocks,probe5,Rank-F cached,0.1,20000,True,0.00885,False
+exchangeable-blocks,probe5,CELEUS cached,0.01,20000,True,0.0009,False
+exchangeable-blocks,probe5,CELEUS cached,0.05,20000,True,0.0077,False
+exchangeable-blocks,probe5,CELEUS cached,0.1,20000,True,0.01695,False
+exchangeable-blocks,fifo80,offset-grid,0.01,20000,True,0,False
+exchangeable-blocks,fifo80,offset-grid,0.05,20000,True,0,False
+exchangeable-blocks,fifo80,offset-grid,0.1,20000,True,0,False
+exchangeable-blocks,fifo80,discard-forced,0.01,20000,True,0,False
+exchangeable-blocks,fifo80,discard-forced,0.05,20000,True,0,False
+exchangeable-blocks,fifo80,discard-forced,0.1,20000,True,0,False
+exchangeable-blocks,fifo80,Rank-F unadjusted,0.01,20000,False,0.00255,False
+exchangeable-blocks,fifo80,Rank-F unadjusted,0.05,20000,False,0.0086,False
+exchangeable-blocks,fifo80,Rank-F unadjusted,0.1,20000,False,0.01765,False
+exchangeable-blocks,fifo80,Rank-F cached,0.01,20000,True,0.00045,False
+exchangeable-blocks,fifo80,Rank-F cached,0.05,20000,True,0.00345,False
+exchangeable-blocks,fifo80,Rank-F cached,0.1,20000,True,0.00885,False
+exchangeable-blocks,fifo80,CELEUS cached,0.01,20000,True,0.0009,False
+exchangeable-blocks,fifo80,CELEUS cached,0.05,20000,True,0.0077,False
+exchangeable-blocks,fifo80,CELEUS cached,0.1,20000,True,0.01695,False
+bounded-cauchy-tie,shuffle,offset-grid,0.01,20000,True,0.00285,False
+bounded-cauchy-tie,shuffle,offset-grid,0.05,20000,True,0.0201,False
+bounded-cauchy-tie,shuffle,offset-grid,0.1,20000,True,0.04435,False
+bounded-cauchy-tie,shuffle,discard-forced,0.01,20000,True,0.00285,False
+bounded-cauchy-tie,shuffle,discard-forced,0.05,20000,True,0.0201,False
+bounded-cauchy-tie,shuffle,discard-forced,0.1,20000,True,0.04435,False
+bounded-cauchy-tie,shuffle,Rank-F unadjusted,0.01,20000,True,0.00285,False
+bounded-cauchy-tie,shuffle,Rank-F unadjusted,0.05,20000,True,0.0201,False
+bounded-cauchy-tie,shuffle,Rank-F unadjusted,0.1,20000,True,0.04435,False
+bounded-cauchy-tie,shuffle,Rank-F cached,0.01,20000,True,0.00285,False
+bounded-cauchy-tie,shuffle,Rank-F cached,0.05,20000,True,0.0201,False
+bounded-cauchy-tie,shuffle,Rank-F cached,0.1,20000,True,0.04435,False
+bounded-cauchy-tie,shuffle,CELEUS cached,0.01,20000,True,0.002,False
+bounded-cauchy-tie,shuffle,CELEUS cached,0.05,20000,True,0.0157,False
+bounded-cauchy-tie,shuffle,CELEUS cached,0.1,20000,True,0.03775,False
+bounded-cauchy-tie,probe5,offset-grid,0.01,20000,True,0.0011,False
+bounded-cauchy-tie,probe5,offset-grid,0.05,20000,True,0.00925,False
+bounded-cauchy-tie,probe5,offset-grid,0.1,20000,True,0.01965,False
+bounded-cauchy-tie,probe5,discard-forced,0.01,20000,True,0,False
+bounded-cauchy-tie,probe5,discard-forced,0.05,20000,True,0,False
+bounded-cauchy-tie,probe5,discard-forced,0.1,20000,True,0,False
+bounded-cauchy-tie,probe5,Rank-F unadjusted,0.01,20000,False,0.01395,True
+bounded-cauchy-tie,probe5,Rank-F unadjusted,0.05,20000,False,0.0513,False
+bounded-cauchy-tie,probe5,Rank-F unadjusted,0.1,20000,False,0.08905,False
+bounded-cauchy-tie,probe5,Rank-F cached,0.01,20000,True,0.00285,False
+bounded-cauchy-tie,probe5,Rank-F cached,0.05,20000,True,0.0201,False
+bounded-cauchy-tie,probe5,Rank-F cached,0.1,20000,True,0.04435,False
+bounded-cauchy-tie,probe5,CELEUS cached,0.01,20000,True,0.002,False
+bounded-cauchy-tie,probe5,CELEUS cached,0.05,20000,True,0.0157,False
+bounded-cauchy-tie,probe5,CELEUS cached,0.1,20000,True,0.03775,False
+bounded-cauchy-tie,fifo80,offset-grid,0.01,20000,True,0,False
+bounded-cauchy-tie,fifo80,offset-grid,0.05,20000,True,0,False
+bounded-cauchy-tie,fifo80,offset-grid,0.1,20000,True,0,False
+bounded-cauchy-tie,fifo80,discard-forced,0.01,20000,True,0,False
+bounded-cauchy-tie,fifo80,discard-forced,0.05,20000,True,0,False
+bounded-cauchy-tie,fifo80,discard-forced,0.1,20000,True,0,False
+bounded-cauchy-tie,fifo80,Rank-F unadjusted,0.01,20000,False,0.00345,False
+bounded-cauchy-tie,fifo80,Rank-F unadjusted,0.05,20000,False,0.02085,False
+bounded-cauchy-tie,fifo80,Rank-F unadjusted,0.1,20000,False,0.0436,False
+bounded-cauchy-tie,fifo80,Rank-F cached,0.01,20000,True,0.00285,False
+bounded-cauchy-tie,fifo80,Rank-F cached,0.05,20000,True,0.0201,False
+bounded-cauchy-tie,fifo80,Rank-F cached,0.1,20000,True,0.04435,False
+bounded-cauchy-tie,fifo80,CELEUS cached,0.01,20000,True,0.002,False
+bounded-cauchy-tie,fifo80,CELEUS cached,0.05,20000,True,0.0157,False
+bounded-cauchy-tie,fifo80,CELEUS cached,0.1,20000,True,0.03775,False
+ar0,shuffle,offset-grid,0.01,20000,True,0.0015,False
+ar0,shuffle,offset-grid,0.05,20000,True,0.0101,False
+ar0,shuffle,offset-grid,0.1,20000,True,0.0225,False
+ar0,shuffle,discard-forced,0.01,20000,True,0.0015,False
+ar0,shuffle,discard-forced,0.05,20000,True,0.0101,False
+ar0,shuffle,discard-forced,0.1,20000,True,0.0225,False
+ar0,shuffle,Rank-F unadjusted,0.01,20000,True,0.0015,False
+ar0,shuffle,Rank-F unadjusted,0.05,20000,True,0.0101,False
+ar0,shuffle,Rank-F unadjusted,0.1,20000,True,0.0225,False
+ar0,shuffle,Rank-F cached,0.01,20000,True,0.0015,False
+ar0,shuffle,Rank-F cached,0.05,20000,True,0.0101,False
+ar0,shuffle,Rank-F cached,0.1,20000,True,0.0225,False
+ar0,shuffle,CELEUS cached,0.01,20000,True,0.0028,False
+ar0,shuffle,CELEUS cached,0.05,20000,True,0.0137,False
+ar0,shuffle,CELEUS cached,0.1,20000,True,0.03125,False
+ar0,probe5,offset-grid,0.01,20000,True,0.00155,False
+ar0,probe5,offset-grid,0.05,20000,True,0.0081,False
+ar0,probe5,offset-grid,0.1,20000,True,0.01975,False
+ar0,probe5,discard-forced,0.01,20000,True,0.00045,False
+ar0,probe5,discard-forced,0.05,20000,True,0.0034,False
+ar0,probe5,discard-forced,0.1,20000,True,0.00815,False
+ar0,probe5,Rank-F unadjusted,0.01,20000,False,0.002,False
+ar0,probe5,Rank-F unadjusted,0.05,20000,False,0.0115,False
+ar0,probe5,Rank-F unadjusted,0.1,20000,False,0.0245,False
+ar0,probe5,Rank-F cached,0.01,20000,True,0.0015,False
+ar0,probe5,Rank-F cached,0.05,20000,True,0.0101,False
+ar0,probe5,Rank-F cached,0.1,20000,True,0.0225,False
+ar0,probe5,CELEUS cached,0.01,20000,True,0.0028,False
+ar0,probe5,CELEUS cached,0.05,20000,True,0.0137,False
+ar0,probe5,CELEUS cached,0.1,20000,True,0.03125,False
+ar0,fifo80,offset-grid,0.01,20000,True,0,False
+ar0,fifo80,offset-grid,0.05,20000,True,5e-05,False
+ar0,fifo80,offset-grid,0.1,20000,True,0.0002,False
+ar0,fifo80,discard-forced,0.01,20000,True,0,False
+ar0,fifo80,discard-forced,0.05,20000,True,5e-05,False
+ar0,fifo80,discard-forced,0.1,20000,True,0.0002,False
+ar0,fifo80,Rank-F unadjusted,0.01,20000,False,0.00195,False
+ar0,fifo80,Rank-F unadjusted,0.05,20000,False,0.0117,False
+ar0,fifo80,Rank-F unadjusted,0.1,20000,False,0.02315,False
+ar0,fifo80,Rank-F cached,0.01,20000,True,0.0015,False
+ar0,fifo80,Rank-F cached,0.05,20000,True,0.0101,False
+ar0,fifo80,Rank-F cached,0.1,20000,True,0.0225,False
+ar0,fifo80,CELEUS cached,0.01,20000,True,0.0028,False
+ar0,fifo80,CELEUS cached,0.05,20000,True,0.0137,False
+ar0,fifo80,CELEUS cached,0.1,20000,True,0.03125,False
+ar30,shuffle,offset-grid,0.01,20000,True,0.00175,False
+ar30,shuffle,offset-grid,0.05,20000,True,0.01055,False
+ar30,shuffle,offset-grid,0.1,20000,True,0.0226,False
+ar30,shuffle,discard-forced,0.01,20000,True,0.00175,False
+ar30,shuffle,discard-forced,0.05,20000,True,0.01055,False
+ar30,shuffle,discard-forced,0.1,20000,True,0.0226,False
+ar30,shuffle,Rank-F unadjusted,0.01,20000,True,0.00175,False
+ar30,shuffle,Rank-F unadjusted,0.05,20000,True,0.01055,False
+ar30,shuffle,Rank-F unadjusted,0.1,20000,True,0.0226,False
+ar30,shuffle,Rank-F cached,0.01,20000,True,0.00175,False
+ar30,shuffle,Rank-F cached,0.05,20000,True,0.01055,False
+ar30,shuffle,Rank-F cached,0.1,20000,True,0.0226,False
+ar30,shuffle,CELEUS cached,0.01,20000,True,0.003,False
+ar30,shuffle,CELEUS cached,0.05,20000,True,0.0144,False
+ar30,shuffle,CELEUS cached,0.1,20000,True,0.03075,False
+ar30,probe5,offset-grid,0.01,20000,True,0.0016,False
+ar30,probe5,offset-grid,0.05,20000,True,0.00825,False
+ar30,probe5,offset-grid,0.1,20000,True,0.01815,False
+ar30,probe5,discard-forced,0.01,20000,True,0.00065,False
+ar30,probe5,discard-forced,0.05,20000,True,0.0036,False
+ar30,probe5,discard-forced,0.1,20000,True,0.0081,False
+ar30,probe5,Rank-F unadjusted,0.01,20000,False,0.01185,False
+ar30,probe5,Rank-F unadjusted,0.05,20000,False,0.03995,False
+ar30,probe5,Rank-F unadjusted,0.1,20000,False,0.0717,False
+ar30,probe5,Rank-F cached,0.01,20000,True,0.00175,False
+ar30,probe5,Rank-F cached,0.05,20000,True,0.01055,False
+ar30,probe5,Rank-F cached,0.1,20000,True,0.0226,False
+ar30,probe5,CELEUS cached,0.01,20000,True,0.003,False
+ar30,probe5,CELEUS cached,0.05,20000,True,0.0144,False
+ar30,probe5,CELEUS cached,0.1,20000,True,0.03075,False
+ar30,fifo80,offset-grid,0.01,20000,True,0,False
+ar30,fifo80,offset-grid,0.05,20000,True,0,False
+ar30,fifo80,offset-grid,0.1,20000,True,0.0001,False
+ar30,fifo80,discard-forced,0.01,20000,True,0,False
+ar30,fifo80,discard-forced,0.05,20000,True,0,False
+ar30,fifo80,discard-forced,0.1,20000,True,0.0001,False
+ar30,fifo80,Rank-F unadjusted,0.01,20000,False,0.0015,False
+ar30,fifo80,Rank-F unadjusted,0.05,20000,False,0.00885,False
+ar30,fifo80,Rank-F unadjusted,0.1,20000,False,0.0206,False
+ar30,fifo80,Rank-F cached,0.01,20000,True,0.00175,False
+ar30,fifo80,Rank-F cached,0.05,20000,True,0.01055,False
+ar30,fifo80,Rank-F cached,0.1,20000,True,0.0226,False
+ar30,fifo80,CELEUS cached,0.01,20000,True,0.003,False
+ar30,fifo80,CELEUS cached,0.05,20000,True,0.0144,False
+ar30,fifo80,CELEUS cached,0.1,20000,True,0.03075,False
+ar60,shuffle,offset-grid,0.01,20000,True,0.0009,False
+ar60,shuffle,offset-grid,0.05,20000,True,0.0083,False
+ar60,shuffle,offset-grid,0.1,20000,True,0.01875,False
+ar60,shuffle,discard-forced,0.01,20000,True,0.0009,False
+ar60,shuffle,discard-forced,0.05,20000,True,0.0083,False
+ar60,shuffle,discard-forced,0.1,20000,True,0.01875,False
+ar60,shuffle,Rank-F unadjusted,0.01,20000,True,0.0009,False
+ar60,shuffle,Rank-F unadjusted,0.05,20000,True,0.0083,False
+ar60,shuffle,Rank-F unadjusted,0.1,20000,True,0.01875,False
+ar60,shuffle,Rank-F cached,0.01,20000,True,0.0009,False
+ar60,shuffle,Rank-F cached,0.05,20000,True,0.0083,False
+ar60,shuffle,Rank-F cached,0.1,20000,True,0.01875,False
+ar60,shuffle,CELEUS cached,0.01,20000,True,0.00185,False
+ar60,shuffle,CELEUS cached,0.05,20000,True,0.0123,False
+ar60,shuffle,CELEUS cached,0.1,20000,True,0.02625,False
+ar60,probe5,offset-grid,0.01,20000,True,0.00065,False
+ar60,probe5,offset-grid,0.05,20000,True,0.00645,False
+ar60,probe5,offset-grid,0.1,20000,True,0.01625,False
+ar60,probe5,discard-forced,0.01,20000,True,0.0002,False
+ar60,probe5,discard-forced,0.05,20000,True,0.00235,False
+ar60,probe5,discard-forced,0.1,20000,True,0.0072,False
+ar60,probe5,Rank-F unadjusted,0.01,20000,False,0.0782,True
+ar60,probe5,Rank-F unadjusted,0.05,20000,False,0.16005,True
+ar60,probe5,Rank-F unadjusted,0.1,20000,False,0.215,True
+ar60,probe5,Rank-F cached,0.01,20000,True,0.0009,False
+ar60,probe5,Rank-F cached,0.05,20000,True,0.0083,False
+ar60,probe5,Rank-F cached,0.1,20000,True,0.01875,False
+ar60,probe5,CELEUS cached,0.01,20000,True,0.00185,False
+ar60,probe5,CELEUS cached,0.05,20000,True,0.0123,False
+ar60,probe5,CELEUS cached,0.1,20000,True,0.02625,False
+ar60,fifo80,offset-grid,0.01,20000,True,0,False
+ar60,fifo80,offset-grid,0.05,20000,True,0,False
+ar60,fifo80,offset-grid,0.1,20000,True,0,False
+ar60,fifo80,discard-forced,0.01,20000,True,0,False
+ar60,fifo80,discard-forced,0.05,20000,True,0,False
+ar60,fifo80,discard-forced,0.1,20000,True,0,False
+ar60,fifo80,Rank-F unadjusted,0.01,20000,False,0.00135,False
+ar60,fifo80,Rank-F unadjusted,0.05,20000,False,0.01015,False
+ar60,fifo80,Rank-F unadjusted,0.1,20000,False,0.0205,False
+ar60,fifo80,Rank-F cached,0.01,20000,True,0.0009,False
+ar60,fifo80,Rank-F cached,0.05,20000,True,0.0083,False
+ar60,fifo80,Rank-F cached,0.1,20000,True,0.01875,False
+ar60,fifo80,CELEUS cached,0.01,20000,True,0.00185,False
+ar60,fifo80,CELEUS cached,0.05,20000,True,0.0123,False
+ar60,fifo80,CELEUS cached,0.1,20000,True,0.02625,False
+ar85,shuffle,offset-grid,0.01,20000,True,0.00105,False
+ar85,shuffle,offset-grid,0.05,20000,True,0.00615,False
+ar85,shuffle,offset-grid,0.1,20000,True,0.0151,False
+ar85,shuffle,discard-forced,0.01,20000,True,0.00105,False
+ar85,shuffle,discard-forced,0.05,20000,True,0.00615,False
+ar85,shuffle,discard-forced,0.1,20000,True,0.0151,False
+ar85,shuffle,Rank-F unadjusted,0.01,20000,True,0.00105,False
+ar85,shuffle,Rank-F unadjusted,0.05,20000,True,0.00615,False
+ar85,shuffle,Rank-F unadjusted,0.1,20000,True,0.0151,False
+ar85,shuffle,Rank-F cached,0.01,20000,True,0.00105,False
+ar85,shuffle,Rank-F cached,0.05,20000,True,0.00615,False
+ar85,shuffle,Rank-F cached,0.1,20000,True,0.0151,False
+ar85,shuffle,CELEUS cached,0.01,20000,True,0.00185,False
+ar85,shuffle,CELEUS cached,0.05,20000,True,0.0104,False
+ar85,shuffle,CELEUS cached,0.1,20000,True,0.0239,False
+ar85,probe5,offset-grid,0.01,20000,True,0.00075,False
+ar85,probe5,offset-grid,0.05,20000,True,0.00535,False
+ar85,probe5,offset-grid,0.1,20000,True,0.0137,False
+ar85,probe5,discard-forced,0.01,20000,True,0.0004,False
+ar85,probe5,discard-forced,0.05,20000,True,0.0023,False
+ar85,probe5,discard-forced,0.1,20000,True,0.00625,False
+ar85,probe5,Rank-F unadjusted,0.01,20000,False,0.3465,True
+ar85,probe5,Rank-F unadjusted,0.05,20000,False,0.45025,True
+ar85,probe5,Rank-F unadjusted,0.1,20000,False,0.50735,True
+ar85,probe5,Rank-F cached,0.01,20000,True,0.00105,False
+ar85,probe5,Rank-F cached,0.05,20000,True,0.00615,False
+ar85,probe5,Rank-F cached,0.1,20000,True,0.0151,False
+ar85,probe5,CELEUS cached,0.01,20000,True,0.00185,False
+ar85,probe5,CELEUS cached,0.05,20000,True,0.0104,False
+ar85,probe5,CELEUS cached,0.1,20000,True,0.0239,False
+ar85,fifo80,offset-grid,0.01,20000,True,0,False
+ar85,fifo80,offset-grid,0.05,20000,True,0,False
+ar85,fifo80,offset-grid,0.1,20000,True,0,False
+ar85,fifo80,discard-forced,0.01,20000,True,0,False
+ar85,fifo80,discard-forced,0.05,20000,True,0,False
+ar85,fifo80,discard-forced,0.1,20000,True,0,False
+ar85,fifo80,Rank-F unadjusted,0.01,20000,False,0.0015,False
+ar85,fifo80,Rank-F unadjusted,0.05,20000,False,0.00805,False
+ar85,fifo80,Rank-F unadjusted,0.1,20000,False,0.01675,False
+ar85,fifo80,Rank-F cached,0.01,20000,True,0.00105,False
+ar85,fifo80,Rank-F cached,0.05,20000,True,0.00615,False
+ar85,fifo80,Rank-F cached,0.1,20000,True,0.0151,False
+ar85,fifo80,CELEUS cached,0.01,20000,True,0.00185,False
+ar85,fifo80,CELEUS cached,0.05,20000,True,0.0104,False
+ar85,fifo80,CELEUS cached,0.1,20000,True,0.0239,False
+ar95,shuffle,offset-grid,0.01,20000,True,0.00065,False
+ar95,shuffle,offset-grid,0.05,20000,True,0.0039,False
+ar95,shuffle,offset-grid,0.1,20000,True,0.0093,False
+ar95,shuffle,discard-forced,0.01,20000,True,0.00065,False
+ar95,shuffle,discard-forced,0.05,20000,True,0.0039,False
+ar95,shuffle,discard-forced,0.1,20000,True,0.0093,False
+ar95,shuffle,Rank-F unadjusted,0.01,20000,True,0.00065,False
+ar95,shuffle,Rank-F unadjusted,0.05,20000,True,0.0039,False
+ar95,shuffle,Rank-F unadjusted,0.1,20000,True,0.0093,False
+ar95,shuffle,Rank-F cached,0.01,20000,True,0.00065,False
+ar95,shuffle,Rank-F cached,0.05,20000,True,0.0039,False
+ar95,shuffle,Rank-F cached,0.1,20000,True,0.0093,False
+ar95,shuffle,CELEUS cached,0.01,20000,True,0.0017,False
+ar95,shuffle,CELEUS cached,0.05,20000,True,0.0079,False
+ar95,shuffle,CELEUS cached,0.1,20000,True,0.01725,False
+ar95,probe5,offset-grid,0.01,20000,True,0.00045,False
+ar95,probe5,offset-grid,0.05,20000,True,0.0036,False
+ar95,probe5,offset-grid,0.1,20000,True,0.0088,False
+ar95,probe5,discard-forced,0.01,20000,True,0.0002,False
+ar95,probe5,discard-forced,0.05,20000,True,0.0015,False
+ar95,probe5,discard-forced,0.1,20000,True,0.00475,False
+ar95,probe5,Rank-F unadjusted,0.01,20000,False,0.5796,True
+ar95,probe5,Rank-F unadjusted,0.05,20000,False,0.637,True
+ar95,probe5,Rank-F unadjusted,0.1,20000,False,0.6672,True
+ar95,probe5,Rank-F cached,0.01,20000,True,0.00065,False
+ar95,probe5,Rank-F cached,0.05,20000,True,0.0039,False
+ar95,probe5,Rank-F cached,0.1,20000,True,0.0093,False
+ar95,probe5,CELEUS cached,0.01,20000,True,0.0017,False
+ar95,probe5,CELEUS cached,0.05,20000,True,0.0079,False
+ar95,probe5,CELEUS cached,0.1,20000,True,0.01725,False
+ar95,fifo80,offset-grid,0.01,20000,True,0,False
+ar95,fifo80,offset-grid,0.05,20000,True,0,False
+ar95,fifo80,offset-grid,0.1,20000,True,0,False
+ar95,fifo80,discard-forced,0.01,20000,True,0,False
+ar95,fifo80,discard-forced,0.05,20000,True,0,False
+ar95,fifo80,discard-forced,0.1,20000,True,0,False
+ar95,fifo80,Rank-F unadjusted,0.01,20000,False,0.00185,False
+ar95,fifo80,Rank-F unadjusted,0.05,20000,False,0.008,False
+ar95,fifo80,Rank-F unadjusted,0.1,20000,False,0.01535,False
+ar95,fifo80,Rank-F cached,0.01,20000,True,0.00065,False
+ar95,fifo80,Rank-F cached,0.05,20000,True,0.0039,False
+ar95,fifo80,Rank-F cached,0.1,20000,True,0.0093,False
+ar95,fifo80,CELEUS cached,0.01,20000,True,0.0017,False
+ar95,fifo80,CELEUS cached,0.05,20000,True,0.0079,False
+ar95,fifo80,CELEUS cached,0.1,20000,True,0.01725,False
+sine-tie,shuffle,offset-grid,0.01,20000,True,0.00665,False
+sine-tie,shuffle,offset-grid,0.05,20000,True,0.0356,False
+sine-tie,shuffle,offset-grid,0.1,20000,True,0.0728,False
+sine-tie,shuffle,discard-forced,0.01,20000,True,0.00665,False
+sine-tie,shuffle,discard-forced,0.05,20000,True,0.0356,False
+sine-tie,shuffle,discard-forced,0.1,20000,True,0.0728,False
+sine-tie,shuffle,Rank-F unadjusted,0.01,20000,True,0.00665,False
+sine-tie,shuffle,Rank-F unadjusted,0.05,20000,True,0.0356,False
+sine-tie,shuffle,Rank-F unadjusted,0.1,20000,True,0.0728,False
+sine-tie,shuffle,Rank-F cached,0.01,20000,True,0.00665,False
+sine-tie,shuffle,Rank-F cached,0.05,20000,True,0.0356,False
+sine-tie,shuffle,Rank-F cached,0.1,20000,True,0.0728,False
+sine-tie,shuffle,CELEUS cached,0.01,20000,True,0.0072,False
+sine-tie,shuffle,CELEUS cached,0.05,20000,True,0.03405,False
+sine-tie,shuffle,CELEUS cached,0.1,20000,True,0.0711,False
+sine-tie,probe5,offset-grid,0.01,20000,True,0.00455,False
+sine-tie,probe5,offset-grid,0.05,20000,True,0.02325,False
+sine-tie,probe5,offset-grid,0.1,20000,True,0.051,False
+sine-tie,probe5,discard-forced,0.01,20000,True,0.0004,False
+sine-tie,probe5,discard-forced,0.05,20000,True,0.00375,False
+sine-tie,probe5,discard-forced,0.1,20000,True,0.0118,False
+sine-tie,probe5,Rank-F unadjusted,0.01,20000,False,1,True
+sine-tie,probe5,Rank-F unadjusted,0.05,20000,False,1,True
+sine-tie,probe5,Rank-F unadjusted,0.1,20000,False,1,True
+sine-tie,probe5,Rank-F cached,0.01,20000,True,0.00665,False
+sine-tie,probe5,Rank-F cached,0.05,20000,True,0.0356,False
+sine-tie,probe5,Rank-F cached,0.1,20000,True,0.0728,False
+sine-tie,probe5,CELEUS cached,0.01,20000,True,0.0072,False
+sine-tie,probe5,CELEUS cached,0.05,20000,True,0.03405,False
+sine-tie,probe5,CELEUS cached,0.1,20000,True,0.0711,False
+sine-tie,fifo80,offset-grid,0.01,20000,True,0,False
+sine-tie,fifo80,offset-grid,0.05,20000,True,0.0004,False
+sine-tie,fifo80,offset-grid,0.1,20000,True,0.00065,False
+sine-tie,fifo80,discard-forced,0.01,20000,True,0,False
+sine-tie,fifo80,discard-forced,0.05,20000,True,0.0004,False
+sine-tie,fifo80,discard-forced,0.1,20000,True,0.00065,False
+sine-tie,fifo80,Rank-F unadjusted,0.01,20000,False,0.8052,True
+sine-tie,fifo80,Rank-F unadjusted,0.05,20000,False,0.92655,True
+sine-tie,fifo80,Rank-F unadjusted,0.1,20000,False,0.9601,True
+sine-tie,fifo80,Rank-F cached,0.01,20000,True,0.00665,False
+sine-tie,fifo80,Rank-F cached,0.05,20000,True,0.0356,False
+sine-tie,fifo80,Rank-F cached,0.1,20000,True,0.0728,False
+sine-tie,fifo80,CELEUS cached,0.01,20000,True,0.0072,False
+sine-tie,fifo80,CELEUS cached,0.05,20000,True,0.03405,False
+sine-tie,fifo80,CELEUS cached,0.1,20000,True,0.0711,False
+markov-switch,shuffle,offset-grid,0.01,20000,True,0.00015,False
+markov-switch,shuffle,offset-grid,0.05,20000,True,0.00175,False
+markov-switch,shuffle,offset-grid,0.1,20000,True,0.00445,False
+markov-switch,shuffle,discard-forced,0.01,20000,True,0.00015,False
+markov-switch,shuffle,discard-forced,0.05,20000,True,0.00175,False
+markov-switch,shuffle,discard-forced,0.1,20000,True,0.00445,False
+markov-switch,shuffle,Rank-F unadjusted,0.01,20000,True,0.00015,False
+markov-switch,shuffle,Rank-F unadjusted,0.05,20000,True,0.00175,False
+markov-switch,shuffle,Rank-F unadjusted,0.1,20000,True,0.00445,False
+markov-switch,shuffle,Rank-F cached,0.01,20000,True,0.00015,False
+markov-switch,shuffle,Rank-F cached,0.05,20000,True,0.00175,False
+markov-switch,shuffle,Rank-F cached,0.1,20000,True,0.00445,False
+markov-switch,shuffle,CELEUS cached,0.01,20000,True,0.0006,False
+markov-switch,shuffle,CELEUS cached,0.05,20000,True,0.0042,False
+markov-switch,shuffle,CELEUS cached,0.1,20000,True,0.00915,False
+markov-switch,probe5,offset-grid,0.01,20000,True,0.0002,False
+markov-switch,probe5,offset-grid,0.05,20000,True,0.00155,False
+markov-switch,probe5,offset-grid,0.1,20000,True,0.00405,False
+markov-switch,probe5,discard-forced,0.01,20000,True,5e-05,False
+markov-switch,probe5,discard-forced,0.05,20000,True,0.00095,False
+markov-switch,probe5,discard-forced,0.1,20000,True,0.0021,False
+markov-switch,probe5,Rank-F unadjusted,0.01,20000,False,0.6815,True
+markov-switch,probe5,Rank-F unadjusted,0.05,20000,False,0.69835,True
+markov-switch,probe5,Rank-F unadjusted,0.1,20000,False,0.7058,True
+markov-switch,probe5,Rank-F cached,0.01,20000,True,0.00015,False
+markov-switch,probe5,Rank-F cached,0.05,20000,True,0.00175,False
+markov-switch,probe5,Rank-F cached,0.1,20000,True,0.00445,False
+markov-switch,probe5,CELEUS cached,0.01,20000,True,0.0006,False
+markov-switch,probe5,CELEUS cached,0.05,20000,True,0.0042,False
+markov-switch,probe5,CELEUS cached,0.1,20000,True,0.00915,False
+markov-switch,fifo80,offset-grid,0.01,20000,True,0,False
+markov-switch,fifo80,offset-grid,0.05,20000,True,0,False
+markov-switch,fifo80,offset-grid,0.1,20000,True,5e-05,False
+markov-switch,fifo80,discard-forced,0.01,20000,True,0,False
+markov-switch,fifo80,discard-forced,0.05,20000,True,0,False
+markov-switch,fifo80,discard-forced,0.1,20000,True,5e-05,False
+markov-switch,fifo80,Rank-F unadjusted,0.01,20000,False,0.0103,False
+markov-switch,fifo80,Rank-F unadjusted,0.05,20000,False,0.0206,False
+markov-switch,fifo80,Rank-F unadjusted,0.1,20000,False,0.0291,False
+markov-switch,fifo80,Rank-F cached,0.01,20000,True,0.00015,False
+markov-switch,fifo80,Rank-F cached,0.05,20000,True,0.00175,False
+markov-switch,fifo80,Rank-F cached,0.1,20000,True,0.00445,False
+markov-switch,fifo80,CELEUS cached,0.01,20000,True,0.0006,False
+markov-switch,fifo80,CELEUS cached,0.05,20000,True,0.0042,False
+markov-switch,fifo80,CELEUS cached,0.1,20000,True,0.00915,False
+sparse-tie,shuffle,offset-grid,0.01,20000,True,0,False
+sparse-tie,shuffle,offset-grid,0.05,20000,True,0,False
+sparse-tie,shuffle,offset-grid,0.1,20000,True,0.0003,False
+sparse-tie,shuffle,discard-forced,0.01,20000,True,0,False
+sparse-tie,shuffle,discard-forced,0.05,20000,True,0,False
+sparse-tie,shuffle,discard-forced,0.1,20000,True,0.0003,False
+sparse-tie,shuffle,Rank-F unadjusted,0.01,20000,True,0,False
+sparse-tie,shuffle,Rank-F unadjusted,0.05,20000,True,0,False
+sparse-tie,shuffle,Rank-F unadjusted,0.1,20000,True,0.0003,False
+sparse-tie,shuffle,Rank-F cached,0.01,20000,True,0,False
+sparse-tie,shuffle,Rank-F cached,0.05,20000,True,0,False
+sparse-tie,shuffle,Rank-F cached,0.1,20000,True,0.0003,False
+sparse-tie,shuffle,CELEUS cached,0.01,20000,True,0,False
+sparse-tie,shuffle,CELEUS cached,0.05,20000,True,0,False
+sparse-tie,shuffle,CELEUS cached,0.1,20000,True,0,False
+sparse-tie,probe5,offset-grid,0.01,20000,True,0,False
+sparse-tie,probe5,offset-grid,0.05,20000,True,0,False
+sparse-tie,probe5,offset-grid,0.1,20000,True,0,False
+sparse-tie,probe5,discard-forced,0.01,20000,True,0,False
+sparse-tie,probe5,discard-forced,0.05,20000,True,0,False
+sparse-tie,probe5,discard-forced,0.1,20000,True,0,False
+sparse-tie,probe5,Rank-F unadjusted,0.01,20000,False,0,False
+sparse-tie,probe5,Rank-F unadjusted,0.05,20000,False,0,False
+sparse-tie,probe5,Rank-F unadjusted,0.1,20000,False,0.217,True
+sparse-tie,probe5,Rank-F cached,0.01,20000,True,0,False
+sparse-tie,probe5,Rank-F cached,0.05,20000,True,0,False
+sparse-tie,probe5,Rank-F cached,0.1,20000,True,0.0003,False
+sparse-tie,probe5,CELEUS cached,0.01,20000,True,0,False
+sparse-tie,probe5,CELEUS cached,0.05,20000,True,0,False
+sparse-tie,probe5,CELEUS cached,0.1,20000,True,0,False
+sparse-tie,fifo80,offset-grid,0.01,20000,True,0,False
+sparse-tie,fifo80,offset-grid,0.05,20000,True,0,False
+sparse-tie,fifo80,offset-grid,0.1,20000,True,0,False
+sparse-tie,fifo80,discard-forced,0.01,20000,True,0,False
+sparse-tie,fifo80,discard-forced,0.05,20000,True,0,False
+sparse-tie,fifo80,discard-forced,0.1,20000,True,0,False
+sparse-tie,fifo80,Rank-F unadjusted,0.01,20000,False,0,False
+sparse-tie,fifo80,Rank-F unadjusted,0.05,20000,False,0,False
+sparse-tie,fifo80,Rank-F unadjusted,0.1,20000,False,5e-05,False
+sparse-tie,fifo80,Rank-F cached,0.01,20000,True,0,False
+sparse-tie,fifo80,Rank-F cached,0.05,20000,True,0,False
+sparse-tie,fifo80,Rank-F cached,0.1,20000,True,0.0003,False
+sparse-tie,fifo80,CELEUS cached,0.01,20000,True,0,False
+sparse-tie,fifo80,CELEUS cached,0.05,20000,True,0,False
+sparse-tie,fifo80,CELEUS cached,0.1,20000,True,0,False
+balanced-tie,shuffle,offset-grid,0.01,20000,True,0.0078,False
+balanced-tie,shuffle,offset-grid,0.05,20000,True,0.0384,False
+balanced-tie,shuffle,offset-grid,0.1,20000,True,0.0792,False
+balanced-tie,shuffle,discard-forced,0.01,20000,True,0.0078,False
+balanced-tie,shuffle,discard-forced,0.05,20000,True,0.0384,False
+balanced-tie,shuffle,discard-forced,0.1,20000,True,0.0792,False
+balanced-tie,shuffle,Rank-F unadjusted,0.01,20000,True,0.0078,False
+balanced-tie,shuffle,Rank-F unadjusted,0.05,20000,True,0.0384,False
+balanced-tie,shuffle,Rank-F unadjusted,0.1,20000,True,0.0792,False
+balanced-tie,shuffle,Rank-F cached,0.01,20000,True,0.0078,False
+balanced-tie,shuffle,Rank-F cached,0.05,20000,True,0.0384,False
+balanced-tie,shuffle,Rank-F cached,0.1,20000,True,0.0792,False
+balanced-tie,shuffle,CELEUS cached,0.01,20000,True,0.0078,False
+balanced-tie,shuffle,CELEUS cached,0.05,20000,True,0.03615,False
+balanced-tie,shuffle,CELEUS cached,0.1,20000,True,0.07555,False
+balanced-tie,probe5,offset-grid,0.01,20000,True,0.00555,False
+balanced-tie,probe5,offset-grid,0.05,20000,True,0.02785,False
+balanced-tie,probe5,offset-grid,0.1,20000,True,0.05925,False
+balanced-tie,probe5,discard-forced,0.01,20000,True,0.0011,False
+balanced-tie,probe5,discard-forced,0.05,20000,True,0.0077,False
+balanced-tie,probe5,discard-forced,0.1,20000,True,0.01845,False
+balanced-tie,probe5,Rank-F unadjusted,0.01,20000,False,0,False
+balanced-tie,probe5,Rank-F unadjusted,0.05,20000,False,0,False
+balanced-tie,probe5,Rank-F unadjusted,0.1,20000,False,0,False
+balanced-tie,probe5,Rank-F cached,0.01,20000,True,0.0078,False
+balanced-tie,probe5,Rank-F cached,0.05,20000,True,0.0384,False
+balanced-tie,probe5,Rank-F cached,0.1,20000,True,0.0792,False
+balanced-tie,probe5,CELEUS cached,0.01,20000,True,0.0078,False
+balanced-tie,probe5,CELEUS cached,0.05,20000,True,0.03615,False
+balanced-tie,probe5,CELEUS cached,0.1,20000,True,0.07555,False
+balanced-tie,fifo80,offset-grid,0.01,20000,True,0,False
+balanced-tie,fifo80,offset-grid,0.05,20000,True,0,False
+balanced-tie,fifo80,offset-grid,0.1,20000,True,0.0001,False
+balanced-tie,fifo80,discard-forced,0.01,20000,True,0,False
+balanced-tie,fifo80,discard-forced,0.05,20000,True,0,False
+balanced-tie,fifo80,discard-forced,0.1,20000,True,0.0001,False
+balanced-tie,fifo80,Rank-F unadjusted,0.01,20000,False,0.00675,False
+balanced-tie,fifo80,Rank-F unadjusted,0.05,20000,False,0.03695,False
+balanced-tie,fifo80,Rank-F unadjusted,0.1,20000,False,0.0777,False
+balanced-tie,fifo80,Rank-F cached,0.01,20000,True,0.0078,False
+balanced-tie,fifo80,Rank-F cached,0.05,20000,True,0.0384,False
+balanced-tie,fifo80,Rank-F cached,0.1,20000,True,0.0792,False
+balanced-tie,fifo80,CELEUS cached,0.01,20000,True,0.0078,False
+balanced-tie,fifo80,CELEUS cached,0.05,20000,True,0.03615,False
+balanced-tie,fifo80,CELEUS cached,0.1,20000,True,0.07555,False
+clock-reversal,shuffle,offset-grid,0.01,20000,True,0.0082,False
+clock-reversal,shuffle,offset-grid,0.05,20000,True,0.03825,False
+clock-reversal,shuffle,offset-grid,0.1,20000,True,0.0788,False
+clock-reversal,shuffle,discard-forced,0.01,20000,True,0.0082,False
+clock-reversal,shuffle,discard-forced,0.05,20000,True,0.03825,False
+clock-reversal,shuffle,discard-forced,0.1,20000,True,0.0788,False
+clock-reversal,shuffle,Rank-F unadjusted,0.01,20000,True,0.0082,False
+clock-reversal,shuffle,Rank-F unadjusted,0.05,20000,True,0.03825,False
+clock-reversal,shuffle,Rank-F unadjusted,0.1,20000,True,0.0788,False
+clock-reversal,shuffle,Rank-F cached,0.01,20000,True,0.0082,False
+clock-reversal,shuffle,Rank-F cached,0.05,20000,True,0.03825,False
+clock-reversal,shuffle,Rank-F cached,0.1,20000,True,0.0788,False
+clock-reversal,shuffle,CELEUS cached,0.01,20000,True,0.0071,False
+clock-reversal,shuffle,CELEUS cached,0.05,20000,True,0.03665,False
+clock-reversal,shuffle,CELEUS cached,0.1,20000,True,0.07435,False
+clock-reversal,probe5,offset-grid,0.01,20000,True,0.00455,False
+clock-reversal,probe5,offset-grid,0.05,20000,True,0.0257,False
+clock-reversal,probe5,offset-grid,0.1,20000,True,0.0558,False
+clock-reversal,probe5,discard-forced,0.01,20000,True,0.00205,False
+clock-reversal,probe5,discard-forced,0.05,20000,True,0.01265,False
+clock-reversal,probe5,discard-forced,0.1,20000,True,0.0289,False
+clock-reversal,probe5,Rank-F unadjusted,0.01,20000,False,1,True
+clock-reversal,probe5,Rank-F unadjusted,0.05,20000,False,1,True
+clock-reversal,probe5,Rank-F unadjusted,0.1,20000,False,1,True
+clock-reversal,probe5,Rank-F cached,0.01,20000,True,0.0082,False
+clock-reversal,probe5,Rank-F cached,0.05,20000,True,0.03825,False
+clock-reversal,probe5,Rank-F cached,0.1,20000,True,0.0788,False
+clock-reversal,probe5,CELEUS cached,0.01,20000,True,0.0071,False
+clock-reversal,probe5,CELEUS cached,0.05,20000,True,0.03665,False
+clock-reversal,probe5,CELEUS cached,0.1,20000,True,0.07435,False
+clock-reversal,fifo80,offset-grid,0.01,20000,True,0.0036,False
+clock-reversal,fifo80,offset-grid,0.05,20000,True,0.0203,False
+clock-reversal,fifo80,offset-grid,0.1,20000,True,0.04055,False
+clock-reversal,fifo80,discard-forced,0.01,20000,True,0.0036,False
+clock-reversal,fifo80,discard-forced,0.05,20000,True,0.0203,False
+clock-reversal,fifo80,discard-forced,0.1,20000,True,0.04055,False
+clock-reversal,fifo80,Rank-F unadjusted,0.01,20000,False,0.9157,True
+clock-reversal,fifo80,Rank-F unadjusted,0.05,20000,False,0.97805,True
+clock-reversal,fifo80,Rank-F unadjusted,0.1,20000,False,0.9904,True
+clock-reversal,fifo80,Rank-F cached,0.01,20000,True,0.0082,False
+clock-reversal,fifo80,Rank-F cached,0.05,20000,True,0.03825,False
+clock-reversal,fifo80,Rank-F cached,0.1,20000,True,0.0788,False
+clock-reversal,fifo80,CELEUS cached,0.01,20000,True,0.0071,False
+clock-reversal,fifo80,CELEUS cached,0.05,20000,True,0.03665,False
+clock-reversal,fifo80,CELEUS cached,0.1,20000,True,0.07435,False
+copy-memory,shuffle,offset-grid,0.01,20000,True,0.00055,False
+copy-memory,shuffle,offset-grid,0.05,20000,True,0.0048,False
+copy-memory,shuffle,offset-grid,0.1,20000,True,0.01225,False
+copy-memory,shuffle,discard-forced,0.01,20000,True,0.00055,False
+copy-memory,shuffle,discard-forced,0.05,20000,True,0.0048,False
+copy-memory,shuffle,discard-forced,0.1,20000,True,0.01225,False
+copy-memory,shuffle,Rank-F unadjusted,0.01,20000,True,0.00055,False
+copy-memory,shuffle,Rank-F unadjusted,0.05,20000,True,0.0048,False
+copy-memory,shuffle,Rank-F unadjusted,0.1,20000,True,0.01225,False
+copy-memory,shuffle,Rank-F cached,0.01,20000,True,0.00055,False
+copy-memory,shuffle,Rank-F cached,0.05,20000,True,0.0048,False
+copy-memory,shuffle,Rank-F cached,0.1,20000,True,0.01225,False
+copy-memory,shuffle,CELEUS cached,0.01,20000,True,0.0012,False
+copy-memory,shuffle,CELEUS cached,0.05,20000,True,0.0098,False
+copy-memory,shuffle,CELEUS cached,0.1,20000,True,0.02145,False
+copy-memory,probe5,offset-grid,0.01,20000,True,0.0005,False
+copy-memory,probe5,offset-grid,0.05,20000,True,0.0041,False
+copy-memory,probe5,offset-grid,0.1,20000,True,0.01085,False
+copy-memory,probe5,discard-forced,0.01,20000,True,0.00015,False
+copy-memory,probe5,discard-forced,0.05,20000,True,0.00185,False
+copy-memory,probe5,discard-forced,0.1,20000,True,0.0049,False
+copy-memory,probe5,Rank-F unadjusted,0.01,20000,False,0.45125,True
+copy-memory,probe5,Rank-F unadjusted,0.05,20000,False,0.54305,True
+copy-memory,probe5,Rank-F unadjusted,0.1,20000,False,0.5915,True
+copy-memory,probe5,Rank-F cached,0.01,20000,True,0.00055,False
+copy-memory,probe5,Rank-F cached,0.05,20000,True,0.0048,False
+copy-memory,probe5,Rank-F cached,0.1,20000,True,0.01225,False
+copy-memory,probe5,CELEUS cached,0.01,20000,True,0.0012,False
+copy-memory,probe5,CELEUS cached,0.05,20000,True,0.0098,False
+copy-memory,probe5,CELEUS cached,0.1,20000,True,0.02145,False
+copy-memory,fifo80,offset-grid,0.01,20000,True,0,False
+copy-memory,fifo80,offset-grid,0.05,20000,True,0,False
+copy-memory,fifo80,offset-grid,0.1,20000,True,0,False
+copy-memory,fifo80,discard-forced,0.01,20000,True,0,False
+copy-memory,fifo80,discard-forced,0.05,20000,True,0,False
+copy-memory,fifo80,discard-forced,0.1,20000,True,0,False
+copy-memory,fifo80,Rank-F unadjusted,0.01,20000,False,0.0016,False
+copy-memory,fifo80,Rank-F unadjusted,0.05,20000,False,0.00785,False
+copy-memory,fifo80,Rank-F unadjusted,0.1,20000,False,0.01645,False
+copy-memory,fifo80,Rank-F cached,0.01,20000,True,0.00055,False
+copy-memory,fifo80,Rank-F cached,0.05,20000,True,0.0048,False
+copy-memory,fifo80,Rank-F cached,0.1,20000,True,0.01225,False
+copy-memory,fifo80,CELEUS cached,0.01,20000,True,0.0012,False
+copy-memory,fifo80,CELEUS cached,0.05,20000,True,0.0098,False
+copy-memory,fifo80,CELEUS cached,0.1,20000,True,0.02145,False
+write-memory,shuffle,offset-grid,0.01,20000,True,0.0008,False
+write-memory,shuffle,offset-grid,0.05,20000,True,0.00635,False
+write-memory,shuffle,offset-grid,0.1,20000,True,0.01485,False
+write-memory,shuffle,discard-forced,0.01,20000,True,0.0008,False
+write-memory,shuffle,discard-forced,0.05,20000,True,0.00635,False
+write-memory,shuffle,discard-forced,0.1,20000,True,0.01485,False
+write-memory,shuffle,Rank-F unadjusted,0.01,20000,True,0.0008,False
+write-memory,shuffle,Rank-F unadjusted,0.05,20000,True,0.00635,False
+write-memory,shuffle,Rank-F unadjusted,0.1,20000,True,0.01485,False
+write-memory,shuffle,Rank-F cached,0.01,20000,True,0.0008,False
+write-memory,shuffle,Rank-F cached,0.05,20000,True,0.00635,False
+write-memory,shuffle,Rank-F cached,0.1,20000,True,0.01485,False
+write-memory,shuffle,CELEUS cached,0.01,20000,True,0.00195,False
+write-memory,shuffle,CELEUS cached,0.05,20000,True,0.01135,False
+write-memory,shuffle,CELEUS cached,0.1,20000,True,0.0241,False
+write-memory,probe5,offset-grid,0.01,20000,True,0.00085,False
+write-memory,probe5,offset-grid,0.05,20000,True,0.00595,False
+write-memory,probe5,offset-grid,0.1,20000,True,0.01385,False
+write-memory,probe5,discard-forced,0.01,20000,True,0.00025,False
+write-memory,probe5,discard-forced,0.05,20000,True,0.0026,False
+write-memory,probe5,discard-forced,0.1,20000,True,0.00675,False
+write-memory,probe5,Rank-F unadjusted,0.01,20000,False,0,False
+write-memory,probe5,Rank-F unadjusted,0.05,20000,False,0,False
+write-memory,probe5,Rank-F unadjusted,0.1,20000,False,0,False
+write-memory,probe5,Rank-F cached,0.01,20000,True,0.0008,False
+write-memory,probe5,Rank-F cached,0.05,20000,True,0.00635,False
+write-memory,probe5,Rank-F cached,0.1,20000,True,0.01485,False
+write-memory,probe5,CELEUS cached,0.01,20000,True,0.00195,False
+write-memory,probe5,CELEUS cached,0.05,20000,True,0.01135,False
+write-memory,probe5,CELEUS cached,0.1,20000,True,0.0241,False
+write-memory,fifo80,offset-grid,0.01,20000,True,0,False
+write-memory,fifo80,offset-grid,0.05,20000,True,0,False
+write-memory,fifo80,offset-grid,0.1,20000,True,0,False
+write-memory,fifo80,discard-forced,0.01,20000,True,0,False
+write-memory,fifo80,discard-forced,0.05,20000,True,0,False
+write-memory,fifo80,discard-forced,0.1,20000,True,0,False
+write-memory,fifo80,Rank-F unadjusted,0.01,20000,False,0.0003,False
+write-memory,fifo80,Rank-F unadjusted,0.05,20000,False,0.00555,False
+write-memory,fifo80,Rank-F unadjusted,0.1,20000,False,0.01355,False
+write-memory,fifo80,Rank-F cached,0.01,20000,True,0.0008,False
+write-memory,fifo80,Rank-F cached,0.05,20000,True,0.00635,False
+write-memory,fifo80,Rank-F cached,0.1,20000,True,0.01485,False
+write-memory,fifo80,CELEUS cached,0.01,20000,True,0.00195,False
+write-memory,fifo80,CELEUS cached,0.05,20000,True,0.01135,False
+write-memory,fifo80,CELEUS cached,0.1,20000,True,0.0241,False
+judge-early,shuffle,offset-grid,0.01,20000,True,0.00675,False
+judge-early,shuffle,offset-grid,0.05,20000,True,0.0379,False
+judge-early,shuffle,offset-grid,0.1,20000,True,0.07725,False
+judge-early,shuffle,discard-forced,0.01,20000,True,0.00675,False
+judge-early,shuffle,discard-forced,0.05,20000,True,0.0379,False
+judge-early,shuffle,discard-forced,0.1,20000,True,0.07725,False
+judge-early,shuffle,Rank-F unadjusted,0.01,20000,True,0.00675,False
+judge-early,shuffle,Rank-F unadjusted,0.05,20000,True,0.0379,False
+judge-early,shuffle,Rank-F unadjusted,0.1,20000,True,0.07725,False
+judge-early,shuffle,Rank-F cached,0.01,20000,True,0.00675,False
+judge-early,shuffle,Rank-F cached,0.05,20000,True,0.0379,False
+judge-early,shuffle,Rank-F cached,0.1,20000,True,0.07725,False
+judge-early,shuffle,CELEUS cached,0.01,20000,True,0.0069,False
+judge-early,shuffle,CELEUS cached,0.05,20000,True,0.03575,False
+judge-early,shuffle,CELEUS cached,0.1,20000,True,0.07295,False
+judge-early,probe5,offset-grid,0.01,20000,True,0.0048,False
+judge-early,probe5,offset-grid,0.05,20000,True,0.0255,False
+judge-early,probe5,offset-grid,0.1,20000,True,0.0529,False
+judge-early,probe5,discard-forced,0.01,20000,True,0.0005,False
+judge-early,probe5,discard-forced,0.05,20000,True,0.0039,False
+judge-early,probe5,discard-forced,0.1,20000,True,0.01105,False
+judge-early,probe5,Rank-F unadjusted,0.01,20000,False,0,False
+judge-early,probe5,Rank-F unadjusted,0.05,20000,False,0,False
+judge-early,probe5,Rank-F unadjusted,0.1,20000,False,0,False
+judge-early,probe5,Rank-F cached,0.01,20000,True,0.00675,False
+judge-early,probe5,Rank-F cached,0.05,20000,True,0.0379,False
+judge-early,probe5,Rank-F cached,0.1,20000,True,0.07725,False
+judge-early,probe5,CELEUS cached,0.01,20000,True,0.0069,False
+judge-early,probe5,CELEUS cached,0.05,20000,True,0.03575,False
+judge-early,probe5,CELEUS cached,0.1,20000,True,0.07295,False
+judge-early,fifo80,offset-grid,0.01,20000,True,0,False
+judge-early,fifo80,offset-grid,0.05,20000,True,0,False
+judge-early,fifo80,offset-grid,0.1,20000,True,0,False
+judge-early,fifo80,discard-forced,0.01,20000,True,0,False
+judge-early,fifo80,discard-forced,0.05,20000,True,0,False
+judge-early,fifo80,discard-forced,0.1,20000,True,0,False
+judge-early,fifo80,Rank-F unadjusted,0.01,20000,False,0.00595,False
+judge-early,fifo80,Rank-F unadjusted,0.05,20000,False,0.0351,False
+judge-early,fifo80,Rank-F unadjusted,0.1,20000,False,0.07365,False
+judge-early,fifo80,Rank-F cached,0.01,20000,True,0.00675,False
+judge-early,fifo80,Rank-F cached,0.05,20000,True,0.0379,False
+judge-early,fifo80,Rank-F cached,0.1,20000,True,0.07725,False
+judge-early,fifo80,CELEUS cached,0.01,20000,True,0.0069,False
+judge-early,fifo80,CELEUS cached,0.05,20000,True,0.03575,False
+judge-early,fifo80,CELEUS cached,0.1,20000,True,0.07295,False
+adverse-write,shuffle,offset-grid,0.01,20000,True,0.0069,False
+adverse-write,shuffle,offset-grid,0.05,20000,True,0.04005,False
+adverse-write,shuffle,offset-grid,0.1,20000,True,0.0807,False
+adverse-write,shuffle,discard-forced,0.01,20000,True,0.0069,False
+adverse-write,shuffle,discard-forced,0.05,20000,True,0.04005,False
+adverse-write,shuffle,discard-forced,0.1,20000,True,0.0807,False
+adverse-write,shuffle,Rank-F unadjusted,0.01,20000,True,0.0069,False
+adverse-write,shuffle,Rank-F unadjusted,0.05,20000,True,0.04005,False
+adverse-write,shuffle,Rank-F unadjusted,0.1,20000,True,0.0807,False
+adverse-write,shuffle,Rank-F cached,0.01,20000,True,0.0069,False
+adverse-write,shuffle,Rank-F cached,0.05,20000,True,0.04005,False
+adverse-write,shuffle,Rank-F cached,0.1,20000,True,0.0807,False
+adverse-write,shuffle,CELEUS cached,0.01,20000,True,0.00735,False
+adverse-write,shuffle,CELEUS cached,0.05,20000,True,0.037,False
+adverse-write,shuffle,CELEUS cached,0.1,20000,True,0.0759,False
+adverse-write,probe5,offset-grid,0.01,20000,True,0.00465,False
+adverse-write,probe5,offset-grid,0.05,20000,True,0.0289,False
+adverse-write,probe5,offset-grid,0.1,20000,True,0.0593,False
+adverse-write,probe5,discard-forced,0.01,20000,True,0.0012,False
+adverse-write,probe5,discard-forced,0.05,20000,True,0.00865,False
+adverse-write,probe5,discard-forced,0.1,20000,True,0.0196,False
+adverse-write,probe5,Rank-F unadjusted,0.01,20000,False,0,False
+adverse-write,probe5,Rank-F unadjusted,0.05,20000,False,0,False
+adverse-write,probe5,Rank-F unadjusted,0.1,20000,False,0,False
+adverse-write,probe5,Rank-F cached,0.01,20000,True,0.0069,False
+adverse-write,probe5,Rank-F cached,0.05,20000,True,0.04005,False
+adverse-write,probe5,Rank-F cached,0.1,20000,True,0.0807,False
+adverse-write,probe5,CELEUS cached,0.01,20000,True,0.00735,False
+adverse-write,probe5,CELEUS cached,0.05,20000,True,0.037,False
+adverse-write,probe5,CELEUS cached,0.1,20000,True,0.0759,False
+adverse-write,fifo80,offset-grid,0.01,20000,True,0,False
+adverse-write,fifo80,offset-grid,0.05,20000,True,5e-05,False
+adverse-write,fifo80,offset-grid,0.1,20000,True,0.00015,False
+adverse-write,fifo80,discard-forced,0.01,20000,True,0,False
+adverse-write,fifo80,discard-forced,0.05,20000,True,5e-05,False
+adverse-write,fifo80,discard-forced,0.1,20000,True,0.00015,False
+adverse-write,fifo80,Rank-F unadjusted,0.01,20000,False,0.0055,False
+adverse-write,fifo80,Rank-F unadjusted,0.05,20000,False,0.03615,False
+adverse-write,fifo80,Rank-F unadjusted,0.1,20000,False,0.0746,False
+adverse-write,fifo80,Rank-F cached,0.01,20000,True,0.0069,False
+adverse-write,fifo80,Rank-F cached,0.05,20000,True,0.04005,False
+adverse-write,fifo80,Rank-F cached,0.1,20000,True,0.0807,False
+adverse-write,fifo80,CELEUS cached,0.01,20000,True,0.00735,False
+adverse-write,fifo80,CELEUS cached,0.05,20000,True,0.037,False
+adverse-write,fifo80,CELEUS cached,0.1,20000,True,0.0759,False
+judge-late,shuffle,offset-grid,0.01,20000,True,0.00725,False
+judge-late,shuffle,offset-grid,0.05,20000,True,0.0369,False
+judge-late,shuffle,offset-grid,0.1,20000,True,0.07775,False
+judge-late,shuffle,discard-forced,0.01,20000,True,0.00725,False
+judge-late,shuffle,discard-forced,0.05,20000,True,0.0369,False
+judge-late,shuffle,discard-forced,0.1,20000,True,0.07775,False
+judge-late,shuffle,Rank-F unadjusted,0.01,20000,True,0.00725,False
+judge-late,shuffle,Rank-F unadjusted,0.05,20000,True,0.0369,False
+judge-late,shuffle,Rank-F unadjusted,0.1,20000,True,0.07775,False
+judge-late,shuffle,Rank-F cached,0.01,20000,True,0.00725,False
+judge-late,shuffle,Rank-F cached,0.05,20000,True,0.0369,False
+judge-late,shuffle,Rank-F cached,0.1,20000,True,0.07775,False
+judge-late,shuffle,CELEUS cached,0.01,20000,True,0.00645,False
+judge-late,shuffle,CELEUS cached,0.05,20000,True,0.03465,False
+judge-late,shuffle,CELEUS cached,0.1,20000,True,0.07175,False
+judge-late,probe5,offset-grid,0.01,20000,True,0.00415,False
+judge-late,probe5,offset-grid,0.05,20000,True,0.02475,False
+judge-late,probe5,offset-grid,0.1,20000,True,0.0539,False
+judge-late,probe5,discard-forced,0.01,20000,True,0.00045,False
+judge-late,probe5,discard-forced,0.05,20000,True,0.00405,False
+judge-late,probe5,discard-forced,0.1,20000,True,0.01115,False
+judge-late,probe5,Rank-F unadjusted,0.01,20000,False,0,False
+judge-late,probe5,Rank-F unadjusted,0.05,20000,False,0,False
+judge-late,probe5,Rank-F unadjusted,0.1,20000,False,0,False
+judge-late,probe5,Rank-F cached,0.01,20000,True,0.00725,False
+judge-late,probe5,Rank-F cached,0.05,20000,True,0.0369,False
+judge-late,probe5,Rank-F cached,0.1,20000,True,0.07775,False
+judge-late,probe5,CELEUS cached,0.01,20000,True,0.00645,False
+judge-late,probe5,CELEUS cached,0.05,20000,True,0.03465,False
+judge-late,probe5,CELEUS cached,0.1,20000,True,0.07175,False
+judge-late,fifo80,offset-grid,0.01,20000,True,0,False
+judge-late,fifo80,offset-grid,0.05,20000,True,0,False
+judge-late,fifo80,offset-grid,0.1,20000,True,0,False
+judge-late,fifo80,discard-forced,0.01,20000,True,0,False
+judge-late,fifo80,discard-forced,0.05,20000,True,0,False
+judge-late,fifo80,discard-forced,0.1,20000,True,0,False
+judge-late,fifo80,Rank-F unadjusted,0.01,20000,False,0.0049,False
+judge-late,fifo80,Rank-F unadjusted,0.05,20000,False,0.03225,False
+judge-late,fifo80,Rank-F unadjusted,0.1,20000,False,0.06985,False
+judge-late,fifo80,Rank-F cached,0.01,20000,True,0.00725,False
+judge-late,fifo80,Rank-F cached,0.05,20000,True,0.0369,False
+judge-late,fifo80,Rank-F cached,0.1,20000,True,0.07775,False
+judge-late,fifo80,CELEUS cached,0.01,20000,True,0.00645,False
+judge-late,fifo80,CELEUS cached,0.05,20000,True,0.03465,False
+judge-late,fifo80,CELEUS cached,0.1,20000,True,0.07175,False
+weak-tie,shuffle,offset-grid,0.01,20000,True,0,False
+weak-tie,shuffle,offset-grid,0.05,20000,True,0,False
+weak-tie,shuffle,offset-grid,0.1,20000,True,0,False
+weak-tie,shuffle,discard-forced,0.01,20000,True,0,False
+weak-tie,shuffle,discard-forced,0.05,20000,True,0,False
+weak-tie,shuffle,discard-forced,0.1,20000,True,0,False
+weak-tie,shuffle,Rank-F unadjusted,0.01,20000,True,0,False
+weak-tie,shuffle,Rank-F unadjusted,0.05,20000,True,0,False
+weak-tie,shuffle,Rank-F unadjusted,0.1,20000,True,0,False
+weak-tie,shuffle,Rank-F cached,0.01,20000,True,0,False
+weak-tie,shuffle,Rank-F cached,0.05,20000,True,0,False
+weak-tie,shuffle,Rank-F cached,0.1,20000,True,0,False
+weak-tie,shuffle,CELEUS cached,0.01,20000,True,0,False
+weak-tie,shuffle,CELEUS cached,0.05,20000,True,0,False
+weak-tie,shuffle,CELEUS cached,0.1,20000,True,0,False
+weak-tie,probe5,offset-grid,0.01,20000,True,0,False
+weak-tie,probe5,offset-grid,0.05,20000,True,0,False
+weak-tie,probe5,offset-grid,0.1,20000,True,0,False
+weak-tie,probe5,discard-forced,0.01,20000,True,0,False
+weak-tie,probe5,discard-forced,0.05,20000,True,0,False
+weak-tie,probe5,discard-forced,0.1,20000,True,0,False
+weak-tie,probe5,Rank-F unadjusted,0.01,20000,False,1,True
+weak-tie,probe5,Rank-F unadjusted,0.05,20000,False,1,True
+weak-tie,probe5,Rank-F unadjusted,0.1,20000,False,1,True
+weak-tie,probe5,Rank-F cached,0.01,20000,True,0,False
+weak-tie,probe5,Rank-F cached,0.05,20000,True,0,False
+weak-tie,probe5,Rank-F cached,0.1,20000,True,0,False
+weak-tie,probe5,CELEUS cached,0.01,20000,True,0,False
+weak-tie,probe5,CELEUS cached,0.05,20000,True,0,False
+weak-tie,probe5,CELEUS cached,0.1,20000,True,0,False
+weak-tie,fifo80,offset-grid,0.01,20000,True,0,False
+weak-tie,fifo80,offset-grid,0.05,20000,True,0,False
+weak-tie,fifo80,offset-grid,0.1,20000,True,0,False
+weak-tie,fifo80,discard-forced,0.01,20000,True,0,False
+weak-tie,fifo80,discard-forced,0.05,20000,True,0,False
+weak-tie,fifo80,discard-forced,0.1,20000,True,0,False
+weak-tie,fifo80,Rank-F unadjusted,0.01,20000,False,0,False
+weak-tie,fifo80,Rank-F unadjusted,0.05,20000,False,0,False
+weak-tie,fifo80,Rank-F unadjusted,0.1,20000,False,0,False
+weak-tie,fifo80,Rank-F cached,0.01,20000,True,0,False
+weak-tie,fifo80,Rank-F cached,0.05,20000,True,0,False
+weak-tie,fifo80,Rank-F cached,0.1,20000,True,0,False
+weak-tie,fifo80,CELEUS cached,0.01,20000,True,0,False
+weak-tie,fifo80,CELEUS cached,0.05,20000,True,0,False
+weak-tie,fifo80,CELEUS cached,0.1,20000,True,0,False
+constant,shuffle,offset-grid,0.01,20000,True,0,False
+constant,shuffle,offset-grid,0.05,20000,True,0,False
+constant,shuffle,offset-grid,0.1,20000,True,0,False
+constant,shuffle,discard-forced,0.01,20000,True,0,False
+constant,shuffle,discard-forced,0.05,20000,True,0,False
+constant,shuffle,discard-forced,0.1,20000,True,0,False
+constant,shuffle,Rank-F unadjusted,0.01,20000,True,0,False
+constant,shuffle,Rank-F unadjusted,0.05,20000,True,0,False
+constant,shuffle,Rank-F unadjusted,0.1,20000,True,0,False
+constant,shuffle,Rank-F cached,0.01,20000,True,0,False
+constant,shuffle,Rank-F cached,0.05,20000,True,0,False
+constant,shuffle,Rank-F cached,0.1,20000,True,0,False
+constant,shuffle,CELEUS cached,0.01,20000,True,0,False
+constant,shuffle,CELEUS cached,0.05,20000,True,0,False
+constant,shuffle,CELEUS cached,0.1,20000,True,0,False
+constant,probe5,offset-grid,0.01,20000,True,0,False
+constant,probe5,offset-grid,0.05,20000,True,0,False
+constant,probe5,offset-grid,0.1,20000,True,0,False
+constant,probe5,discard-forced,0.01,20000,True,0,False
+constant,probe5,discard-forced,0.05,20000,True,0,False
+constant,probe5,discard-forced,0.1,20000,True,0,False
+constant,probe5,Rank-F unadjusted,0.01,20000,False,0,False
+constant,probe5,Rank-F unadjusted,0.05,20000,False,0,False
+constant,probe5,Rank-F unadjusted,0.1,20000,False,0,False
+constant,probe5,Rank-F cached,0.01,20000,True,0,False
+constant,probe5,Rank-F cached,0.05,20000,True,0,False
+constant,probe5,Rank-F cached,0.1,20000,True,0,False
+constant,probe5,CELEUS cached,0.01,20000,True,0,False
+constant,probe5,CELEUS cached,0.05,20000,True,0,False
+constant,probe5,CELEUS cached,0.1,20000,True,0,False
+constant,fifo80,offset-grid,0.01,20000,True,0,False
+constant,fifo80,offset-grid,0.05,20000,True,0,False
+constant,fifo80,offset-grid,0.1,20000,True,0,False
+constant,fifo80,discard-forced,0.01,20000,True,0,False
+constant,fifo80,discard-forced,0.05,20000,True,0,False
+constant,fifo80,discard-forced,0.1,20000,True,0,False
+constant,fifo80,Rank-F unadjusted,0.01,20000,False,0,False
+constant,fifo80,Rank-F unadjusted,0.05,20000,False,0,False
+constant,fifo80,Rank-F unadjusted,0.1,20000,False,0,False
+constant,fifo80,Rank-F cached,0.01,20000,True,0,False
+constant,fifo80,Rank-F cached,0.05,20000,True,0,False
+constant,fifo80,Rank-F cached,0.1,20000,True,0,False
+constant,fifo80,CELEUS cached,0.01,20000,True,0,False
+constant,fifo80,CELEUS cached,0.05,20000,True,0,False
+constant,fifo80,CELEUS cached,0.1,20000,True,0,False
+binary-gap,shuffle,offset-grid,0.01,20000,True,0,False
+binary-gap,shuffle,offset-grid,0.05,20000,True,5e-05,False
+binary-gap,shuffle,offset-grid,0.1,20000,True,0.0003,False
+binary-gap,shuffle,discard-forced,0.01,20000,True,0,False
+binary-gap,shuffle,discard-forced,0.05,20000,True,5e-05,False
+binary-gap,shuffle,discard-forced,0.1,20000,True,0.0003,False
+binary-gap,shuffle,Rank-F unadjusted,0.01,20000,True,0,False
+binary-gap,shuffle,Rank-F unadjusted,0.05,20000,True,5e-05,False
+binary-gap,shuffle,Rank-F unadjusted,0.1,20000,True,0.0003,False
+binary-gap,shuffle,Rank-F cached,0.01,20000,True,0,False
+binary-gap,shuffle,Rank-F cached,0.05,20000,True,5e-05,False
+binary-gap,shuffle,Rank-F cached,0.1,20000,True,0.0003,False
+binary-gap,shuffle,CELEUS cached,0.01,20000,True,0,False
+binary-gap,shuffle,CELEUS cached,0.05,20000,True,0.00045,False
+binary-gap,shuffle,CELEUS cached,0.1,20000,True,0.00125,False
+binary-gap,probe5,offset-grid,0.01,20000,True,0,False
+binary-gap,probe5,offset-grid,0.05,20000,True,0.0001,False
+binary-gap,probe5,offset-grid,0.1,20000,True,0.00015,False
+binary-gap,probe5,discard-forced,0.01,20000,True,0,False
+binary-gap,probe5,discard-forced,0.05,20000,True,5e-05,False
+binary-gap,probe5,discard-forced,0.1,20000,True,5e-05,False
+binary-gap,probe5,Rank-F unadjusted,0.01,20000,False,0,False
+binary-gap,probe5,Rank-F unadjusted,0.05,20000,False,0,False
+binary-gap,probe5,Rank-F unadjusted,0.1,20000,False,0,False
+binary-gap,probe5,Rank-F cached,0.01,20000,True,0,False
+binary-gap,probe5,Rank-F cached,0.05,20000,True,5e-05,False
+binary-gap,probe5,Rank-F cached,0.1,20000,True,0.0003,False
+binary-gap,probe5,CELEUS cached,0.01,20000,True,0,False
+binary-gap,probe5,CELEUS cached,0.05,20000,True,0.00045,False
+binary-gap,probe5,CELEUS cached,0.1,20000,True,0.00125,False
+binary-gap,fifo80,offset-grid,0.01,20000,True,0,False
+binary-gap,fifo80,offset-grid,0.05,20000,True,0,False
+binary-gap,fifo80,offset-grid,0.1,20000,True,0,False
+binary-gap,fifo80,discard-forced,0.01,20000,True,0,False
+binary-gap,fifo80,discard-forced,0.05,20000,True,0,False
+binary-gap,fifo80,discard-forced,0.1,20000,True,0,False
+binary-gap,fifo80,Rank-F unadjusted,0.01,20000,False,0,False
+binary-gap,fifo80,Rank-F unadjusted,0.05,20000,False,5e-05,False
+binary-gap,fifo80,Rank-F unadjusted,0.1,20000,False,0.0002,False
+binary-gap,fifo80,Rank-F cached,0.01,20000,True,0,False
+binary-gap,fifo80,Rank-F cached,0.05,20000,True,5e-05,False
+binary-gap,fifo80,Rank-F cached,0.1,20000,True,0.0003,False
+binary-gap,fifo80,CELEUS cached,0.01,20000,True,0,False
+binary-gap,fifo80,CELEUS cached,0.05,20000,True,0.00045,False
+binary-gap,fifo80,CELEUS cached,0.1,20000,True,0.00125,False
+noisy-gap,shuffle,offset-grid,0.01,20000,True,0,False
+noisy-gap,shuffle,offset-grid,0.05,20000,True,0,False
+noisy-gap,shuffle,offset-grid,0.1,20000,True,5e-05,False
+noisy-gap,shuffle,discard-forced,0.01,20000,True,0,False
+noisy-gap,shuffle,discard-forced,0.05,20000,True,0,False
+noisy-gap,shuffle,discard-forced,0.1,20000,True,5e-05,False
+noisy-gap,shuffle,Rank-F unadjusted,0.01,20000,True,0,False
+noisy-gap,shuffle,Rank-F unadjusted,0.05,20000,True,0,False
+noisy-gap,shuffle,Rank-F unadjusted,0.1,20000,True,5e-05,False
+noisy-gap,shuffle,Rank-F cached,0.01,20000,True,0,False
+noisy-gap,shuffle,Rank-F cached,0.05,20000,True,0,False
+noisy-gap,shuffle,Rank-F cached,0.1,20000,True,5e-05,False
+noisy-gap,shuffle,CELEUS cached,0.01,20000,True,0,False
+noisy-gap,shuffle,CELEUS cached,0.05,20000,True,0.0002,False
+noisy-gap,shuffle,CELEUS cached,0.1,20000,True,0.00115,False
+noisy-gap,probe5,offset-grid,0.01,20000,True,0,False
+noisy-gap,probe5,offset-grid,0.05,20000,True,0,False
+noisy-gap,probe5,offset-grid,0.1,20000,True,5e-05,False
+noisy-gap,probe5,discard-forced,0.01,20000,True,0,False
+noisy-gap,probe5,discard-forced,0.05,20000,True,0,False
+noisy-gap,probe5,discard-forced,0.1,20000,True,0,False
+noisy-gap,probe5,Rank-F unadjusted,0.01,20000,False,0,False
+noisy-gap,probe5,Rank-F unadjusted,0.05,20000,False,0,False
+noisy-gap,probe5,Rank-F unadjusted,0.1,20000,False,5e-05,False
+noisy-gap,probe5,Rank-F cached,0.01,20000,True,0,False
+noisy-gap,probe5,Rank-F cached,0.05,20000,True,0,False
+noisy-gap,probe5,Rank-F cached,0.1,20000,True,5e-05,False
+noisy-gap,probe5,CELEUS cached,0.01,20000,True,0,False
+noisy-gap,probe5,CELEUS cached,0.05,20000,True,0.0002,False
+noisy-gap,probe5,CELEUS cached,0.1,20000,True,0.00115,False
+noisy-gap,fifo80,offset-grid,0.01,20000,True,0,False
+noisy-gap,fifo80,offset-grid,0.05,20000,True,0,False
+noisy-gap,fifo80,offset-grid,0.1,20000,True,0,False
+noisy-gap,fifo80,discard-forced,0.01,20000,True,0,False
+noisy-gap,fifo80,discard-forced,0.05,20000,True,0,False
+noisy-gap,fifo80,discard-forced,0.1,20000,True,0,False
+noisy-gap,fifo80,Rank-F unadjusted,0.01,20000,False,0,False
+noisy-gap,fifo80,Rank-F unadjusted,0.05,20000,False,0.0001,False
+noisy-gap,fifo80,Rank-F unadjusted,0.1,20000,False,0.0003,False
+noisy-gap,fifo80,Rank-F cached,0.01,20000,True,0,False
+noisy-gap,fifo80,Rank-F cached,0.05,20000,True,0,False
+noisy-gap,fifo80,Rank-F cached,0.1,20000,True,5e-05,False
+noisy-gap,fifo80,CELEUS cached,0.01,20000,True,0,False
+noisy-gap,fifo80,CELEUS cached,0.05,20000,True,0.0002,False
+noisy-gap,fifo80,CELEUS cached,0.1,20000,True,0.00115,False
+write-power,shuffle,offset-grid,0.01,20000,True,0,False
+write-power,shuffle,offset-grid,0.05,20000,True,0.0001,False
+write-power,shuffle,offset-grid,0.1,20000,True,0.0005,False
+write-power,shuffle,discard-forced,0.01,20000,True,0,False
+write-power,shuffle,discard-forced,0.05,20000,True,0.0001,False
+write-power,shuffle,discard-forced,0.1,20000,True,0.0005,False
+write-power,shuffle,Rank-F unadjusted,0.01,20000,True,0,False
+write-power,shuffle,Rank-F unadjusted,0.05,20000,True,0.0001,False
+write-power,shuffle,Rank-F unadjusted,0.1,20000,True,0.0005,False
+write-power,shuffle,Rank-F cached,0.01,20000,True,0,False
+write-power,shuffle,Rank-F cached,0.05,20000,True,0.0001,False
+write-power,shuffle,Rank-F cached,0.1,20000,True,0.0005,False
+write-power,shuffle,CELEUS cached,0.01,20000,True,0,False
+write-power,shuffle,CELEUS cached,0.05,20000,True,0.001,False
+write-power,shuffle,CELEUS cached,0.1,20000,True,0.0027,False
+write-power,probe5,offset-grid,0.01,20000,True,0,False
+write-power,probe5,offset-grid,0.05,20000,True,5e-05,False
+write-power,probe5,offset-grid,0.1,20000,True,0.0004,False
+write-power,probe5,discard-forced,0.01,20000,True,0,False
+write-power,probe5,discard-forced,0.05,20000,True,0,False
+write-power,probe5,discard-forced,0.1,20000,True,0.0001,False
+write-power,probe5,Rank-F unadjusted,0.01,20000,False,0,False
+write-power,probe5,Rank-F unadjusted,0.05,20000,False,0,False
+write-power,probe5,Rank-F unadjusted,0.1,20000,False,0,False
+write-power,probe5,Rank-F cached,0.01,20000,True,0,False
+write-power,probe5,Rank-F cached,0.05,20000,True,0.0001,False
+write-power,probe5,Rank-F cached,0.1,20000,True,0.0005,False
+write-power,probe5,CELEUS cached,0.01,20000,True,0,False
+write-power,probe5,CELEUS cached,0.05,20000,True,0.001,False
+write-power,probe5,CELEUS cached,0.1,20000,True,0.0027,False
+write-power,fifo80,offset-grid,0.01,20000,True,0,False
+write-power,fifo80,offset-grid,0.05,20000,True,0,False
+write-power,fifo80,offset-grid,0.1,20000,True,0,False
+write-power,fifo80,discard-forced,0.01,20000,True,0,False
+write-power,fifo80,discard-forced,0.05,20000,True,0,False
+write-power,fifo80,discard-forced,0.1,20000,True,0,False
+write-power,fifo80,Rank-F unadjusted,0.01,20000,False,0,False
+write-power,fifo80,Rank-F unadjusted,0.05,20000,False,0.00015,False
+write-power,fifo80,Rank-F unadjusted,0.1,20000,False,0.00055,False
+write-power,fifo80,Rank-F cached,0.01,20000,True,0,False
+write-power,fifo80,Rank-F cached,0.05,20000,True,0.0001,False
+write-power,fifo80,Rank-F cached,0.1,20000,True,0.0005,False
+write-power,fifo80,CELEUS cached,0.01,20000,True,0,False
+write-power,fifo80,CELEUS cached,0.05,20000,True,0.001,False
+write-power,fifo80,CELEUS cached,0.1,20000,True,0.0027,False
+judge-power,shuffle,offset-grid,0.01,20000,True,0,False
+judge-power,shuffle,offset-grid,0.05,20000,True,0.0001,False
+judge-power,shuffle,offset-grid,0.1,20000,True,0.0003,False
+judge-power,shuffle,discard-forced,0.01,20000,True,0,False
+judge-power,shuffle,discard-forced,0.05,20000,True,0.0001,False
+judge-power,shuffle,discard-forced,0.1,20000,True,0.0003,False
+judge-power,shuffle,Rank-F unadjusted,0.01,20000,True,0,False
+judge-power,shuffle,Rank-F unadjusted,0.05,20000,True,0.0001,False
+judge-power,shuffle,Rank-F unadjusted,0.1,20000,True,0.0003,False
+judge-power,shuffle,Rank-F cached,0.01,20000,True,0,False
+judge-power,shuffle,Rank-F cached,0.05,20000,True,0.0001,False
+judge-power,shuffle,Rank-F cached,0.1,20000,True,0.0003,False
+judge-power,shuffle,CELEUS cached,0.01,20000,True,5e-05,False
+judge-power,shuffle,CELEUS cached,0.05,20000,True,0.0008,False
+judge-power,shuffle,CELEUS cached,0.1,20000,True,0.0022,False
+judge-power,probe5,offset-grid,0.01,20000,True,0,False
+judge-power,probe5,offset-grid,0.05,20000,True,5e-05,False
+judge-power,probe5,offset-grid,0.1,20000,True,0.00025,False
+judge-power,probe5,discard-forced,0.01,20000,True,0,False
+judge-power,probe5,discard-forced,0.05,20000,True,5e-05,False
+judge-power,probe5,discard-forced,0.1,20000,True,0.00015,False
+judge-power,probe5,Rank-F unadjusted,0.01,20000,False,0,False
+judge-power,probe5,Rank-F unadjusted,0.05,20000,False,0,False
+judge-power,probe5,Rank-F unadjusted,0.1,20000,False,0,False
+judge-power,probe5,Rank-F cached,0.01,20000,True,0,False
+judge-power,probe5,Rank-F cached,0.05,20000,True,0.0001,False
+judge-power,probe5,Rank-F cached,0.1,20000,True,0.0003,False
+judge-power,probe5,CELEUS cached,0.01,20000,True,5e-05,False
+judge-power,probe5,CELEUS cached,0.05,20000,True,0.0008,False
+judge-power,probe5,CELEUS cached,0.1,20000,True,0.0022,False
+judge-power,fifo80,offset-grid,0.01,20000,True,0,False
+judge-power,fifo80,offset-grid,0.05,20000,True,0,False
+judge-power,fifo80,offset-grid,0.1,20000,True,0,False
+judge-power,fifo80,discard-forced,0.01,20000,True,0,False
+judge-power,fifo80,discard-forced,0.05,20000,True,0,False
+judge-power,fifo80,discard-forced,0.1,20000,True,0,False
+judge-power,fifo80,Rank-F unadjusted,0.01,20000,False,0,False
+judge-power,fifo80,Rank-F unadjusted,0.05,20000,False,0.0001,False
+judge-power,fifo80,Rank-F unadjusted,0.1,20000,False,0.00025,False
+judge-power,fifo80,Rank-F cached,0.01,20000,True,0,False
+judge-power,fifo80,Rank-F cached,0.05,20000,True,0.0001,False
+judge-power,fifo80,Rank-F cached,0.1,20000,True,0.0003,False
+judge-power,fifo80,CELEUS cached,0.01,20000,True,5e-05,False
+judge-power,fifo80,CELEUS cached,0.05,20000,True,0.0008,False
+judge-power,fifo80,CELEUS cached,0.1,20000,True,0.0022,False

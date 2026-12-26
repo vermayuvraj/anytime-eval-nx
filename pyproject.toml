@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anytime-eval-nx"
+version = "0.1.0"
+description = "Anytime leaderboard bounds with restricted access and stateful scores"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "Yuvraj Verma"}]
+dependencies = ["numpy>=1.24"]
+
+[project.urls]
+Repository = "https://github.com/vermayuvraj/anytime-eval-nx"
+Issues = "https://github.com/vermayuvraj/anytime-eval-nx/issues"
+
+[project.optional-dependencies]
+fast = ["numba>=0.59"]
+figures = ["pandas>=2", "matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+anytime_nx = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "scripts"]
