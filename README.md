@@ -18,7 +18,7 @@ The uniform-permutation assumption holds in the first row. On a fixed queue NX r
 
 Across nine partly overlapping panels with one global draw in five, NX saved **46.25%** of model–item evaluations on average, versus **43.12%** for cached Kelly. A wrong live retirement earns zero savings. The state and judge interventions are simulations on archived scores.
 
-[Matched replays and uncertainty](results/retirement_risk.csv) · [Exact census](results/reward_certificate.json) · [Savings](results/retirement.csv) · [Study limitations](FINAL_REPORT.md)
+[Reproduction record](docs/reproduction.md) · [Matched replays and uncertainty](results/retirement_risk.csv) · [Exact census](results/reward_certificate.json) · [Savings](results/retirement.csv) · [Study limitations](FINAL_REPORT.md)
 
 ![Effect of task order on errors across benchmark panels](figures/fig2_failure_audit.png)
 
@@ -78,11 +78,14 @@ git clone https://github.com/vermayuvraj/anytime-eval-nx.git
 cd anytime-eval-nx
 python -m pip install -e ".[figures]"
 python reproduce_all.py
+python scripts/compare_release.py
 ```
 
 This quick path regenerates the six figures from aggregate data and runs a small demo. It requires no benchmark downloads after installation. For the research tests, install `requirements.txt` and run `python -m pytest -q`. Two integration cases require regenerated archives and are marked as skipped until those files exist. Two offline fixtures exercise both data layouts without a download. The original experiments used Python 3.12, 24 CPU workers and a 22 GB process memory limit.
 
 Run `python reproduce_all.py --full` for the data and simulation pipeline. It downloads the pinned public files from their original sources, checks digests, runs large simulations and verifies the resulting arrays. It can take many hours and requires several gigabytes of disk space. The [data guide](docs/data.md) and [baseline specifications](docs/baseline_specs.md) give the selection rules and controls. The [proofs](docs/proofs/) and [reference records](docs/references.json) accompany the implementation.
+
+A fresh checkout rebuilt the study from 2,631 verified input files in about 68 minutes on the original workstation, excluding downloads. All 109 tests passed. The 28 Parquet files, 1,686 simulation archives and six PNG figures matched byte for byte. Run `python scripts/compare_release.py --full` after the full pipeline to compare your files. See the [reproduction guide](docs/reproduction.md), [machine-readable results](docs/reproduction.json) and [SHA-256 manifest](docs/result_files.sha256).
 
 ## Scope and citation
 

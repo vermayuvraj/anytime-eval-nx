@@ -1,0 +1,88 @@
+{
+  "tested_revision": "d8a4afffb0aab332722f4dba482fd4de0733e3ad",
+  "environment": {
+    "os": "Windows",
+    "cpu": "Intel Core i7-14700",
+    "python": "3.12.16",
+    "worker_threads": 24,
+    "dependency_lock": "requirements-lock-win.txt"
+  },
+  "execution": {
+    "input_files_from_verified_raw_cache": 2631,
+    "raw_bytes": 2098400977,
+    "private_simulation_files_copied": 0,
+    "stages": 32,
+    "seconds_in_stages": 4097.352,
+    "peak_working_rss_gb": 4.1941,
+    "tests_passed": 109,
+    "independent_checks": 35
+  },
+  "comparison": {
+    "parquet_equal_bytes": 28,
+    "npz_equal_bytes": 1686,
+    "identical_benchmark_decisions_and_totals": true,
+    "published_benchmark_seconds": {
+      "items": 100000,
+      "systems": 20,
+      "first_seconds": 1.1829358999966644,
+      "warm_seconds": 0.7854997999966145,
+      "warm_runs": [
+        0.7922639999887906,
+        0.7583971999993082,
+        0.7854997999966145
+      ]
+    },
+    "rebuilt_benchmark_seconds": {
+      "items": 100000,
+      "systems": 20,
+      "first_seconds": 1.4921216000220738,
+      "warm_seconds": 0.3364212999877054,
+      "warm_runs": [
+        0.3364212999877054,
+        0.3383449999964796,
+        0.3351949999923818
+      ]
+    },
+    "csv_equal_after_newline_conversion": 33,
+    "equal_json_records": 6,
+    "png_equal_bytes": 6,
+    "stable_headlines": 35,
+    "panel_rows": 9,
+    "stable_headlines_and_rows_sha256": "9d68e0ec69cdf8a00550881ce2058812f93a54706b3144a3d2c7d8454acb5a78",
+    "file_list_sha256": "6824733846d033331058b37e9b2ce761ffaaeba08407d474cea7b087b2db1405"
+  },
+  "stage_seconds": {
+    "fetch_data": 3.03,
+    "swe_metadata": 0.464,
+    "wild_fetch": 0.364,
+    "prepare": 5.806,
+    "audit_datasets": 1.395,
+    "wild": 2.904,
+    "home": 14.023,
+    "census": 9.918,
+    "subsets": 1.839,
+    "witness": 3.675,
+    "replay": 55.742,
+    "family": 470.746,
+    "external": 106.285,
+    "external_exact": 1.365,
+    "probes": 52.263,
+    "external probes": 17.009,
+    "paired": 4.486,
+    "retirement": 751.669,
+    "retirement_contrasts": 8.84,
+    "coupled": 708.339,
+    "state_replay": 27.059,
+    "graph_scale": 394.368,
+    "adversarial stress tests": 1275.209,
+    "leaderboard timelines": 0.812,
+    "package benchmark": 3.041,
+    "first-hit counts": 0.02,
+    "claims": 0.496,
+    "make_report": 0.051,
+    "intervention reconstruction": 71.565,
+    "independent verification": 90.714,
+    "pytest": 9.981,
+    "six figures and demo": 3.874
+  }
+}
